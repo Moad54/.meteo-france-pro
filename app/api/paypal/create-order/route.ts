@@ -1,6 +1,37 @@
-import {NextRequest,NextResponse} from "next/server";
-export const runtime="nodejs";
-const plans:Record<string,{name:string;amount:string}>={normal:{name:"NORMAL",amount:"19.00"},pro:{name:"PRO",amount:"39.00"},"pro-max":{name:"PRO MAX",amount:"69.00"}};
-const base=()=>process.env.PAYPAL_ENV==="live"?"https://api-m.paypal.com":"https://api-m.sandbox.paypal.com";
-async function auth(){const id=process.env.PAYPAL_CLIENT_ID,secret=process.env.PAYPAL_CLIENT_SECRET;if(!id||!secret)throw Error("Identifiants PayPal serveur manquants.");const r=await fetch(base()+"/v1/oauth2/token",{method:"POST",headers:{Authorization:"Basic "+Buffer.from(id+":"+secret).toString("base64"),"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=client_credentials",cache:"no-store"});const d=await r.json();if(!r.ok)throw Error("Authentification PayPal impossible.");return d.access_token}
-export async function POST(req:NextRequest){try{const {planId}=await req.json();const p=plans[String(planId)];if(!p)return NextResponse.json({error:"Formule inconnue."},{status:400});const t=await auth();const r=await fetch(base()+"/v2/checkout/orders",{method:"POST",headers:{Authorization:"Bearer "+t,"Content-Type":"application/json","PayPal-Request-Id":crypto.randomUUID()},body:JSON.stringify({intent:"CAPTURE",purchase_units:[{description:"MÉTÉO ACADEMY "+p.name,custom_id:planId,amount:{currency_code:"EUR",value:p.amount}}]}),cache:"no-store"});const d=await r.json();if(!r.ok)return NextResponse.json({error:d.message||"Erreur PayPal"},{status:502});return NextResponse.json({orderID:d.id})}catch(e){return NextResponse.json({error:e instanceof Error?e.message:"Erreur serveur"},{status:500})}}
+import { NextRequest, NextResponse } from "next/server";
+import { paypalItems } from "../../../../lib/paypal-catalog";
+import { paypalAuth, paypalBase } from "../../../../lib/paypal-server";
+
+export const runtime = "nodejs";
+
+export async function POST(req: NextRequest) {
+  try {
+    const body = await req.json();
+    const itemId = String(body.itemId ?? body.planId ?? "");
+    const item = paypalItems[itemId];
+    if (!item) return NextResponse.json({ error: "Formule inconnue." }, { status: 400 });
+    const token = await paypalAuth();
+    const r = await fetch(paypalBase() + "/v2/checkout/orders", {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer " + token,
+        "Content-Type": "application/json",
+        "PayPal-Request-Id": crypto.randomUUID(),
+      },
+      body: JSON.stringify({
+        intent: "CAPTURE",
+        purchase_units: [{
+          description: item.kind === "support" ? item.name : "MÉTÉO FRANCE PRO " + item.name,
+          custom_id: item.id,
+          amount: { currency_code: item.currency, value: item.amount },
+        }],
+      }),
+      cache: "no-store",
+    });
+    const d = await r.json();
+    if (!r.ok) return NextResponse.json({ error: d.message || "Erreur PayPal" }, { status: 502 });
+    return NextResponse.json({ orderID: d.id });
+  } catch (e) {
+    return NextResponse.json({ error: e instanceof Error ? e.message : "Erreur serveur" }, { status: 500 });
+  }
+}

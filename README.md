@@ -32,3 +32,19 @@ Pour passer en Live, utiliser les identifiants Live et PAYPAL_ENV=live uniquemen
 ## À compléter avant la vente
 Prix de démonstration : 19 €, 39 € et 69 € par mois. Ils sont définis dans app/page.tsx et dans les deux routes API.
 Le paiement est créé et capturé côté serveur, puis le montant, la devise et la formule sont vérifiés. Cette version ne comprend pas encore les comptes apprenants, la base de données, l'activation automatique des accès premium, les abonnements récurrents, les remboursements ou les webhooks PayPal. Ces fonctions sont nécessaires avant la commercialisation réelle.
+## Plateforme de formation (mise à jour)
+
+Le site est devenu **Météo France Pro**, plateforme de formation en météorologie :
+
+- `/formation` et `/formation/[slug]` : 11 leçons en français (contenu dans `lib/content.ts`).
+- `/bibliotheque` : Bibliothèque PDF pilotée par `lib/pdfs.ts` ; déposer les fichiers dans `public/pdfs/`, aperçu intégré + téléchargement. Aucun PDF n'était présent dans le dépôt au départ.
+- `/soutenir` : soutien PayPal unique 5 USD / 15 USD / 25 EUR (catalogue `lib/paypal-catalog.ts`), en plus des formules 19/39/69 € existantes.
+- `/carte` : carte météo interactive (Leaflet + Open-Meteo), dépendances corrigées.
+- `/abonnement` : formules existantes conservées.
+- `/admin` : préparation de contenu (brouillons navigateur, export/import JSON). Sans base de données ni authentification, la publication passe par le dépôt : leçons dans `lib/content.ts`, PDF dans `public/pdfs/` + `lib/pdfs.ts`, puis redéploiement Vercel.
+
+### PayPal — configuration requise
+Définir dans Vercel (Settings > Environment Variables) : `NEXT_PUBLIC_PAYPAL_CLIENT_ID`,
+`PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_ENV` (`sandbox` ou `live`).
+Sans ces variables, les boutons affichent un état « non configuré » et aucun paiement n'est collecté.
+Ne jamais mettre le secret dans le code ou dans GitHub.

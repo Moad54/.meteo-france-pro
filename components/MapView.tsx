@@ -1,6 +1,11 @@
 'use client';
 import {MapContainer,TileLayer,Marker,Popup,useMap} from 'react-leaflet';
 import {useEffect,useState} from 'react';
+import 'leaflet/dist/leaflet.css';
+import L from 'leaflet';
+// Icônes Leaflet servies depuis le CDN officiel (évite les marqueurs cassés sous bundler)
+delete (L.Icon.Default.prototype as any)._getIconUrl;
+L.Icon.Default.mergeOptions({iconRetinaUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',iconUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',shadowUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png'});
 type Weather={current?:Record<string,number|string>};
 function Recenter({center}:{center:[number,number]}){const map=useMap();useEffect(()=>{map.setView(center,6)},[center,map]);return null}
 const layerInfo:Record<string,{label:string;unit:string}>={temperature_2m:{label:'Température',unit:'°C'},precipitation:{label:'Précipitations',unit:'mm'},cloud_cover:{label:'Couverture nuageuse',unit:'%'},wind_speed_10m:{label:'Vent',unit:'km/h'},relative_humidity_2m:{label:'Humidité relative',unit:'%'},surface_pressure:{label:'Pression',unit:'hPa'}};
