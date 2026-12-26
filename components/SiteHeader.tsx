@@ -29,6 +29,7 @@ export default function SiteHeader() {
       <nav className="mainNav" aria-label="Navigation principale">
         <Link href="/formation">Formations</Link>
         <Link href="/bibliotheque">Bibliothèque PDF</Link>
+        <Link href="/modules">Modules France &amp; Europe</Link>
         <Link href="/carte">Carte météo</Link>
         <Link href="/abonnement">Abonnements</Link>
         <Link href="/espace-client">Espace client 🔒</Link>

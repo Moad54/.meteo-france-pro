@@ -27,7 +27,7 @@ Ne jamais exposer le Secret dans le navigateur, dans NEXT_PUBLIC_ ou dans GitHub
 ## Déploiement Vercel
 Importer le dépôt GitHub dans Vercel, ajouter les mêmes variables dans Settings > Environment Variables, puis déployer.
 
-Pour passer en Live, utiliser les identifiants Live et PAYPAL_ENV=live uniquement après avoir vérifié l'éligibilité de votre compte PayPal à recevoir des paiements au Maroc.
+Pour passer en Live, utiliser les identifiants Live et PAYPAL_ENV=live uniquement après avoir vérifié l'éligibilité de votre compte PayPal à recevoir des paiements.
 
 ## À compléter avant la vente
 Formules : NORMAL 5 €, PRO 15 € et PRO MAX 25 € par mois. Source unique : lib/paypal-catalog.ts (affichage + montants PayPal serveur). Cartes cliquables vers /paiement/[plan].

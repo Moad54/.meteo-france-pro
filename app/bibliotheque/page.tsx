@@ -9,7 +9,7 @@ export default function Bibliotheque() {
     <main>
       <section className="pageHero"><label>BIBLIOTHÈQUE DES ABONNÉS</label>
         <h1>Le savoir météo, <em>en accès exclusif.</em></h1>
-        <p>Cours PDF du niveau débutant à avancé, analyses ECMWF et GFS, lecture satellite et radar, nuages, pluie, neige et orages, climat du Maroc, exercices et quiz corrigés. Réservé aux clients ayant acheté une formule — voici l&apos;aperçu du catalogue.</p>
+        <p>Cours PDF du niveau débutant à avancé, analyses ECMWF et GFS, lecture satellite et radar, nuages, pluie, neige et orages, climat de la France et de l’Europe, exercices et quiz corrigés. Réservé aux clients ayant acheté une formule — voici l&apos;aperçu du catalogue.</p>
         <div className="heroCtas"><Link className="btn" href="/#offres">Devenir abonné</Link>
         <Link className="btn ghostLight" href="/espace-client">Espace client</Link></div>
       </section>

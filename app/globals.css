@@ -143,3 +143,13 @@
 .plans .planCta{display:block;text-align:center;position:relative;z-index:1}
 .plans .planCta::after{content:"";position:absolute;inset:-24px;z-index:1}
 @media(max-width:760px){.plans{grid-template-columns:1fr}.plans .planCta{padding:17px 19px;font-size:13px}}
+
+/* ===== Modules France & Europe / quiz / bulletin ===== */
+.quizQ{border:1px solid var(--l);border-radius:14px;padding:18px;margin:0 0 14px;background:#fff}
+.quizQ legend{font-size:15px;padding:0 6px}
+.quizChoice{display:flex;gap:9px;align-items:center;padding:9px 12px;border-radius:9px;cursor:pointer;font-size:14px}
+.quizChoice:hover{background:#f3f8fb}
+.quizChoice.good{background:#e6f6ec;font-weight:700}
+.quizChoice.bad{background:#fdecec}
+.quizWhy{color:#46657c;font-size:13.5px;line-height:1.7;margin:10px 2px 0}
+.bulletinOut{background:#0b3d66;color:#eaf6fd;border-radius:14px;padding:20px;white-space:pre-wrap;font:600 14px/1.8 Manrope,sans-serif}

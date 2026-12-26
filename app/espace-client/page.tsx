@@ -12,7 +12,7 @@ export default function EspaceClient() {
     <main>
       <section className="pageHero"><label>ESPACE CLIENT</label>
         <h1>La bibliothèque est <em>réservée aux abonnés.</em></h1>
-        <p>Cours PDF, analyses ECMWF/GFS, satellite et radar, climat du Maroc, exercices et quiz : un contenu exclusif, accessible après l&apos;achat d&apos;une formule.</p>
+        <p>Cours PDF, analyses ECMWF/GFS, satellite et radar, climat de la France et de l’Europe, exercices et quiz : un contenu exclusif, accessible après l&apos;achat d&apos;une formule.</p>
       </section>
       <section className="section">
         <div className="lockedGrid">

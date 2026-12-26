@@ -27,7 +27,7 @@ export const supportOptions = [
 export const subscriptionPlans = [
   { id: "normal", name: "NORMAL", price: "5", desc: "Pour découvrir les bases.", items: ["Fondamentaux de la météorologie", "Température et précipitations", "Nuages et vents", "Vocabulaire météo français", "Quiz de validation"] },
   { id: "pro", name: "PRO", price: "15", desc: "Pour approfondir l'analyse météo.", items: ["Tout NORMAL", "Orages et perturbations", "Dépressions et anticyclones", "Cartes météo et satellites", "Modèles GFS et ECMWF", "Exercices avancés"] },
-  { id: "pro-max", name: "PRO MAX", price: "25", desc: "Le parcours avancé complet.", items: ["Tout PRO", "Bibliothèque complète + Maroc + quiz", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
+  { id: "pro-max", name: "PRO MAX", price: "25", desc: "Le parcours avancé complet.", items: ["Tout PRO", "Bibliothèque complète France & Europe + quiz", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
 ] as const;
 export type SubscriptionPlanId = (typeof subscriptionPlans)[number]["id"];
 export const getSubscriptionPlan = (id: string) => subscriptionPlans.find((p) => p.id === id);

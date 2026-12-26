@@ -21,7 +21,7 @@ export type LibraryItem = {
 
 export const libraryCategories = [
   "Fondamentaux", "Cartes et modèles ECMWF / GFS", "Satellite et radar",
-  "Nuages, pluie, neige et orages", "Climat et météo du Maroc", "Exercices et quiz",
+  "Nuages, pluie, neige et orages", "Climat de la France et de l’Europe", "Exercices et quiz",
 ];
 
 export const libraryItems: LibraryItem[] = [
@@ -50,7 +50,7 @@ export const libraryItems: LibraryItem[] = [
     description: "Résolution, échéances, biais connus et méthode de comparaison des champs de précipitation accumulée.",
     sections: [
       { heading: "Deux modèles, deux philosophies", body: "Le modèle européen ECMWF (IFS HRES) tourne à environ 9 km de résolution avec des sorties toutes les 12 heures jusqu'à 15 jours ; le GFS américain tourne à environ 13 km (0,25°) avec des sorties toutes les 6 heures jusqu'à 16 jours. En vérification objective, l'ECMWF devance légèrement le GFS sur les champs de géopotentiel à moyenne échéance, mais aucun modèle ne gagne partout : le GFS réagit plus vite grâce à ses runs fréquents." },
-      { heading: "Comparer les précipitations accumulées", body: "Ne comparez jamais une carte d'accumulation sans vérifier trois choses : l'heure d'initialisation du run, l'échéance finale (+240 h, +360 h…) et l'unité (mm ou pouces). Un écart de 20 mm entre modèles sur le Rif à +360 h n'est pas une erreur : c'est la dispersion normale à longue échéance. La bonne pratique : regarder la tendance commune (signal), pas le chiffre exact d'un seul run." },
+      { heading: "Comparer les précipitations accumulées", body: "Ne comparez jamais une carte d'accumulation sans vérifier trois choses : l'heure d'initialisation du run, l'échéance finale (+240 h, +360 h…) et l'unité (mm ou pouces). Un écart de 20 mm entre modèles sur les Cévennes à +360 h n'est pas une erreur : c'est la dispersion normale à longue échéance. La bonne pratique : regarder la tendance commune (signal), pas le chiffre exact d'un seul run." },
       { heading: "Quand les modèles divergent", body: "Divergence forte = incertitude forte. Dans ce cas, appuyez-vous sur les ensembles (EPS pour l'ECMWF, GEFS pour le GFS) : la dispersion des membres quantifie l'incertitude, et la probabilité d'un seuil (par exemple plus de 10 mm) est plus honnête qu'une valeur déterministe unique." },
     ],
   },
@@ -60,7 +60,7 @@ export const libraryItems: LibraryItem[] = [
     description: "Lire le géopotentiel, repérer les ondes de Rossby et anticiper les changements de régime.",
     sections: [
       { heading: "Pourquoi 500 hPa ?", body: "Vers 5 500 m, le frottement disparaît et le vent suit le géopotentiel : c'est le niveau de pilotage des systèmes de surface. Une dorsale (hautes valeurs) correspond à de l'air chaud et stable ; un talweg (basses valeurs) à de l'air froid et instable. Les dépressions de surface se creusent préférentiellement en aval (à l'est) des talwegs d'altitude." },
-      { heading: "Ondes et régimes", body: "Le flux d'ouest ondule en ondes de Rossby. Flux zonal rapide = dépressions atlantiques successives sur l'Europe et le nord du Maroc. Flux méridien bloqué = dorsale persistante, sécheresse ou, selon la position, descente d'air froid et épisodes pluvieux méditerranéens. Identifier le régime en cours est la première étape d'une prévision à 7-15 jours." },
+      { heading: "Ondes et régimes", body: "Le flux d'ouest ondule en ondes de Rossby. Flux zonal rapide = dépressions atlantiques successives sur la France et l'Europe du Nord. Flux méridien bloqué = dorsale persistante, sécheresse ou, selon la position, descente d'air froid et épisodes pluvieux méditerranéens. Identifier le régime en cours est la première étape d'une prévision à 7-15 jours." },
     ],
   },
   {
@@ -87,26 +87,26 @@ export const libraryItems: LibraryItem[] = [
     description: "Isotherme 0 °C, température du thermomètre mouillé et effets du relief sur les chutes de neige.",
     sections: [
       { heading: "Le bon indicateur", body: "La limite pluie-neige se situe typiquement 200 à 400 m sous l'isotherme 0 °C, mais le paramètre le plus fiable est la température du thermomètre mouillé : la neige atteint le sol quand elle reste inférieure ou égale à environ 1 °C sur toute la colonne. En air sec, l'évaporation refroidit la colonne et la neige peut tomber alors qu'il fait 3 ou 4 °C au sol au début de l'épisode." },
-      { heading: "Cas du Moyen et du Haut Atlas", body: "Sur l'Atlas, les versants exposés au flux humide de nord-ouest reçoivent l'essentiel des chutes par soulèvement orographique, tandis que les versants sous le vent restent secs par effet de foehn. Une différence de 500 m d'altitude peut séparer pluie battante et 20 cm de neige : toujours raisonner en altitude, jamais en moyenne régionale." },
+      { heading: "Cas des Alpes et des Pyrénées", body: "Sur les Alpes et les Pyrénées, les versants exposés au flux humide de nord-ouest reçoivent l'essentiel des chutes par soulèvement orographique, tandis que les versants sous le vent restent secs par effet de foehn. Une différence de 500 m d'altitude peut séparer pluie battante à Grenoble et 20 cm de neige à Chamrousse : toujours raisonner en altitude, jamais en moyenne régionale." },
     ],
   },
   {
-    id: "climat-maroc", icon: "🇲🇦", kind: "Cours PDF", level: "Intermédiaire", minTier: 2,
-    category: "Climat et météo du Maroc", title: "Climat et météo du Maroc : les grands mécanismes",
-    description: "Anticyclone des Açores, dépression saharienne, chergui, gouttes froides et saison des pluies.",
+    id: "climat-france-europe", icon: "🇫🇷", kind: "Cours PDF", level: "Intermédiaire", minTier: 2,
+    category: "Climat de la France et de l’Europe", title: "Climat de la France et de l'Europe : les grands mécanismes",
+    description: "Anticyclone des Açores, flux atlantiques, mistral, épisodes cévenols et climats régionaux français.",
     sections: [
-      { heading: "Le duel Açores – Sahara", body: "Le climat marocain est gouverné par deux centres d'action : l'anticyclone des Açores, qui apporte stabilité et temps sec surtout en été, et la dépression thermique saharienne, qui aspire l'air chaud et sec du désert. Le chergui — vent d'est chaud et desséchant — naît quand le flux contourne l'Atlas depuis le Sahara. En hiver, l'anticyclone recule et les dépressions atlantiques arrosent le nord et le centre du pays." },
-      { heading: "Gouttes froides et épisodes intenses", body: "Les épisodes de pluie les plus intenses au Maroc sont souvent liés à des gouttes froides d'altitude (dépressions coupées du flux) qui stationnent sur l'Atlantique proche ou la Méditerranée occidentale, aspirant un air humide sur un relief qui le soulève. C'est le mécanisme des crues éclairs du Souss, du Haouz et du Rif : accumulation lente en altitude, décharge brutale en surface." },
-      { heading: "Saisonnalité", body: "L'essentiel des pluies tombe entre octobre et avril, avec un maximum en décembre-janvier sur le nord-ouest. Le sud et les provinces sahariennes restent arides une grande partie de l'année, ponctuées d'averses convectives automnales parfois violentes. Les minima hivernaux les plus bas se relèvent sur les hauts plateaux et le Moyen Atlas : Midelt et Ifrane descendent régulièrement sous 0 °C." },
+      { heading: "Le duel Açores – dépressions atlantiques", body: "Le climat français est gouverné par deux centres d'action : l'anticyclone des Açores, qui apporte stabilité et temps sec surtout en été, et les dépressions atlantiques qui défilent de la Bretagne vers la mer du Nord en hiver. Entre les deux, les flux de sud remontent l'air chaud méditerranéen, et les flux d'est continentaux apportent les grands froids. Le mistral et la tramontane naissent quand une dépression se creuse sur le golfe de Gênes." },
+      { heading: "Épisodes méditerranéens intenses", body: "Les épisodes de pluie les plus intenses en France sont souvent liés à des gouttes froides d'altitude qui stationnent sur la Méditerranée occidentale, aspirant un air humide que les Cévennes et les Alpes du Sud soulèvent : 200 à 400 mm en 24 h et des crues éclair. C'est le mécanisme des épisodes cévenols d'automne, surveillés par radar et modèles à maille fine." },
+      { heading: "Climats régionaux", body: "Océanique à Brest (hivers doux, pluies fréquentes), continental à Strasbourg (étés chauds, hivers froids), méditerranéen à Marseille (étés secs, automnes pluvieux), montagnard à Chamonix (neige durable). Les minima hivernaux les plus bas se relèvent dans l'Est et en montagne ; les maxima records, dans le Sud-Est lors des canicules bloquantes." },
     ],
   },
   {
-    id: "maroc-previsions-pratique", icon: "🌦️", kind: "Exercices", level: "Avancé", minTier: 3,
-    category: "Climat et météo du Maroc", title: "Étude de cas : construire la prévision du Maroc à 7 jours",
+    id: "europe-previsions-pratique", icon: "🌦️", kind: "Exercices", level: "Avancé", minTier: 3,
+    category: "Climat de la France et de l’Europe", title: "Étude de cas : construire la prévision France/Europe à 7 jours",
     description: "Workflow complet d'un prévisionniste : modèles, ensembles, satellite et rédaction du bulletin.",
     sections: [
-      { heading: "Le workflow", body: "1) Situation du jour : analyse de surface, image satellite, minima et maxima relevés. 2) Régime d'altitude à 500 hPa sur 7 jours (ECMWF et GFS). 3) Champs de précipitation accumulée par tranche de 24 h, pas seulement le total à +360 h. 4) Ensembles : probabilités de seuils. 5) Descente d'échelle : relief, brises, foehn, inversions nocturnes des plateaux. 6) Rédaction : scénario principal, incertitudes, échéances de bascule." },
-      { heading: "Erreurs fréquentes", body: "Annoncer une « retour des pluies » sur la foi d'un seul run à +360 h ; confondre accumulation sur 15 jours et pluie d'un seul épisode ; oublier que les modèles lissent le relief de l'Atlas et sous-estiment les maxima orographiques ; publier des températures de plaine pour des villes d'altitude." },
+      { heading: "Le workflow", body: "1) Situation du jour : analyse de surface, image satellite Meteosat, minima et maxima relevés. 2) Régime d'altitude à 500 hPa sur 7 jours (ECMWF, GFS, ICON). 3) Champs de précipitation accumulée par tranche de 24 h, pas seulement le total à +360 h. 4) Ensembles : probabilités de seuils. 5) Descente d'échelle : relief alpin et pyrénéen, mistral, foehn, inversions nocturnes. 6) Rédaction : scénario principal, incertitudes, échéances de bascule, vigilance." },
+      { heading: "Erreurs fréquentes", body: "Annoncer un « retour des pluies » sur la foi d'un seul run à +360 h ; confondre accumulation sur 15 jours et pluie d'un seul épisode ; oublier que les modèles globaux lissent les Alpes et sous-estiment les maxima orographiques ; publier des températures de plaine pour des stations d'altitude." },
     ],
   },
   {
@@ -123,7 +123,7 @@ export const libraryItems: LibraryItem[] = [
     category: "Exercices et quiz", title: "Exercices d'analyse de cartes (corrigés)",
     description: "Six cartes commentées : fronts, talwegs, accumulations ECMWF et pièges d'interprétation.",
     sections: [
-      { heading: "Exercice type", body: "On vous donne une carte d'accumulation ECMWF à +360 h montrant 80 mm sur le Rif et 0 mm sur le Souss. Questions : quel régime d'altitude explique ce contraste ? Quelle part du total peut tomber en un seul épisode ? Quelles vérifications faire avant de publier un titre ? Corrigé : flux de nord-ouest perturbé sur le nord, dorsale sur le sud ; un seul épisode peut fournir la moitié du total ; vérifier run, échéance, unité et accord GFS/ensembles avant toute annonce." },
+      { heading: "Exercice type", body: "On vous donne une carte d'accumulation ECMWF à +360 h montrant 80 mm sur les Cévennes et 0 mm sur la plaine du Roussillon. Questions : quel régime d'altitude explique ce contraste ? Quelle part du total peut tomber en un seul épisode ? Quelles vérifications faire avant de publier un titre ? Corrigé : flux de nord-ouest perturbé sur le nord, dorsale sur le sud ; un seul épisode peut fournir la moitié du total ; vérifier run, échéance, unité et accord GFS/ensembles avant toute annonce." },
     ],
   },
   {
