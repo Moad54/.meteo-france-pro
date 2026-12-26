@@ -4,6 +4,7 @@ import { libraryItems, libraryCategories } from "../../lib/library";
 import AccessRestore from "../../components/AccessRestore";
 import OwnerAccess from "../../components/OwnerAccess";
 import BookLibrary from "../../components/BookLibrary";
+import LevelOffers from "../../components/LevelOffers";
 export const metadata = { title: "Espace client — Bibliothèque des abonnés", robots: { index: false } };
 export const dynamic = "force-dynamic";
 export default function EspaceClient() {
@@ -49,12 +50,8 @@ export default function EspaceClient() {
                       <div className="pdfBody">
                         <div className="pdfMeta">{i.level} · Formule {tierName(i.minTier)}+</div>
                         <h3>{i.title}</h3><p>{i.description}</p>
-                        <div className="pdfActions">
-                          {open ? <>
-                            <Link className="btn small" href={`/espace-client/${i.id}`}>Lire</Link>
-                            <a className="btn small ghost" href={`/api/library/download/${i.id}`}>Télécharger le PDF</a>
-                          </> : <Link className="btn small ghost" href="/#offres">Passer à {tierName(i.minTier)}</Link>}
-                        </div>
+                        <LevelOffers baseId={`doc:${i.id}`} title={i.title} lang="fr" accessTier={access.tier} ownedItems={access.items ?? []} downloadBase={`/api/library/download/${i.id}`} />
+                        {open && <div className="pdfActions"><Link className="btn small ghost" href={`/espace-client/${i.id}`}>Lire</Link></div>}
                       </div>
                     </article>
                   );

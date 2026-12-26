@@ -7,7 +7,8 @@ export default function LevelOffers({baseId,title,lang,accessTier,downloadBase,o
   const cart=useCart();
   const add=lang==="fr"?"Ajouter au panier":"Add to cart";
   const dl=lang==="fr"?"Télécharger":"Download";
-  return <div className="levelOffers">{shopLevels.map(l=>{
+  const anyOwned=shopLevels.some(l=>accessTier>=l.tier||ownedItems.includes(`${baseId}:${l.key}:${lang}`));
+  return <div className="levelOffers">{!anyOwned&&<div className="pdfMeta">🔒 {lang==="fr"?"Téléchargement réservé après achat — ajoutez le niveau au panier.":"Download unlocked after purchase — add a level to your cart."}</div>}{shopLevels.map(l=>{
     const id=`${baseId}:${l.key}:${lang}`;
     const owned=accessTier>=l.tier||ownedItems.includes(id);
     const inCart=cart.has(id);

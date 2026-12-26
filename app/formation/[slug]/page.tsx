@@ -50,7 +50,7 @@ export default function LessonPage({ params }: { params: { slug: string } }) {
               <h2>📚 Documents PDF de cette leçon</h2>
               <ul>
                 {docs.map((d) => (
-                  <li key={d.id}><a href={d.file} download>{d.title}</a> — {d.description}</li>
+                  <li key={d.id}><Link href="/bibliotheque">🔒 {d.title} — acheter le PDF</Link> — {d.description}</li>
                 ))}
               </ul>
               <p><Link href="/bibliotheque">Voir toute la bibliothèque →</Link></p>

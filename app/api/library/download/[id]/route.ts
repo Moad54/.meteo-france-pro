@@ -7,6 +7,7 @@ import { libraryItems } from "../../../../../lib/library";
 import { modules } from "../../../../../lib/modules";
 import { textPdf } from "../../../../../lib/pdfgen";
 import { bookBySlug } from "../../../../../lib/books-server";
+import { ADMIN_COOKIE, verifyAdminSession } from "../../../../../lib/admin-session";
 // @ts-ignore - générateur JS partagé
 import { bookPdf } from "../../../../../lib/bookpdf.js";
 export const runtime = "nodejs";
@@ -14,7 +15,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
   if (params.id.startsWith("book-")) {
     const topic = bookBySlug(params.id.slice(5));
     if (!topic) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });
-    const access = verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
+    const access = verifyAdminSession(req.cookies.get(ADMIN_COOKIE)?.value) ? { v: 1 as const, plan: "ADMIN", tier: 3, iat: 0, exp: 9999999999, cid: "admin", items: [] as string[] } : verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
     const lvl = levelByKey(req.nextUrl.searchParams.get("level"));
     const lang0 = req.nextUrl.searchParams.get("lang") === "en" ? "en" : "fr";
     if (!access || (access.tier < lvl.tier && !hasItem(access, `book:${topic.slug}:${lvl.key}:${lang0}`)))
@@ -30,7 +31,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
   if (params.id.startsWith("module-")) {
     const mod = modules.find((m) => m.slug === params.id.slice(7));
     if (!mod) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });
-    const access = verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
+    const access = verifyAdminSession(req.cookies.get(ADMIN_COOKIE)?.value) ? { v: 1 as const, plan: "ADMIN", tier: 3, iat: 0, exp: 9999999999, cid: "admin", items: [] as string[] } : verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
     const lvl = levelByKey(req.nextUrl.searchParams.get("level"));
     const lang0 = req.nextUrl.searchParams.get("lang") === "en" ? "en" : "fr";
     if (!access || (access.tier < lvl.tier && !hasItem(access, `module:${mod.slug}:${lvl.key}:${lang0}`)))
@@ -50,7 +51,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
   }
   const item = libraryItems.find((i) => i.id === params.id);
   if (!item) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });
-  const access = verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
+  const access = verifyAdminSession(req.cookies.get(ADMIN_COOKIE)?.value) ? { v: 1 as const, plan: "ADMIN", tier: 3, iat: 0, exp: 9999999999, cid: "admin", items: [] as string[] } : verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
   const lvl = levelByKey(req.nextUrl.searchParams.get("level"));
   if (!access || (access.tier < lvl.tier && !hasItem(access, `doc:${item.id}:${lvl.key}:fr`)))
     return NextResponse.json({ error: "Accès réservé aux abonnés. Connectez-vous avec votre code d'accès ou choisissez une formule." }, { status: 403 });

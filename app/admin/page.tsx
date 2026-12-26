@@ -75,7 +75,7 @@ export default function Admin() {
                       <h3>{i.title}</h3><p>{i.description}</p>
                       <div className="pdfActions">
                         <Link className="btn small" href={`/espace-client/${i.id}`}>Lire</Link>
-                        <a className="btn small ghost" href={`/api/library/download/${i.id}`}>Télécharger le PDF</a>
+                        <a className="btn small ghost" href={`/api/library/download/${i.id}?level=avance`}>Télécharger le PDF</a>
                       </div>
                     </div>
                   </article>

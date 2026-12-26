@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { currentAccess, tierName } from "../../../lib/access";
+import { currentAccess, tierName, hasItem } from "../../../lib/access";
+import { shopLevels } from "../../../lib/shop";
 import { libraryItems } from "../../../lib/library";
 import type { Lang } from "../../../lib/books";
 import { bookBySlug } from "../../../lib/books-server";
@@ -15,11 +16,12 @@ export default function Reader({ params, searchParams }: { params: { id: string 
     const topic = bookBySlug(params.id.slice(5));
     if (!topic) notFound();
     const lang: Lang = searchParams.lang === "en" ? "en" : "fr";
-    if (!access || access.tier < topic.tier) return (
+    const ownedBookLevels = access ? shopLevels.filter((l) => access.tier >= l.tier || hasItem(access, `book:${topic.slug}:${l.key}:${lang}`)) : [];
+    if (!access || ownedBookLevels.length === 0) return (
       <main><section className="pageHero"><label>{lang === "en" ? "SUBSCRIBERS ONLY" : "CONTENU RÉSERVÉ"}</label>
         <h1>🔒 {topic[`title_${lang}`]}</h1>
         <p>{topic[`description_${lang}`]}</p>
-        <div className="heroCtas"><Link className="btn" href="/#offres">{lang === "en" ? "Choose a plan" : "Choisir une formule"}</Link>
+        <div className="heroCtas"><Link className="btn" href="/bibliotheque">{lang === "en" ? "🛒 Buy this PDF" : "🛒 Acheter ce PDF"}</Link><Link className="btn ghostLight" href="/#offres">{lang === "en" ? "Choose a plan" : "Choisir une formule"}</Link>
         <Link className="btn ghostLight" href="/espace-client">{lang === "en" ? "I already have an access code" : "J'ai déjà un code d'accès"}</Link></div>
       </section></main>
     );
@@ -30,7 +32,7 @@ export default function Reader({ params, searchParams }: { params: { id: string 
         <section className="pageHero"><label>{topic[`category_${lang}`].toUpperCase()} · {topic[`level_${lang}`].toUpperCase()}</label>
           <h1>{topic.icon} {book.title}</h1><p>{book.description}</p>
           <div className="heroCtas">
-            <a className="btn" href={`/api/library/download/book-${topic.slug}?lang=${lang}`}>{lang === "en" ? "Download the PDF" : "Télécharger le PDF"}</a>
+            {ownedBookLevels.map((l) => <a key={l.key} className="btn" href={`/api/library/download/book-${topic.slug}?lang=${lang}&level=${l.key}`}>{lang === "en" ? "Download" : "Télécharger"} · {lang === "en" ? l.label_en : l.label_fr}</a>)}
             <Link className="btn ghostLight" href={`/espace-client/book-${topic.slug}?lang=${lang === "en" ? "fr" : "en"}`}>{lang === "en" ? "🇫🇷 Français" : "🇬🇧 English"}</Link>
             <Link className="btn ghostLight" href="/espace-client">← {lang === "en" ? "My library" : "Ma bibliothèque"}</Link>
           </div>
@@ -57,12 +59,13 @@ export default function Reader({ params, searchParams }: { params: { id: string 
   }
   const item = libraryItems.find((i) => i.id === params.id);
   if (!item) notFound();
-  if (!access || access.tier < item.minTier) return (
+  const ownedDocLevels = access ? shopLevels.filter((l) => access.tier >= l.tier || hasItem(access, `doc:${item.id}:${l.key}:fr`)) : [];
+  if (!access || ownedDocLevels.length === 0) return (
     <main><section className="pageHero"><label>CONTENU RÉSERVÉ</label>
       <h1>🔒 {item.title}</h1>
       <p>{item.description}</p>
       <p>Ce document est réservé aux abonnés {tierName(item.minTier)} et plus.</p>
-      <div className="heroCtas"><Link className="btn" href="/#offres">Choisir une formule</Link>
+      <div className="heroCtas"><Link className="btn" href="/bibliotheque">🛒 Acheter ce PDF</Link><Link className="btn ghostLight" href="/#offres">Choisir une formule</Link>
       <Link className="btn ghostLight" href="/espace-client">J&apos;ai déjà un code d&apos;accès</Link></div>
     </section></main>
   );
@@ -70,7 +73,7 @@ export default function Reader({ params, searchParams }: { params: { id: string 
     <main>
       <section className="pageHero"><label>{item.category.toUpperCase()} · {item.level.toUpperCase()}</label>
         <h1>{item.icon} {item.title}</h1><p>{item.description}</p>
-        <div className="heroCtas"><a className="btn" href={`/api/library/download/${item.id}`}>Télécharger le PDF</a>
+        <div className="heroCtas">{ownedDocLevels.map((l) => <a key={l.key} className="btn" href={`/api/library/download/${item.id}?level=${l.key}`}>Télécharger · {l.label_fr}</a>)}
         <Link className="btn ghostLight" href="/espace-client">← Ma bibliothèque</Link></div>
       </section>
       <section className="section"><div className="lessonBody"><article>
