@@ -31,3 +31,27 @@ export const subscriptionPlans = [
 ] as const;
 export type SubscriptionPlanId = (typeof subscriptionPlans)[number]["id"];
 export const getSubscriptionPlan = (id: string) => subscriptionPlans.find((p) => p.id === id);
+
+/** البريد الرسمي لاستقبال مدفوعات PayPal (بدون أي مفتاح API). */
+export const PAYPAL_RECEIVER_EMAIL = "makrounemoad1@gmail.com";
+
+/**
+ * رابط دفع PayPal الرسمي (Payments Standard, cmd=_xclick) :
+ * يوجّه الزبون إلى PayPal لإرسال المبلغ الدقيق إلى بريد المالك.
+ * بدون مفاتيح API لا يمكن التحقق التلقائي من الدفع :
+ * الوصول يُمنح يدوياً من المالك بعد التحقق من الاستلام.
+ */
+export function paypalEmailPaymentUrl(item: PayPalItem, returnUrl?: string): string {
+  const params = new URLSearchParams({
+    cmd: "_xclick",
+    business: PAYPAL_RECEIVER_EMAIL,
+    item_name: `Météo France Pro — ${item.name}`,
+    item_number: item.id,
+    amount: item.amount,
+    currency_code: item.currency,
+    no_shipping: "1",
+    no_note: "0",
+  });
+  if (returnUrl) params.set("return", returnUrl);
+  return `https://www.paypal.com/cgi-bin/webscr?${params.toString()}`;
+}

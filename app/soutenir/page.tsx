@@ -12,7 +12,7 @@ export default function Soutenir() {
       </section>
       <section className="section supportSection">
         <SupportCheckout />
-        <p className="note">Trois montants au choix : 5 USD, 15 USD ou 25 EUR. Le paiement est créé et vérifié côté serveur via l'API officielle PayPal Checkout.</p>
+        <p className="note">Trois montants au choix : 5 USD, 15 USD ou 25 EUR. Le paiement est envoyé via le lien officiel PayPal à l'adresse du propriétaire.</p>
       </section>
     </main>
   );
