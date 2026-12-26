@@ -16,7 +16,7 @@ export default function EspaceClient() {
       </section>
       <section className="section">
         <div className="lockedGrid">
-          <div className="notice">🔒 Vous n&apos;êtes pas connecté comme abonné. Choisissez une formule pour recevoir immédiatement votre code d&apos;accès personnel, ou activez le code déjà reçu.</div>
+          <div className="notice">🔒 Vous n&apos;êtes pas connecté comme abonné. Choisissez une formule, payez via PayPal, puis envoyez votre numéro de transaction et le nom de la formule par e-mail : votre code d&apos;accès personnel vous sera envoyé après vérification de la réception du paiement. Si vous avez déjà reçu un code, activez-le ci-dessous.</div>
           <AccessRestore />
           <OwnerAccess />
           <p><Link className="btn" href="/#offres">Voir les formules NORMAL · PRO · PRO MAX</Link></p>

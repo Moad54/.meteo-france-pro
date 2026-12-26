@@ -94,7 +94,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="note">Après paiement PayPal vérifié, vous recevez immédiatement votre code d'accès personnel à la bibliothèque des abonnés, valable 31 jours selon la formule choisie.</p>
+        <p className="note">Après le paiement via PayPal, envoyez votre numéro de transaction et le nom de la formule par e-mail : votre code d&apos;accès personnel à la bibliothèque des abonnés, valable 31 jours selon la formule choisie, vous sera envoyé après vérification de la réception du paiement.</p>
       </section>
     </main>
   );

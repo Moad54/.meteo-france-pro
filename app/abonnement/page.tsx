@@ -10,9 +10,11 @@ export default function Abonnement() {
         <div className="eyebrow">Nos abonnements</div>
         <h1 style={{ fontSize: 42 }}>Choisissez votre formule</h1>
         <p className="muted">
-          Cliquez sur une formule pour passer directement au paiement sécurisé PayPal.
-          Après vérification du paiement par le serveur, votre accès à la bibliothèque
-          des abonnés est activé immédiatement pour 31 jours.
+          Cliquez sur une formule pour payer via PayPal à l&apos;adresse e-mail du site.
+          Après le paiement, envoyez votre numéro de transaction PayPal et le nom de la
+          formule par e-mail : après vérification de la réception du paiement, le
+          propriétaire vous enverra votre code d&apos;accès à la bibliothèque des abonnés,
+          valable 31 jours.
         </p>
         <div className="plans" style={{ marginTop: 28 }}>
           {subscriptionPlans.map((p) => (
@@ -35,8 +37,9 @@ export default function Abonnement() {
           ))}
         </div>
         <p className="note">
-          Tarifs en euros (EUR). Le montant affiché ici est exactement celui transmis
-          à PayPal et vérifié côté serveur avant l&apos;activation de l&apos;accès.
+          Tarifs en euros (EUR). Le montant affiché ici est exactement celui à envoyer
+          via PayPal ; l&apos;accès est envoyé manuellement après vérification de la
+          réception du paiement.
           Vous pouvez aussi <Link href="/soutenir">soutenir la plateforme via PayPal</Link>.
         </p>
       </section>
