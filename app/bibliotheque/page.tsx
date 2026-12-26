@@ -1,17 +1,32 @@
-import PdfLibrary from "../../components/PdfLibrary";
-
-export const metadata = { title: "Bibliothèque PDF — Météo France Pro" };
-
+import Link from "next/link";
+import { libraryItems, libraryCategories } from "../../lib/library";
+import { tierName } from "../../lib/access";
+export const metadata = { title: "Bibliothèque des abonnés — Météo France Pro" };
 export default function Bibliotheque() {
   return (
     <main>
-      <section className="pageHero">
-        <label>BIBLIOTHÈQUE PDF</label>
-        <h1>Les supports de cours, <em>à télécharger.</em></h1>
-        <p>Documents pédagogiques classés par leçon et par niveau, avec aperçu intégré dans le site et téléchargement libre.</p>
+      <section className="pageHero"><label>BIBLIOTHÈQUE DES ABONNÉS</label>
+        <h1>Le savoir météo, <em>en accès exclusif.</em></h1>
+        <p>Cours PDF du niveau débutant à avancé, analyses ECMWF et GFS, lecture satellite et radar, nuages, pluie, neige et orages, climat du Maroc, exercices et quiz corrigés. Réservé aux clients ayant acheté une formule — voici l&apos;aperçu du catalogue.</p>
+        <div className="heroCtas"><Link className="btn" href="/#offres">Devenir abonné</Link>
+        <Link className="btn ghostLight" href="/espace-client">Espace client</Link></div>
       </section>
       <section className="section">
-        <PdfLibrary />
+        {libraryCategories.map((cat) => (
+          <div key={cat} className="libCategory"><h2>{cat}</h2>
+            <div className="pdfGrid">
+              {libraryItems.filter((i) => i.category === cat).map((i) => (
+                <article key={i.id} className="pdfCard lockedCard">
+                  <div className="pdfCover"><span>🔒</span><small>{i.kind.toUpperCase()}</small></div>
+                  <div className="pdfBody"><div className="pdfMeta">{i.level} · Formule {tierName(i.minTier)}+</div>
+                    <h3>{i.title}</h3><p>{i.description}</p>
+                    <div className="pdfActions"><Link className="btn small ghost" href="/#offres">Débloquer avec {tierName(i.minTier)}</Link></div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
     </main>
   );

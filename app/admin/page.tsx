@@ -1,4 +1,5 @@
 import AdminPanel from "../../components/AdminPanel";
+import LibraryAdmin from "../../components/LibraryAdmin";
 
 export const metadata = { title: "Administration — Météo France Pro", robots: { index: false } };
 
@@ -12,6 +13,7 @@ export default function Admin() {
       </section>
       <section className="section">
         <AdminPanel />
+        <LibraryAdmin />
       </section>
     </main>
   );

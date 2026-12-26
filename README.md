@@ -48,3 +48,22 @@ Définir dans Vercel (Settings > Environment Variables) : `NEXT_PUBLIC_PAYPAL_CL
 `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_ENV` (`sandbox` ou `live`).
 Sans ces variables, les boutons affichent un état « non configuré » et aucun paiement n'est collecté.
 Ne jamais mettre le secret dans le code ou dans GitHub.
+
+## Bibliothèque payante des abonnés
+
+- Aperçu public (métadonnées uniquement) : `/bibliotheque`
+- Espace client protégé : `/espace-client` ; lecture : `/espace-client/[id]` ;
+  téléchargement PDF protégé : `/api/library/download/[id]`
+- Accès : après capture PayPal vérifiée d'une formule (NORMAL 19 € = niveau 1,
+  PRO 39 € = niveau 2, PRO MAX 69 € = niveau 3), le serveur émet un code
+  d'accès signé HMAC valable 31 jours, posé en cookie httpOnly et affiché au
+  client pour l'activer sur d'autres appareils (`/api/access/restore`).
+- Variables d'environnement requises : `ACCESS_TOKEN_SECRET` (32+ caractères
+  aléatoires) et `ADMIN_SECRET`, en plus des variables PayPal existantes.
+  Sans `ACCESS_TOKEN_SECRET`, aucun accès n'est émis (pas de fausse sécurité).
+- Contenu : catalogue dans `lib/library.ts` ; PDF protégés dans
+  `content-protected/` (jamais `public/`). Ajout via `/admin` (validation)
+  puis publication par le dépôt et redéploiement.
+- Limites : pas de comptes utilisateurs ni de base de données — le code
+  d'accès tient lieu d'identifiant ; pas de révocation individuelle ni de
+  renouvellement automatique sans base de données/authentification externe.

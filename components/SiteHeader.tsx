@@ -31,6 +31,7 @@ export default function SiteHeader() {
         <Link href="/bibliotheque">Bibliothèque PDF</Link>
         <Link href="/carte">Carte météo</Link>
         <Link href="/abonnement">Abonnements</Link>
+        <Link href="/espace-client">Espace client 🔒</Link>
       </nav>
       <Link className="navbtn" href="/soutenir">Soutenir ♥</Link>
     </header>

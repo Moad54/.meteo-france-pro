@@ -6,7 +6,7 @@ import { pdfDocuments } from "../lib/pdfs";
 const plans = [
   { id: "normal", name: "NORMAL", price: "19", desc: "Pour découvrir les bases.", items: ["Fondamentaux de la météorologie", "Température et précipitations", "Nuages et vents", "Vocabulaire météo français", "Quiz de validation"] },
   { id: "pro", name: "PRO", price: "39", desc: "Pour approfondir l'analyse météo.", items: ["Tout NORMAL", "Orages et perturbations", "Dépressions et anticyclones", "Cartes météo et satellites", "Modèles GFS et ECMWF", "Exercices avancés"] },
-  { id: "pro-max", name: "PRO MAX", price: "69", desc: "Le parcours avancé complet.", items: ["Tout PRO", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
+  { id: "pro-max", name: "PRO MAX", price: "69", desc: "Le parcours avancé complet.", items: ["Tout PRO","Bibliothèque complète + Maroc + quiz", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
 ];
 
 export default function Home() {
@@ -99,7 +99,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="note">Tarifs de démonstration en euros. L'activation automatique des accès premium nécessite encore une base de données et un système de comptes utilisateurs.</p>
+        <p className="note">Après paiement PayPal vérifié, vous recevez immédiatement votre code d'accès personnel à la bibliothèque des abonnés, valable 31 jours selon la formule choisie.</p>
       </section>
     </main>
   );

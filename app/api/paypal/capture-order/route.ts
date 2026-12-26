@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { paypalItems } from "../../../../lib/paypal-catalog";
 import { paypalAuth, paypalBase } from "../../../../lib/paypal-server";
+import { ACCESS_COOKIE, issueAccessToken } from "../../../../lib/access";
 
 export const runtime = "nodejs";
 
@@ -29,14 +30,23 @@ export async function POST(req: NextRequest) {
       capture?.amount?.value !== item.amount
     )
       return NextResponse.json({ error: "Paiement non vérifié." }, { status: 400 });
-    return NextResponse.json({
+    // Paiement vérifié : émission du jeton d'accès bibliothèque (plans uniquement).
+    const accessCode = item.kind === "plan" && item.tier ? issueAccessToken(item.id, item.tier, capture.id) : null;
+    const res = NextResponse.json({
       status: "COMPLETED",
       captureID: capture.id,
       plan: item.name,
+      accessCode,
       message: item.kind === "support"
         ? "Merci pour votre soutien !"
-        : "Paiement vérifié. L'activation automatique du compte nécessite une base de données.",
+        : accessCode
+          ? "Paiement vérifié : votre accès à la bibliothèque est actif. Conservez votre code d'accès personnel."
+          : "Paiement vérifié, mais l'accès automatique n'est pas encore configuré (ACCESS_TOKEN_SECRET manquant côté serveur). Contactez-nous avec votre numéro de capture.",
     });
+    if (accessCode) res.cookies.set(ACCESS_COOKIE, accessCode, {
+      httpOnly: true, secure: process.env.NODE_ENV === "production", sameSite: "lax", path: "/", maxAge: 31 * 86400,
+    });
+    return res;
   } catch (e) {
     return NextResponse.json({ error: e instanceof Error ? e.message : "Erreur serveur" }, { status: 500 });
   }

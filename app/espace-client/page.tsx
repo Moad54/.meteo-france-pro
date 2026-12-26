@@ -1,0 +1,64 @@
+import Link from "next/link";
+import { currentAccess, tierName } from "../../lib/access";
+import { libraryItems, libraryCategories } from "../../lib/library";
+import AccessRestore from "../../components/AccessRestore";
+export const metadata = { title: "Espace client — Bibliothèque des abonnés", robots: { index: false } };
+export const dynamic = "force-dynamic";
+export default function EspaceClient() {
+  const access = currentAccess();
+  if (!access) return (
+    <main>
+      <section className="pageHero"><label>ESPACE CLIENT</label>
+        <h1>La bibliothèque est <em>réservée aux abonnés.</em></h1>
+        <p>Cours PDF, analyses ECMWF/GFS, satellite et radar, climat du Maroc, exercices et quiz : un contenu exclusif, accessible après l&apos;achat d&apos;une formule.</p>
+      </section>
+      <section className="section">
+        <div className="lockedGrid">
+          <div className="notice">🔒 Vous n&apos;êtes pas connecté comme abonné. Choisissez une formule pour recevoir immédiatement votre code d&apos;accès personnel, ou activez le code déjà reçu.</div>
+          <AccessRestore />
+          <p><Link className="btn" href="/#offres">Voir les formules NORMAL · PRO · PRO MAX</Link></p>
+        </div>
+      </section>
+    </main>
+  );
+  const unlocked = libraryItems.filter((i) => access.tier >= i.minTier);
+  return (
+    <main>
+      <section className="pageHero"><label>ESPACE CLIENT · {tierName(access.tier)}</label>
+        <h1>Bienvenue dans votre <em>bibliothèque.</em></h1>
+        <p>Formule {tierName(access.tier)} active jusqu&apos;au {new Date(access.exp * 1000).toLocaleDateString("fr-FR")}. {unlocked.length} documents débloqués sur {libraryItems.length}.</p>
+      </section>
+      <section className="section">
+        {libraryCategories.map((cat) => {
+          const items = libraryItems.filter((i) => i.category === cat);
+          if (!items.length) return null;
+          return (
+            <div key={cat} className="libCategory">
+              <h2>{cat}</h2>
+              <div className="pdfGrid">
+                {items.map((i) => {
+                  const open = access.tier >= i.minTier;
+                  return (
+                    <article key={i.id} className={"pdfCard" + (open ? "" : " lockedCard")}>
+                      <div className="pdfCover"><span>{open ? i.icon : "🔒"}</span><small>{i.kind.toUpperCase()}</small></div>
+                      <div className="pdfBody">
+                        <div className="pdfMeta">{i.level} · Formule {tierName(i.minTier)}+</div>
+                        <h3>{i.title}</h3><p>{i.description}</p>
+                        <div className="pdfActions">
+                          {open ? <>
+                            <Link className="btn small" href={`/espace-client/${i.id}`}>Lire</Link>
+                            <a className="btn small ghost" href={`/api/library/download/${i.id}`}>Télécharger le PDF</a>
+                          </> : <Link className="btn small ghost" href="/#offres">Passer à {tierName(i.minTier)}</Link>}
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </section>
+    </main>
+  );
+}
