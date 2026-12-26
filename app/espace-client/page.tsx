@@ -2,6 +2,7 @@ import Link from "next/link";
 import { currentAccess, tierName } from "../../lib/access";
 import { libraryItems, libraryCategories } from "../../lib/library";
 import AccessRestore from "../../components/AccessRestore";
+import OwnerAccess from "../../components/OwnerAccess";
 export const metadata = { title: "Espace client — Bibliothèque des abonnés", robots: { index: false } };
 export const dynamic = "force-dynamic";
 export default function EspaceClient() {
@@ -16,6 +17,7 @@ export default function EspaceClient() {
         <div className="lockedGrid">
           <div className="notice">🔒 Vous n&apos;êtes pas connecté comme abonné. Choisissez une formule pour recevoir immédiatement votre code d&apos;accès personnel, ou activez le code déjà reçu.</div>
           <AccessRestore />
+          <OwnerAccess />
           <p><Link className="btn" href="/#offres">Voir les formules NORMAL · PRO · PRO MAX</Link></p>
         </div>
       </section>
