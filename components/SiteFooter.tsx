@@ -17,7 +17,6 @@ export default function SiteFooter() {
         <Link href="/carte">Carte météo</Link>
         <Link href="/abonnement">Abonnements</Link>
         <Link href="/soutenir">Soutenir</Link>
-        <Link href="/admin">Administration</Link>
       </nav>
       <small>© 2026 Météo France Pro — Comprendre le temps, anticiper l'avenir. Les contenus pédagogiques ne remplacent pas les bulletins et vigilances officiels.</small>
     </footer>
