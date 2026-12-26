@@ -1,0 +1,71 @@
+"use client";
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { bookTopics, bookPages, ui, type Lang } from "../lib/books";
+
+const tierName = (t: number) => (t >= 3 ? "PRO MAX" : t === 2 ? "PRO" : "NORMAL");
+
+export default function BookLibrary({ accessTier = 0 }: { accessTier?: number }) {
+  const [lang, setLang] = useState<Lang>("fr");
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("all");
+  const [level, setLevel] = useState("all");
+  const t = ui[lang];
+
+  const categories = useMemo(() => Array.from(new Set(bookTopics.map((b) => b[`category_${lang}`]))), [lang]);
+  const levels = useMemo(() => Array.from(new Set(bookTopics.map((b) => b[`level_${lang}`]))), [lang]);
+  const books = bookTopics.filter((b) =>
+    (category === "all" || b[`category_${lang}`] === category) &&
+    (level === "all" || b[`level_${lang}`] === level) &&
+    (b[`title_${lang}`] + b[`description_${lang}`] + b[`category_${lang}`]).toLowerCase().includes(query.toLowerCase()));
+
+  return (
+    <div>
+      <div className="langToggle" role="group" aria-label="Language / Langue">
+        <button type="button" className={lang === "en" ? "active" : ""} onClick={() => { setLang("en"); setCategory("all"); setLevel("all"); }}>🇬🇧 English</button>
+        <button type="button" className={lang === "fr" ? "active" : ""} onClick={() => { setLang("fr"); setCategory("all"); setLevel("all"); }}>🇫🇷 Français</button>
+      </div>
+      <h2 className="libTitle">{t.library}</h2>
+      <p className="intro">{t.heroText}</p>
+      <div className="pdfTools">
+        <input type="search" placeholder={t.search} value={query} onChange={(e) => setQuery(e.target.value)} aria-label={t.search} />
+        <div className="chipRow" role="group" aria-label={t.category}>
+          <button type="button" className={"chip" + (category === "all" ? " active" : "")} onClick={() => setCategory("all")}>{t.all}</button>
+          {categories.map((c) => <button key={c} type="button" className={"chip" + (category === c ? " active" : "")} onClick={() => setCategory(c)}>{c}</button>)}
+        </div>
+        <div className="chipRow" role="group" aria-label={t.level}>
+          <button type="button" className={"chip" + (level === "all" ? " active" : "")} onClick={() => setLevel("all")}>{t.all}</button>
+          {levels.map((l) => <button key={l} type="button" className={"chip" + (level === l ? " active" : "")} onClick={() => setLevel(l)}>{l}</button>)}
+        </div>
+      </div>
+      {books.length === 0 ? <div className="emptyState"><p>{t.noResult}</p></div> : (
+        <div className="pdfGrid">
+          {books.map((b) => {
+            const open = accessTier >= b.tier;
+            return (
+              <article key={b.slug} className={"pdfCard" + (open ? "" : " lockedCard")}>
+                <div className="pdfCover bookCover" style={{ background: `linear-gradient(150deg,hsl(${b.hue},72%,20%),hsl(${b.hue},68%,38%) 60%,hsl(${(b.hue + 40) % 360},75%,52%))` }}>
+                  <span>{open ? b.icon : "🔒"}</span>
+                  <small>{open ? "PDF" : t.locked.toUpperCase()}</small>
+                  <em>{b[`title_${lang}`]}</em>
+                </div>
+                <div className="pdfBody">
+                  <div className="pdfMeta">{b[`category_${lang}`]} · {b[`level_${lang}`]} · {tierName(b.tier)}+ · {bookPages(b.slug, lang)} {t.pages}</div>
+                  <h3>{b[`title_${lang}`]}</h3>
+                  <p>{b[`description_${lang}`]}</p>
+                  <div className="pdfMeta">{t.chapters}</div>
+                  <div className="pdfActions">
+                    {open ? <>
+                      <Link className="btn small" href={`/espace-client/book-${b.slug}?lang=${lang}`}>{t.read}</Link>
+                      <a className="btn small ghost" href={`/api/library/download/book-${b.slug}?lang=${lang}`}>{t.download}</a>
+                    </> : <Link className="btn small ghost" href="/#offres">{t.unlock} {tierName(b.tier)}</Link>}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}

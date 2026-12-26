@@ -3,6 +3,7 @@ import { currentAccess, tierName } from "../../lib/access";
 import { libraryItems, libraryCategories } from "../../lib/library";
 import AccessRestore from "../../components/AccessRestore";
 import OwnerAccess from "../../components/OwnerAccess";
+import BookLibrary from "../../components/BookLibrary";
 export const metadata = { title: "Espace client — Bibliothèque des abonnés", robots: { index: false } };
 export const dynamic = "force-dynamic";
 export default function EspaceClient() {
@@ -31,6 +32,8 @@ export default function EspaceClient() {
         <p>Formule {tierName(access.tier)} active jusqu&apos;au {new Date(access.exp * 1000).toLocaleDateString("fr-FR")}. {unlocked.length} documents débloqués sur {libraryItems.length}.</p>
       </section>
       <section className="section">
+        <BookLibrary accessTier={access.tier} />
+        <div style={{height:56}} />
         {libraryCategories.map((cat) => {
           const items = libraryItems.filter((i) => i.category === cat);
           if (!items.length) return null;

@@ -1,0 +1,82 @@
+{
+ "introduction-to-meteorology": {
+  "en": 20,
+  "fr": 22
+ },
+ "how-weather-forms": {
+  "en": 20,
+  "fr": 22
+ },
+ "atmospheric-physics": {
+  "en": 20,
+  "fr": 22
+ },
+ "cloud-formation-and-classification": {
+  "en": 20,
+  "fr": 21
+ },
+ "fog-formation-and-types": {
+  "en": 20,
+  "fr": 22
+ },
+ "rain-formation-and-precipitation": {
+  "en": 22,
+  "fr": 23
+ },
+ "snow-and-hail-formation": {
+  "en": 22,
+  "fr": 23
+ },
+ "atmospheric-pressure-and-wind": {
+  "en": 22,
+  "fr": 23
+ },
+ "air-masses-and-fronts": {
+  "en": 22,
+  "fr": 23
+ },
+ "thunderstorms-and-lightning": {
+  "en": 22,
+  "fr": 23
+ },
+ "cyclones-and-anticyclones": {
+  "en": 20,
+  "fr": 23
+ },
+ "weather-forecasting": {
+  "en": 22,
+  "fr": 23
+ },
+ "satellite-meteorology": {
+  "en": 20,
+  "fr": 23
+ },
+ "weather-radar-technology": {
+  "en": 21,
+  "fr": 23
+ },
+ "numerical-weather-prediction-models": {
+  "en": 22,
+  "fr": 23
+ },
+ "climate-and-climate-change": {
+  "en": 22,
+  "fr": 23
+ },
+ "synoptic-meteorology": {
+  "en": 21,
+  "fr": 22
+ },
+ "mountain-meteorology": {
+  "en": 21,
+  "fr": 22
+ },
+ "desert-meteorology": {
+  "en": 21,
+  "fr": 22
+ },
+ "oceanic-meteorology": {
+  "en": 20,
+  "fr": 23
+ }
+}

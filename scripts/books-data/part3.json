@@ -1,0 +1,572 @@
+[
+  {
+    "applications_en": "Forecasters track cyclones and anticyclones to issue warnings for storms, heavy rain, snow, heat and frost, and to guide aviation, shipping and energy planning. Recognising the position of fronts, the shape of isobars and the movement of upper-air troughs and ridges allows a reliable first estimate of wind direction, temperature change and the timing of precipitation.",
+    "applications_fr": "Les prévisionnistes suivent les cyclones et les anticyclones pour émettre des alertes de tempête, de fortes pluies, de neige, de chaleur et de gel, et pour guider l'aviation, la navigation et la planification énergétique. Reconnaître la position des fronts, la forme des isobares et le déplacement des talwegs et des dorsales d'altitude permet une première estimation fiable de la direction du vent, de l'évolution de la température et du moment des précipitations.",
+    "category_en": "Atmospheric Dynamics",
+    "category_fr": "Dynamique atmosphérique",
+    "chapters_en": [
+      "Pressure, Isobars and the Wind Balance",
+      "The Polar Front and Baroclinic Instability",
+      "Life Cycle of a Mid-Latitude Cyclone",
+      "Fronts, Warm Sectors and Occlusion",
+      "Anticyclones, Subsidence and Inversions",
+      "Blocking Patterns and Persistent Weather",
+      "Tropical Cyclones and Ocean Heat",
+      "Reading Surface and Upper-Air Charts"
+    ],
+    "chapters_fr": [
+      "Pression, isobares et équilibre du vent",
+      "Le front polaire et l'instabilité barocline",
+      "Cycle de vie d'un cyclone des latitudes moyennes",
+      "Fronts, secteurs chauds et occlusion",
+      "Anticyclones, subsidence et inversions",
+      "Situations de blocage et temps persistant",
+      "Cyclones tropicaux et chaleur océanique",
+      "Lire les cartes de surface et d'altitude"
+    ],
+    "concepts": [
+      {
+        "def_en": "A low-pressure system around which winds circulate anticlockwise in the Northern Hemisphere. It is often associated with rising air, cloud and precipitation.",
+        "def_fr": "Système de basse pression autour duquel les vents circulent dans le sens inverse des aiguilles d'une montre dans l'hémisphère nord. Il est souvent associé à de l'air ascendant, à des nuages et à des précipitations.",
+        "term_en": "Cyclone",
+        "term_fr": "Cyclone"
+      },
+      {
+        "def_en": "A high-pressure system around which winds circulate clockwise in the Northern Hemisphere. Subsiding air within it usually favours dry, settled weather.",
+        "def_fr": "Système de haute pression autour duquel les vents circulent dans le sens des aiguilles d'une montre dans l'hémisphère nord. L'air subsident qu'il contient favorise généralement un temps sec et stable.",
+        "term_en": "Anticyclone",
+        "term_fr": "Anticyclone"
+      },
+      {
+        "def_en": "A line joining places with equal atmospheric pressure, usually reduced to sea level. Closely spaced isobars indicate a steep pressure gradient and strong winds.",
+        "def_fr": "Ligne reliant les lieux ayant la même pression atmosphérique, généralement réduite au niveau de la mer. Des isobares resserrées indiquent un gradient de pression marqué et des vents forts.",
+        "term_en": "Isobar",
+        "term_fr": "Isobare"
+      },
+      {
+        "def_en": "The theoretical wind resulting from a balance between the pressure-gradient force and the Coriolis force. It blows parallel to the isobars above the friction layer.",
+        "def_fr": "Vent théorique résultant de l'équilibre entre la force du gradient de pression et la force de Coriolis. Il souffle parallèlement aux isobares au-dessus de la couche de frottement.",
+        "term_en": "Geostrophic wind",
+        "term_fr": "Vent géostrophique"
+      },
+      {
+        "def_en": "A front formed when a cold front catches up with a warm front and lifts the warm air mass off the surface. It often marks the mature stage of a mid-latitude cyclone.",
+        "def_fr": "Front formé lorsqu'un front froid rattrape un front chaud et soulève la masse d'air chaud au-dessus de la surface. Il marque souvent le stade de maturité d'un cyclone des latitudes moyennes.",
+        "term_en": "Occluded front",
+        "term_fr": "Front occlus"
+      },
+      {
+        "def_en": "A persistent anticyclone that obstructs the usual west-to-east flow of weather systems. It can produce prolonged heatwaves, droughts or cold spells depending on its position and season.",
+        "def_fr": "Anticyclone persistant qui entrave la circulation habituelle des systèmes météorologiques d'ouest en est. Il peut produire des vagues de chaleur, des sécheresses ou des vagues de froid prolongées selon sa position et la saison.",
+        "term_en": "Blocking high",
+        "term_fr": "Anticyclone de blocage"
+      }
+    ],
+    "description_en": "Explore how rotating pressure systems form, move and decay in the mid-latitudes and tropics. Learn to read isobars, fronts and upper-air charts to anticipate wind, cloud and rainfall.",
+    "description_fr": "Découvrez comment les systèmes de pression rotatifs se forment, se déplacent et s'affaiblissent aux latitudes moyennes et sous les tropiques. Apprenez à lire les isobares, les fronts et les cartes d'altitude pour anticiper le vent, les nuages et les précipitations.",
+    "examples_en": "The North Atlantic storm track illustrates the classic life cycle. In winter, cyclones deepen rapidly near the strong temperature contrast off the east coast of North America, travel northeastward with the jet stream, and bring successive bands of rain and strong winds to western Europe. Explosive deepening, sometimes called bombogenesis, occurs when central pressure falls by at least 24 hectopascals in 24 hours, producing destructive gusts and coastal flooding.\n\nA contrasting example is a summer blocking high over Europe. Descending air suppresses cloud, sunshine heats the ground day after day, and weak winds prevent the heat from dispersing, creating a heatwave. In winter, the Siberian high can send very cold continental air westward, while a stationary high over the same region may also produce persistent fog beneath a temperature inversion.",
+    "examples_fr": "La trajectoire des tempêtes de l'Atlantique Nord illustre le cycle de vie classique. En hiver, les cyclones se creusent rapidement près du fort contraste de température au large de la côte est de l'Amérique du Nord, se déplacent vers le nord-est avec le courant-jet et apportent des bandes successives de pluie et de vents forts sur l'Europe de l'Ouest. Un creusement explosif se produit lorsque la pression centrale baisse d'au moins 24 hectopascals en 24 heures, engendrant des rafales destructrices et des submersions côtières.\n\nUn exemple opposé est celui d'un anticyclone de blocage estival sur l'Europe. L'air descendant inhibe les nuages, le soleil réchauffe le sol jour après jour et des vents faibles empêchent la chaleur de se disperser, créant une vague de chaleur. En hiver, l'anticyclone de Sibérie peut envoyer de l'air continental très froid vers l'ouest, tandis qu'un anticyclone stationnaire sur une même région peut aussi produire un brouillard persistant sous une inversion de température.",
+    "hue": 210,
+    "icon": "🌀",
+    "intro_en": "A cyclone is a region where surface pressure is lower than its surroundings, while an anticyclone is a region where it is higher. Air does not simply rush straight into a low or out of a high, because the rotation of the Earth deflects moving air through the Coriolis effect. In the Northern Hemisphere, surface winds therefore circulate anticlockwise around a cyclone and clockwise around an anticyclone, with the directions reversed in the Southern Hemisphere. The spacing of isobars on a weather chart reveals the pressure gradient: closely packed isobars mean strong winds, while widely spaced isobars mean light winds.\n\nThese systems are not merely surface features. A mid-latitude cyclone is coupled to waves in the upper troposphere, especially the jet stream, where divergence aloft removes air from the column and allows surface pressure to fall. Warm and cold fronts wrap around the centre, lifting moist air, producing cloud bands and precipitation, and then drawing colder air behind the system. An anticyclone, by contrast, is usually associated with descending air that warms and dries as it sinks, suppressing cloud formation and favouring clear skies, although winter inversions beneath a high can trap fog and pollution.\n\nTropical cyclones are a distinct, more intense family powered mainly by heat and moisture from warm ocean water, not by horizontal temperature contrasts. Understanding the life cycle of both families, from formation to decay, is central to forecasting storms, heatwaves, cold spells and everyday weather.",
+    "intro_fr": "Un cyclone est une région où la pression de surface est plus basse que dans son environnement, tandis qu'un anticyclone est une région où elle est plus élevée. L'air ne se précipite pas directement vers le centre d'une dépression, car la rotation de la Terre le dévie par l'effet de Coriolis. Dans l'hémisphère nord, les vents circulent donc dans le sens inverse des aiguilles d'une montre autour d'un cyclone et dans le sens des aiguilles d'une montre autour d'un anticyclone, avec des sens inversés dans l'hémisphère sud. Des isobares resserrées indiquent des vents forts, des isobares espacées des vents faibles.\n\nCes systèmes ne sont pas seulement des phénomènes de surface. Un cyclone des latitudes moyennes est couplé aux ondes de la haute troposphère, notamment au courant-jet, où la divergence en altitude évacue l'air de la colonne et permet à la pression de baisser. Les fronts chaud et froid s'enroulent autour du centre, soulèvent l'air humide et produisent nuages et précipitations. Un anticyclone est au contraire associé à un air descendant qui se réchauffe et s'assèche, inhibant les nuages et favorisant un ciel dégagé, même si ses inversions hivernales peuvent piéger brouillard et pollution.\n\nLes cyclones tropicaux forment une famille distincte et plus intense, alimentée par la chaleur et l'humidité des eaux océaniques chaudes plutôt que par les contrastes de température. Comprendre le cycle de vie de ces deux familles, de leur formation à leur déclin, est essentiel pour prévoir tempêtes, vagues de chaleur, vagues de froid et temps quotidien.",
+    "level_en": "Intermediate",
+    "level_fr": "Intermédiaire",
+    "mechanisms_en": "Mid-latitude cyclones commonly develop along the polar front, where cold polar air meets warmer subtropical air. A small wave on this temperature boundary can amplify through baroclinic instability: upper-level divergence ahead of a trough removes mass from the air column, surface pressure falls, and surface convergence feeds warm, moist air into the developing low. As the system deepens, the warm sector narrows, the cold front advances faster than the warm front, and occlusion eventually cuts off the supply of warm air, after which the cyclone gradually fills and weakens.\n\nAnticyclones form where air converges aloft and subsides, increasing surface pressure. Cold highs can build over continents in winter as dense air accumulates, while warm subtropical highs, such as the Azores high, are maintained by large-scale descent in the Hadley circulation. Friction near the ground turns surface winds slightly across the isobars, outward from a high and inward toward a low, which helps explain why lows tend to fill unless upper-air processes continue to remove air from the column.",
+    "mechanisms_fr": "Les cyclones des latitudes moyennes se développent généralement le long du front polaire, où l'air polaire froid rencontre l'air subtropical plus chaud. Une petite ondulation sur cette limite de température peut s'amplifier par instabilité barocline : la divergence en altitude à l'avant d'un talweg retire de la masse de la colonne d'air, la pression de surface baisse et la convergence de surface alimente la dépression en formation en air chaud et humide. À mesure que le système se creuse, le secteur chaud se rétrécit, le front froid avance plus vite que le front chaud et l'occlusion finit par couper l'alimentation en air chaud, après quoi le cyclone se comble et s'affaiblit progressivement.\n\nLes anticyclones se forment là où l'air converge en altitude et subsiste en descendant, ce qui augmente la pression de surface. Des anticyclones froids peuvent se constituer sur les continents en hiver lorsque l'air dense s'accumule, tandis que les anticyclones subtropicaux chauds, comme l'anticyclone des Açores, sont entretenus par la subsidence à grande échelle de la circulation de Hadley. Le frottement près du sol dévie légèrement les vents de surface à travers les isobares, vers l'extérieur d'un anticyclone et vers l'intérieur d'une dépression, ce qui explique pourquoi les dépressions tendent à se combler sauf si les processus d'altitude continuent d'évacuer l'air de la colonne.",
+    "quiz": [
+      {
+        "a_en": "Anticlockwise, spiralling slightly inward because of friction.",
+        "a_fr": "Dans le sens inverse des aiguilles d'une montre, en spiralant légèrement vers l'intérieur à cause du frottement.",
+        "q_en": "In the Northern Hemisphere, in which direction do surface winds circulate around a cyclone?",
+        "q_fr": "Dans l'hémisphère nord, dans quel sens les vents de surface circulent-ils autour d'un cyclone ?"
+      },
+      {
+        "a_en": "A steep pressure gradient and strong winds.",
+        "a_fr": "Un gradient de pression marqué et des vents forts.",
+        "q_en": "What do closely spaced isobars indicate?",
+        "q_fr": "Qu'indiquent des isobares resserrées ?"
+      },
+      {
+        "a_en": "Air subsides within it, warming and drying as it descends and suppressing cloud formation.",
+        "a_fr": "L'air y subsiste en descendant, se réchauffe et s'assèche, ce qui inhibe la formation des nuages.",
+        "q_en": "Why does an anticyclone usually bring settled weather?",
+        "q_fr": "Pourquoi un anticyclone apporte-t-il généralement un temps stable ?"
+      },
+      {
+        "a_en": "A front formed when a cold front catches a warm front and lifts the warm air off the surface.",
+        "a_fr": "Un front formé lorsqu'un front froid rattrape un front chaud et soulève l'air chaud au-dessus de la surface.",
+        "q_en": "What is an occluded front?",
+        "q_fr": "Qu'est-ce qu'un front occlus ?"
+      },
+      {
+        "a_en": "Heat and moisture drawn from warm ocean water, released as latent heat when water vapour condenses.",
+        "a_fr": "La chaleur et l'humidité prélevées sur les eaux océaniques chaudes, libérées sous forme de chaleur latente lorsque la vapeur d'eau se condense.",
+        "q_en": "What mainly powers a tropical cyclone?",
+        "q_fr": "Qu'est-ce qui alimente principalement un cyclone tropical ?"
+      }
+    ],
+    "slug": "cyclones-and-anticyclones",
+    "subtitle_en": "Low and high pressure systems that organise the weather",
+    "subtitle_fr": "Les systèmes de basse et de haute pression qui organisent le temps",
+    "tier": 1,
+    "title_en": "Cyclones and Anticyclones",
+    "title_fr": "Cyclones et anticyclones"
+  },
+  {
+    "applications_en": "Forecasts protect life and property through storm, flood, heat and avalanche warnings, and they support aviation, shipping, agriculture, construction, energy production and major events. Good communication matters as much as good science: stating the most likely outcome, the plausible alternatives and the time of the next update helps people make proportionate decisions.",
+    "applications_fr": "Les prévisions protègent les vies et les biens grâce aux alertes de tempête, d'inondation, de chaleur et d'avalanche, et elles soutiennent l'aviation, la navigation, l'agriculture, la construction, la production d'énergie et les grands événements. Une bonne communication compte autant qu'une bonne science : indiquer le résultat le plus probable, les alternatives plausibles et l'heure de la prochaine mise à jour aide les gens à prendre des décisions proportionnées.",
+    "category_en": "Forecasting Practice",
+    "category_fr": "Pratique de la prévision",
+    "chapters_en": [
+      "The Global Observing Network",
+      "Analysing the Current Atmosphere",
+      "From Models to Forecast Charts",
+      "Ensembles and Measuring Uncertainty",
+      "Nowcasting with Radar and Satellites",
+      "Local Effects and Human Expertise",
+      "Warnings, Risk and Public Communication",
+      "Verification and Forecast Improvement"
+    ],
+    "chapters_fr": [
+      "Le réseau mondial d'observation",
+      "Analyser l'atmosphère actuelle",
+      "Des modèles aux cartes de prévision",
+      "Ensembles et mesure de l'incertitude",
+      "Prévision immédiate par radar et satellite",
+      "Effets locaux et expertise humaine",
+      "Alertes, risque et communication publique",
+      "Vérification et amélioration des prévisions"
+    ],
+    "concepts": [
+      {
+        "def_en": "The process of combining observations with a short previous forecast to produce the best estimate of the current state of the atmosphere. It provides the initial conditions for a new model run.",
+        "def_fr": "Processus consistant à combiner les observations avec une prévision précédente à courte échéance pour produire la meilleure estimation de l'état actuel de l'atmosphère. Elle fournit les conditions initiales d'une nouvelle simulation du modèle.",
+        "term_en": "Data assimilation",
+        "term_fr": "Assimilation de données"
+      },
+      {
+        "def_en": "Very short-range forecasting, typically for the next few hours, based mainly on radar, satellite and surface observations. It is essential for thunderstorms, fog and rapidly changing hazards.",
+        "def_fr": "Prévision à très courte échéance, généralement pour les prochaines heures, fondée principalement sur le radar, le satellite et les observations de surface. Elle est essentielle pour les orages, le brouillard et les dangers à évolution rapide.",
+        "term_en": "Nowcasting",
+        "term_fr": "Prévision immédiate"
+      },
+      {
+        "def_en": "A set of model runs started from slightly different conditions or with varied model physics. The spread among members indicates forecast uncertainty.",
+        "def_fr": "Ensemble de simulations de modèle lancées à partir de conditions légèrement différentes ou avec une physique du modèle variée. La dispersion entre les membres indique l'incertitude de la prévision.",
+        "term_en": "Ensemble forecast",
+        "term_fr": "Prévision d'ensemble"
+      },
+      {
+        "def_en": "The chance that measurable precipitation will occur at a given place during a stated period. A 40 percent value does not mean rain over 40 percent of the area.",
+        "def_fr": "Probabilité que des précipitations mesurables se produisent en un lieu donné pendant une période indiquée. Une valeur de 40 pour cent ne signifie pas de la pluie sur 40 pour cent de la zone.",
+        "term_en": "Probability of precipitation",
+        "term_fr": "Probabilité de précipitations"
+      },
+      {
+        "def_en": "A systematic tendency of a model to overestimate or underestimate a quantity, such as night-time temperature in valleys. Forecasters and statistical post-processing correct for known biases.",
+        "def_fr": "Tendance systématique d'un modèle à surestimer ou à sous-estimer une grandeur, comme la température nocturne dans les vallées. Les prévisionnistes et le post-traitement statistique corrigent les biais connus.",
+        "term_en": "Model bias",
+        "term_fr": "Biais du modèle"
+      },
+      {
+        "def_en": "The objective comparison of forecasts with later observations using scores for accuracy and reliability. It shows whether forecasts are improving and where they fail.",
+        "def_fr": "Comparaison objective des prévisions avec les observations ultérieures à l'aide de scores de précision et de fiabilité. Elle montre si les prévisions s'améliorent et où elles échouent.",
+        "term_en": "Verification",
+        "term_fr": "Vérification"
+      }
+    ],
+    "description_en": "Follow the complete forecasting chain, from surface stations, balloons and satellites to numerical models and human expertise. Learn how uncertainty is measured and communicated honestly to the public.",
+    "description_fr": "Suivez la chaîne complète de la prévision, des stations de surface, des ballons et des satellites jusqu'aux modèles numériques et à l'expertise humaine. Apprenez comment l'incertitude est mesurée et communiquée honnêtement au public.",
+    "examples_en": "Before a winter storm reaches France, forecasters may see several ensemble members placing the low-pressure centre over the Channel while others keep it farther south. That difference decides whether a region receives rain, wet snow or mainly strong wind, so the public forecast emphasises a range of scenarios and updates it as radar and surface observations confirm the track. The same approach governs thunderstorm outlooks, where ingredients such as instability and wind shear may be present even though the exact town affected cannot be known hours ahead.\n\nAviation forecasts show the value of precision. Pilots need wind, visibility, cloud base, icing and turbulence for specific airfields and flight levels, updated frequently and expressed in standard codes. Farmers, by contrast, may need soil-moisture and frost probabilities several days ahead to plan sowing, spraying or harvest.",
+    "examples_fr": "Avant qu'une tempête hivernale n'atteigne la France, les prévisionnistes peuvent voir plusieurs membres d'ensemble placer le centre de basse pression sur la Manche tandis que d'autres le maintiennent plus au sud. Cette différence décide si une région recevra de la pluie, de la neige mouillée ou principalement un vent fort, de sorte que la prévision publique met l'accent sur une gamme de scénarios et la met à jour à mesure que le radar et les observations de surface confirment la trajectoire. La même approche régit les prévisions d'orages, où des ingrédients comme l'instabilité et le cisaillement du vent peuvent être présents même si la commune exactement touchée ne peut pas être connue des heures à l'avance.\n\nLes prévisions aéronautiques montrent la valeur de la précision. Les pilotes ont besoin du vent, de la visibilité, de la base des nuages, du givrage et de la turbulence pour des aérodromes et des niveaux de vol précis, mis à jour fréquemment et exprimés en codes normalisés. Les agriculteurs, en revanche, peuvent avoir besoin de probabilités d'humidité du sol et de gel plusieurs jours à l'avance pour planifier les semis, les traitements ou la récolte.",
+    "hue": 150,
+    "icon": "🔮",
+    "intro_en": "Weather forecasting is the scientific prediction of atmospheric conditions at a future time and place. It begins with observations: surface stations measure temperature, pressure, wind and rainfall, weather balloons profile the atmosphere as they rise, aircraft and ships report conditions along their routes, and satellites and radars watch clouds and precipitation from above. These data are checked for errors and combined into a three-dimensional picture of the current atmosphere, a process called data assimilation.\n\nThat picture becomes the starting point for numerical weather prediction models, which solve equations describing motion, heat and moisture on a grid covering the globe or a region. Because the atmosphere is chaotic, small errors in the starting conditions grow with time, so modern centres run ensembles of many forecasts with slightly different starting conditions or model settings. The spread of the ensemble shows how confident forecasters can be: a tight cluster suggests a predictable situation, while widely diverging outcomes signal high uncertainty.\n\nHuman forecasters then interpret model output, compare it with observations and local knowledge, and correct known biases such as fog in a valley or sea-breeze timing on a coast. The final product is not just a temperature or an icon, but a judgement about risk, expressed through probabilities, warnings and clear explanations of what may change.",
+    "intro_fr": "La prévision météorologique est la prédiction scientifique des conditions atmosphériques à un moment et en un lieu futurs. Elle commence par les observations : les stations de surface mesurent température, pression, vent et précipitations, les ballons-sondes décrivent l'atmosphère en altitude, les avions et les navires signalent les conditions rencontrées, et les satellites et radars surveillent nuages et précipitations. Ces données sont contrôlées, puis combinées en une image tridimensionnelle de l'atmosphère actuelle : l'assimilation de données.\n\nCette image est le point de départ des modèles numériques, qui résolvent des équations décrivant mouvement, chaleur et humidité sur une grille couvrant le globe ou une région. L'atmosphère étant chaotique, de petites erreurs initiales grandissent avec le temps. Les centres modernes exécutent donc des ensembles de prévisions aux conditions initiales légèrement différentes. Leur dispersion indique la confiance possible : un regroupement resserré suggère une situation prévisible, des résultats divergents une forte incertitude.\n\nLes prévisionnistes interprètent ensuite les sorties des modèles, les comparent aux observations et à leur connaissance locale, et corrigent les biais connus, comme le brouillard de vallée ou l'heure de la brise de mer. Le produit final n'est pas seulement une température ou un pictogramme, mais un jugement sur le risque, exprimé par des probabilités, des alertes et des explications claires.",
+    "level_en": "Beginner",
+    "level_fr": "Débutant",
+    "mechanisms_en": "An operational forecast follows a repeating cycle. Observations arrive continuously from a global network coordinated through the World Meteorological Organization, are quality-controlled, and are assimilated into an analysis. A global model then predicts the large-scale flow for days ahead, while higher-resolution regional models refine local detail such as convective showers, coastal winds and mountain effects. Forecasters examine several models and ensembles rather than trusting a single run, looking for consistent signals and for plausible extreme outcomes.\n\nUncertainty grows because the atmosphere is sensitive to initial conditions and because models approximate processes smaller than their grid spacing, such as individual cumulus clouds and turbulence. Statistical post-processing calibrates raw model output against past performance, converting it into probabilities for rain, frost or damaging gusts. Warnings are issued when the combination of probability and potential impact crosses agreed thresholds, which is why a low-probability but life-threatening event may still require an alert.",
+    "mechanisms_fr": "Une prévision opérationnelle suit un cycle répétitif. Les observations arrivent en continu d'un réseau mondial coordonné par l'Organisation météorologique mondiale, sont soumises à un contrôle qualité et sont assimilées dans une analyse. Un modèle global prévoit ensuite la circulation à grande échelle pour les jours à venir, tandis que des modèles régionaux à plus haute résolution affinent les détails locaux comme les averses convectives, les vents côtiers et les effets de montagne. Les prévisionnistes examinent plusieurs modèles et ensembles plutôt que de faire confiance à une seule simulation, en recherchant des signaux cohérents et des résultats extrêmes plausibles.\n\nL'incertitude augmente parce que l'atmosphère est sensible aux conditions initiales et parce que les modèles approchent les processus plus petits que l'espacement de leur grille, comme les cumulus individuels et la turbulence. Le post-traitement statistique étalonne les sorties brutes du modèle par rapport aux performances passées et les convertit en probabilités de pluie, de gel ou de rafales dommageables. Les alertes sont émises lorsque la combinaison de la probabilité et de l'impact potentiel franchit des seuils convenus, ce qui explique pourquoi un événement peu probable mais potentiellement mortel peut quand même exiger une alerte.",
+    "quiz": [
+      {
+        "a_en": "Combining observations with a previous short forecast to estimate the current state of the atmosphere.",
+        "a_fr": "La combinaison des observations avec une prévision précédente à courte échéance pour estimer l'état actuel de l'atmosphère.",
+        "q_en": "What is data assimilation?",
+        "q_fr": "Qu'est-ce que l'assimilation de données ?"
+      },
+      {
+        "a_en": "To sample uncertainty from imperfect initial conditions and model approximations, showing a range of plausible outcomes.",
+        "a_fr": "Pour échantillonner l'incertitude due aux conditions initiales imparfaites et aux approximations du modèle, en montrant une gamme de résultats plausibles.",
+        "q_en": "Why do forecasters run ensembles?",
+        "q_fr": "Pourquoi les prévisionnistes exécutent-ils des ensembles ?"
+      },
+      {
+        "a_en": "There is a 40 percent chance of measurable precipitation at that place during the stated period.",
+        "a_fr": "Il y a 40 pour cent de chances de précipitations mesurables en ce lieu pendant la période indiquée.",
+        "q_en": "What does a 40 percent probability of precipitation mean?",
+        "q_fr": "Que signifie une probabilité de précipitations de 40 pour cent ?"
+      },
+      {
+        "a_en": "Forecasting for the next few hours, mainly from radar, satellite and surface observations.",
+        "a_fr": "La prévision pour les prochaines heures, principalement à partir du radar, du satellite et des observations de surface.",
+        "q_en": "What is nowcasting?",
+        "q_fr": "Qu'est-ce que la prévision immédiate ?"
+      },
+      {
+        "a_en": "Because warning decisions combine probability with potential impact; a rare but life-threatening event may cross the alert threshold.",
+        "a_fr": "Parce que les décisions d'alerte combinent la probabilité et l'impact potentiel ; un événement rare mais potentiellement mortel peut franchir le seuil d'alerte.",
+        "q_en": "Why can a low-probability event still require a warning?",
+        "q_fr": "Pourquoi un événement peu probable peut-il quand même exiger une alerte ?"
+      }
+    ],
+    "slug": "weather-forecasting",
+    "subtitle_en": "From observations and models to a reliable public forecast",
+    "subtitle_fr": "Des observations et des modèles à une prévision publique fiable",
+    "tier": 1,
+    "title_en": "Weather Forecasting",
+    "title_fr": "Prévision météorologique"
+  },
+  {
+    "applications_en": "Satellite meteorology underpins tropical-cyclone warnings, aviation safety, volcanic-ash monitoring, flood and fire detection, climate records and numerical forecasting. Its greatest strength is coverage of oceans and remote regions, but forecasters must remember its limits: visible imagery needs daylight, infrared sensors mainly see cloud tops, and retrievals can struggle beneath thick cloud or over bright, cold surfaces.",
+    "applications_fr": "La météorologie satellitaire sous-tend les alertes de cyclone tropical, la sécurité aérienne, la surveillance des cendres volcaniques, la détection des inondations et des incendies, les archives climatiques et la prévision numérique. Sa plus grande force est la couverture des océans et des régions éloignées, mais les prévisionnistes doivent se rappeler ses limites : l'imagerie visible exige la lumière du jour, les capteurs infrarouges voient principalement les sommets des nuages, et les restitutions peuvent peiner sous des nuages épais ou au-dessus de surfaces brillantes et froides.",
+    "category_en": "Remote Sensing",
+    "category_fr": "Télédétection",
+    "chapters_en": [
+      "Orbits and Viewing Geometry",
+      "Visible and Infrared Imagery",
+      "Water-Vapour Channels and Upper-Air Flow",
+      "Microwave Sounding and Imaging",
+      "Cloud-Motion Winds and Lightning Detection",
+      "Tropical Cyclones from Space",
+      "Satellite Data in Numerical Models",
+      "Limits, Artefacts and Interpretation"
+    ],
+    "chapters_fr": [
+      "Orbites et géométrie de visée",
+      "Imagerie visible et infrarouge",
+      "Canaux vapeur d'eau et circulation d'altitude",
+      "Sondage et imagerie micro-ondes",
+      "Vents de déplacement des nuages et détection de la foudre",
+      "Les cyclones tropicaux depuis l'espace",
+      "Les données satellitaires dans les modèles numériques",
+      "Limites, artefacts et interprétation"
+    ],
+    "concepts": [
+      {
+        "def_en": "An equatorial orbit about 35,786 kilometres above the surface with a period matching the rotation of the Earth. A satellite there views the same region continuously.",
+        "def_fr": "Orbite équatoriale à environ 35 786 kilomètres au-dessus de la surface, avec une période correspondant à la rotation de la Terre. Un satellite qui s'y trouve observe continuellement la même région.",
+        "term_en": "Geostationary orbit",
+        "term_fr": "Orbite géostationnaire"
+      },
+      {
+        "def_en": "A low orbit passing near both poles while the Earth rotates beneath the satellite. It provides global coverage with relatively fine spatial resolution.",
+        "def_fr": "Orbite basse passant près des deux pôles pendant que la Terre tourne sous le satellite. Elle assure une couverture globale avec une résolution spatiale relativement fine.",
+        "term_en": "Polar orbit",
+        "term_fr": "Orbite polaire"
+      },
+      {
+        "def_en": "An imager channel measuring reflected sunlight, useful in daytime for cloud texture, fog and snow cover. It provides no direct image at night.",
+        "def_fr": "Canal d'imageur mesurant la lumière solaire réfléchie, utile le jour pour la texture des nuages, le brouillard et la couverture neigeuse. Il ne fournit pas d'image directe la nuit.",
+        "term_en": "Visible channel",
+        "term_fr": "Canal visible"
+      },
+      {
+        "def_en": "A channel measuring thermal radiation emitted by the surface and clouds, available day and night. Colder brightness temperatures usually indicate higher cloud tops.",
+        "def_fr": "Canal mesurant le rayonnement thermique émis par la surface et les nuages, disponible jour et nuit. Des températures de brillance plus froides indiquent généralement des sommets de nuages plus élevés.",
+        "term_en": "Infrared channel",
+        "term_fr": "Canal infrarouge"
+      },
+      {
+        "def_en": "The temperature a perfect black body would need in order to emit the radiation measured by the instrument. It is an observed radiance expressed in temperature units, not always the true physical temperature.",
+        "def_fr": "Température qu'un corps noir parfait devrait avoir pour émettre le rayonnement mesuré par l'instrument. C'est une luminance observée exprimée en unités de température, et non toujours la vraie température physique.",
+        "term_en": "Brightness temperature",
+        "term_fr": "Température de brillance"
+      },
+      {
+        "def_en": "An instrument measuring radiation in many spectral channels sensitive to different atmospheric layers. Its data are used to retrieve or assimilate temperature and humidity profiles.",
+        "def_fr": "Instrument mesurant le rayonnement dans de nombreux canaux spectraux sensibles à différentes couches de l'atmosphère. Ses données servent à restituer ou à assimiler des profils de température et d'humidité.",
+        "term_en": "Atmospheric sounder",
+        "term_fr": "Sondeur atmosphérique"
+      }
+    ],
+    "description_en": "Discover how visible, infrared and microwave instruments measure clouds, temperature, humidity and winds from space. Understand the strengths and limits of geostationary and polar-orbiting satellites.",
+    "description_fr": "Découvrez comment les instruments visibles, infrarouges et micro-ondes mesurent les nuages, la température, l'humidité et les vents depuis l'espace. Comprenez les forces et les limites des satellites géostationnaires et à orbite polaire.",
+    "examples_en": "Europe is watched continuously by the Meteosat series operated by EUMETSAT, whose rapid-scan imagery helps forecasters follow convective cells as they form over heated land and organise into storm lines. Infrared loops also reveal the spiral cloud bands and eye of a tropical cyclone long before it reaches land, supporting warnings for coastal communities.\n\nPolar-orbiting instruments from European and American programmes provide global temperature and humidity soundings that are among the most influential observations in numerical forecasting. Scatterometers measure ocean surface winds from the roughness of the sea, helping locate fronts and cyclones over data-sparse oceans, while night-time visible sensors can detect fog, city lights and even moonlit cloud.",
+    "examples_fr": "L'Europe est surveillée en continu par la série Meteosat exploitée par EUMETSAT, dont l'imagerie à balayage rapide aide les prévisionnistes à suivre les cellules convectives lorsqu'elles se forment sur les terres réchauffées et s'organisent en lignes d'orages. Les boucles infrarouges révèlent aussi les bandes nuageuses spiralées et l'œil d'un cyclone tropical bien avant qu'il n'atteigne les terres, ce qui soutient les alertes pour les communautés côtières.\n\nLes instruments à orbite polaire des programmes européens et américains fournissent des sondages globaux de température et d'humidité qui comptent parmi les observations les plus influentes en prévision numérique. Les diffusiomètres mesurent les vents de surface océanique à partir de la rugosité de la mer, aidant à localiser les fronts et les cyclones sur les océans pauvres en données, tandis que les capteurs visibles nocturnes peuvent détecter le brouillard, les lumières des villes et même les nuages éclairés par la lune.",
+    "hue": 260,
+    "icon": "🛰️",
+    "intro_en": "Satellite meteorology uses instruments in orbit to observe the Earth and its atmosphere over areas far beyond the reach of surface stations, especially oceans, deserts and polar regions. A geostationary satellite orbits above the equator at about 35,786 kilometres, matching the rotation of the Earth so that it appears fixed over one longitude. It images the same disc every few minutes, which makes it ideal for tracking the growth of thunderstorms, the motion of fronts and the development of tropical cyclones.\n\nPolar-orbiting satellites fly much lower, typically around 800 kilometres, passing near the poles while the Earth rotates beneath them. Each orbit views a new strip of the planet, giving global coverage roughly twice a day with finer spatial detail than a geostationary imager. Their instruments measure reflected sunlight in visible channels, emitted heat in infrared channels and microwave radiation that can penetrate much cloud, revealing temperature and humidity profiles, precipitation and sea-surface conditions.\n\nSatellite data are far more than pictures. Radiances measured by sounders are assimilated directly into numerical models, cloud-motion winds are derived by tracking features between images, and specialised products detect fog, volcanic ash, fires and lightning. Interpreting these data requires understanding radiation, viewing geometry and the difference between what an instrument measures and the physical quantity a forecaster needs.",
+    "intro_fr": "La météorologie satellitaire utilise des instruments en orbite pour observer la Terre et son atmosphère bien au-delà des stations de surface, notamment sur les océans, les déserts et les régions polaires. Un satellite géostationnaire orbite au-dessus de l'équateur à environ 35 786 kilomètres, en suivant la rotation de la Terre, de sorte qu'il semble fixe au-dessus d'une longitude. Il image le même disque toutes les quelques minutes, idéalement pour suivre la croissance des orages, le déplacement des fronts et le développement des cyclones tropicaux.\n\nLes satellites à orbite polaire volent vers 800 kilomètres, en passant près des pôles pendant que la Terre tourne sous eux. Chaque orbite observe une nouvelle bande de la planète, assurant une couverture globale environ deux fois par jour avec un détail plus fin. Leurs instruments mesurent la lumière solaire réfléchie en visible, la chaleur émise en infrarouge et le rayonnement micro-ondes, qui traverse une grande partie des nuages et révèle profils de température et d'humidité, précipitations et état de la mer.\n\nCes données sont bien plus que des images. Les luminances des sondeurs sont assimilées dans les modèles numériques, les vents sont déduits du suivi des nuages entre images, et des produits spécialisés détectent brouillard, cendres volcaniques, incendies et foudre. Les interpréter exige de comprendre le rayonnement, la géométrie de visée et l'écart entre la mesure et la grandeur recherchée.",
+    "level_en": "Intermediate",
+    "level_fr": "Intermédiaire",
+    "mechanisms_en": "Every satellite measurement begins with electromagnetic radiation leaving the Earth-atmosphere system. Visible channels record sunlight reflected by clouds, land and ocean, so bright features may be thick cloud, snow or ice. Thermal infrared channels record emitted radiation; because temperature generally decreases with height in the troposphere, very cold cloud tops in an infrared image usually belong to deep convective towers, while warm areas may be clear ground or low cloud. Water-vapour channels sense emission from moisture in the middle and upper troposphere, revealing jet streams, dry intrusions and large-scale circulation even where no cloud is present.\n\nMicrowave sounders and imagers exploit wavelengths at which clouds are comparatively transparent, allowing estimates of rainfall, ocean wind speed, sea ice and atmospheric profiles in almost all weather. Retrieval algorithms and data assimilation convert measured radiances into physical information, accounting for surface emissivity, viewing angle and contamination by cloud. Frequent geostationary imagery also supports cloud-motion winds and lightning detection, while polar satellites supply the detailed soundings that strongly influence global model forecasts.",
+    "mechanisms_fr": "Chaque mesure satellitaire commence par le rayonnement électromagnétique quittant le système Terre-atmosphère. Les canaux visibles enregistrent la lumière solaire réfléchie par les nuages, les terres et l'océan, de sorte que les structures brillantes peuvent être des nuages épais, de la neige ou de la glace. Les canaux infrarouges thermiques enregistrent le rayonnement émis ; parce que la température diminue généralement avec l'altitude dans la troposphère, des sommets de nuages très froids sur une image infrarouge appartiennent habituellement à de profondes tours convectives, tandis que les zones chaudes peuvent être un sol dégagé ou des nuages bas. Les canaux vapeur d'eau détectent l'émission de l'humidité dans la moyenne et la haute troposphère, révélant les courants-jets, les intrusions sèches et la circulation à grande échelle même en l'absence de nuages.\n\nLes sondeurs et imageurs micro-ondes exploitent des longueurs d'onde auxquelles les nuages sont relativement transparents, ce qui permet d'estimer les précipitations, la vitesse du vent océanique, la glace de mer et les profils atmosphériques par presque tous les temps. Les algorithmes de restitution et l'assimilation de données convertissent les luminances mesurées en informations physiques, en tenant compte de l'émissivité de la surface, de l'angle de visée et de la contamination par les nuages. L'imagerie géostationnaire fréquente soutient aussi les vents de déplacement des nuages et la détection de la foudre, tandis que les satellites polaires fournissent les sondages détaillés qui influencent fortement les prévisions des modèles globaux.",
+    "quiz": [
+      {
+        "a_en": "Its equatorial orbital period matches the rotation of the Earth at an altitude of about 35,786 kilometres.",
+        "a_fr": "Sa période orbitale équatoriale correspond à la rotation de la Terre à une altitude d'environ 35 786 kilomètres.",
+        "q_en": "Why does a geostationary satellite appear fixed over one longitude?",
+        "q_fr": "Pourquoi un satellite géostationnaire semble-t-il fixe au-dessus d'une longitude ?"
+      },
+      {
+        "a_en": "A high cloud top, often from deep convection, because tropospheric temperature generally decreases with height.",
+        "a_fr": "Un sommet de nuage élevé, souvent issu d'une convection profonde, car la température troposphérique diminue généralement avec l'altitude.",
+        "q_en": "What does a very cold cloud top in an infrared image usually indicate?",
+        "q_fr": "Qu'indique généralement un sommet de nuage très froid sur une image infrarouge ?"
+      },
+      {
+        "a_en": "They measure reflected sunlight, which is absent on the night side of the Earth.",
+        "a_fr": "Ils mesurent la lumière solaire réfléchie, absente du côté nocturne de la Terre.",
+        "q_en": "Why are visible channels unavailable for direct imagery at night?",
+        "q_fr": "Pourquoi les canaux visibles ne sont-ils pas disponibles pour l'imagerie directe la nuit ?"
+      },
+      {
+        "a_en": "Many microwave wavelengths pass through much cloud, allowing precipitation, ocean wind and profile estimates in almost all weather.",
+        "a_fr": "De nombreuses longueurs d'onde micro-ondes traversent une grande partie des nuages, permettant des estimations des précipitations, du vent océanique et des profils par presque tous les temps.",
+        "q_en": "What advantage do microwave instruments offer?",
+        "q_fr": "Quel avantage offrent les instruments micro-ondes ?"
+      },
+      {
+        "a_en": "By tracking identifiable cloud or water-vapour features between successive satellite images and assigning them an altitude.",
+        "a_fr": "En suivant des structures identifiables de nuages ou de vapeur d'eau entre des images satellitaires successives et en leur attribuant une altitude.",
+        "q_en": "How are cloud-motion winds obtained?",
+        "q_fr": "Comment obtient-on les vents de déplacement des nuages ?"
+      }
+    ],
+    "slug": "satellite-meteorology",
+    "subtitle_en": "Watching the atmosphere from geostationary and polar orbits",
+    "subtitle_fr": "Observer l'atmosphère depuis les orbites géostationnaire et polaire",
+    "tier": 2,
+    "title_en": "Satellite Meteorology",
+    "title_fr": "Météorologie satellitaire"
+  },
+  {
+    "applications_en": "Weather radar supports flash-flood and severe-thunderstorm warnings, aviation safety, road and rail operations, water management and short-range forecasting. Assimilating radar reflectivity and radial velocity into high-resolution models improves the placement of rain bands and convective cells in the first hours of a forecast, precisely the period when warnings matter most.",
+    "applications_fr": "Le radar météorologique soutient les alertes de crues éclair et d'orages violents, la sécurité aérienne, l'exploitation routière et ferroviaire, la gestion de l'eau et la prévision à courte échéance. Assimiler la réflectivité radar et la vitesse radiale dans des modèles à haute résolution améliore le placement des bandes de pluie et des cellules convectives dans les premières heures d'une prévision, précisément la période où les alertes comptent le plus.",
+    "category_en": "Remote Sensing",
+    "category_fr": "Télédétection",
+    "chapters_en": [
+      "Pulses, Range and Reflectivity",
+      "Beam Geometry and Earth Curvature",
+      "Doppler Velocity and Wind Shear",
+      "Dual Polarisation and Hydrometeor Classification",
+      "Rainfall Estimation and Gauge Adjustment",
+      "Clutter, Attenuation and Quality Control",
+      "Severe Storms, Hail and Tornado Signatures",
+      "Radar Networks and Data Assimilation"
+    ],
+    "chapters_fr": [
+      "Impulsions, portée et réflectivité",
+      "Géométrie du faisceau et courbure de la Terre",
+      "Vitesse Doppler et cisaillement du vent",
+      "Double polarisation et classification des hydrométéores",
+      "Estimation des précipitations et ajustement par pluviomètres",
+      "Échos parasites, atténuation et contrôle qualité",
+      "Orages violents, grêle et signatures de tornade",
+      "Réseaux radar et assimilation de données"
+    ],
+    "concepts": [
+      {
+        "def_en": "A measure of the power returned to the radar by hydrometeors, commonly expressed in dBZ. Higher values generally indicate larger or more numerous particles and heavier precipitation.",
+        "def_fr": "Mesure de la puissance renvoyée au radar par les hydrométéores, couramment exprimée en dBZ. Des valeurs plus élevées indiquent généralement des particules plus grosses ou plus nombreuses et des précipitations plus fortes.",
+        "term_en": "Reflectivity",
+        "term_fr": "Réflectivité"
+      },
+      {
+        "def_en": "The component of target motion toward or away from the radar, derived from the Doppler frequency shift. It does not by itself give the full wind vector.",
+        "def_fr": "Composante du mouvement de la cible vers le radar ou en s'en éloignant, déduite du décalage de fréquence Doppler. Elle ne donne pas à elle seule le vecteur vent complet.",
+        "term_en": "Radial velocity",
+        "term_fr": "Vitesse radiale"
+      },
+      {
+        "def_en": "Transmission and reception of horizontally and vertically polarised waves. Differences between the returns help classify hydrometeors and improve rainfall estimation.",
+        "def_fr": "Émission et réception d'ondes polarisées horizontalement et verticalement. Les différences entre les retours aident à classer les hydrométéores et à améliorer l'estimation des précipitations.",
+        "term_en": "Dual polarisation",
+        "term_fr": "Double polarisation"
+      },
+      {
+        "def_en": "A layer of enhanced reflectivity where snowflakes melt and acquire a water coating just below the freezing level. It can cause rainfall to be overestimated if not corrected.",
+        "def_fr": "Couche de réflectivité renforcée où les flocons de neige fondent et se couvrent d'eau juste sous le niveau de congélation. Elle peut provoquer une surestimation des précipitations si elle n'est pas corrigée.",
+        "term_en": "Bright band",
+        "term_fr": "Bande brillante"
+      },
+      {
+        "def_en": "Loss of radar signal strength as the beam passes through precipitation, especially at shorter wavelengths in heavy rain. It can hide storms behind intense rain cores.",
+        "def_fr": "Perte d'intensité du signal radar lorsque le faisceau traverse les précipitations, surtout aux longueurs d'onde plus courtes sous forte pluie. Elle peut masquer les orages situés derrière des noyaux de pluie intense.",
+        "term_en": "Attenuation",
+        "term_fr": "Atténuation"
+      },
+      {
+        "def_en": "Unwanted echoes from terrain, buildings, trees or other surface objects. Doppler filtering and quality control remove much of it, but anomalous propagation can still contaminate images.",
+        "def_fr": "Échos indésirables provenant du terrain, des bâtiments, des arbres ou d'autres objets de surface. Le filtrage Doppler et le contrôle qualité en éliminent une grande partie, mais la propagation anormale peut encore contaminer les images.",
+        "term_en": "Ground clutter",
+        "term_fr": "Échos de sol"
+      }
+    ],
+    "description_en": "Learn how pulsed Doppler and dual-polarisation radars detect precipitation, estimate rainfall rates and reveal rotation inside storms. Study beam geometry, attenuation, clutter and quality control.",
+    "description_fr": "Apprenez comment les radars Doppler pulsés et à double polarisation détectent les précipitations, estiment les intensités de pluie et révèlent la rotation à l'intérieur des orages. Étudiez la géométrie du faisceau, l'atténuation, les échos parasites et le contrôle qualité.",
+    "examples_en": "During a slow-moving Mediterranean thunderstorm, radar reveals rain cells repeatedly forming over the same catchment, a pattern called training that can produce flash flooding even when individual cells are short-lived. Hydrologists combine the radar rainfall field with river gauges to anticipate rapid rises, while forecasters watch velocity data for rotation that could signal a tornado.\n\nIn winter, radar distinguishes a broad shield of stratiform rain from embedded convective bands and tracks the bright band marking the melting layer, helping judge where rain changes to snow. Near airports, dedicated radar and wind-shear alerts detect microbursts, the sudden downdraughts that are dangerous to aircraft on approach.",
+    "examples_fr": "Lors d'un orage méditerranéen à déplacement lent, le radar révèle des cellules de pluie se formant de façon répétée sur le même bassin versant, un schéma qui peut produire des crues éclair même lorsque les cellules individuelles sont de courte durée. Les hydrologues combinent le champ de précipitations radar avec les jauges fluviales pour anticiper les montées rapides, tandis que les prévisionnistes surveillent les données de vitesse à la recherche d'une rotation pouvant signaler une tornade.\n\nEn hiver, le radar distingue un large bouclier de pluie stratiforme des bandes convectives qui y sont noyées et suit la bande brillante marquant la couche de fusion, ce qui aide à juger où la pluie se transforme en neige. Près des aéroports, le radar dédié et les alertes de cisaillement du vent détectent les microrafales, ces courants descendants soudains dangereux pour les avions en approche.",
+    "hue": 30,
+    "icon": "📡",
+    "intro_en": "A weather radar transmits short pulses of microwave energy and listens for echoes scattered back by raindrops, snowflakes, hailstones and other particles in the atmosphere. The delay between transmission and reception gives the distance to the target, while the strength of the returned signal, expressed as reflectivity, is related to the size and number of hydrometeors in the sampled volume. By rotating its antenna and stepping through elevation angles, the radar builds a three-dimensional picture of precipitation around the site, typically updated every few minutes.\n\nModern radars are Doppler instruments: they also measure the shift in frequency of the returning signal, which reveals the component of motion toward or away from the radar. This radial velocity field exposes convergence lines, gust fronts, wind shear and the rotation of a mesocyclone within a severe thunderstorm. Dual-polarisation radars transmit and receive both horizontally and vertically polarised waves, allowing them to distinguish rain from hail, snow, birds and ground clutter, and to estimate rainfall more accurately.\n\nRadar is indispensable for nowcasting because it shows where precipitation is falling now and how it is evolving, at a detail no rain-gauge network can match. Yet its measurements are indirect and affected by beam height, attenuation, blockage and the changing nature of precipitation with altitude, so skilled interpretation and quality control remain essential.",
+    "intro_fr": "Un radar météorologique émet de courtes impulsions micro-ondes et écoute les échos rétrodiffusés par les gouttes de pluie, les flocons de neige, les grêlons et d'autres particules atmosphériques. Le délai entre émission et réception donne la distance de la cible, tandis que l'intensité du signal retourné, la réflectivité, est liée à la taille et au nombre d'hydrométéores échantillonnés. En tournant et en balayant plusieurs angles d'élévation, l'antenne construit une image tridimensionnelle des précipitations, mise à jour toutes les quelques minutes.\n\nLes radars modernes sont Doppler : ils mesurent aussi le décalage de fréquence du signal retourné, qui révèle le mouvement vers le radar ou en s'en éloignant. Cette vitesse radiale expose lignes de convergence, fronts de rafales, cisaillement du vent et rotation d'un mésocyclone orageux. Les radars à double polarisation émettent et reçoivent des ondes horizontales et verticales, distinguant pluie, grêle, neige, oiseaux et échos de sol, et estimant mieux les précipitations.\n\nLe radar est indispensable à la prévision immédiate : il montre où il pleut maintenant et comment les cellules évoluent, avec un détail inaccessible aux pluviomètres. Ses mesures restent indirectes, affectées par la hauteur du faisceau, l'atténuation, les masques et l'évolution des précipitations avec l'altitude. Interprétation experte et contrôle qualité demeurent donc essentiels.",
+    "level_en": "Advanced",
+    "level_fr": "Avancé",
+    "mechanisms_en": "Radar range follows from the speed of light: distance equals half the round-trip time multiplied by that speed. The pulse repetition frequency sets the maximum unambiguous range, while the Doppler measurement imposes its own limit on unambiguous velocity, so operational scanning strategies balance range, velocity and update time. As the beam travels outward it widens and rises above the ground because of the elevation angle and the curvature of the Earth, meaning distant echoes sample higher altitudes and larger volumes, smoothing small intense cells and sometimes overshooting shallow rain entirely.\n\nRainfall estimation converts reflectivity to rain rate through empirical relationships that depend on drop-size distribution, which varies between stratiform rain, convection and tropical showers. Dual-polarisation variables such as differential reflectivity and specific differential phase improve this conversion and identify hail, melting snow and non-meteorological echoes. Networks composite data from many radars, correct for blockage and attenuation, and merge estimates with rain gauges to produce quantitative precipitation fields for hydrology and model assimilation.",
+    "mechanisms_fr": "La portée du radar découle de la vitesse de la lumière : la distance égale la moitié du temps aller-retour multipliée par cette vitesse. La fréquence de répétition des impulsions fixe la portée maximale sans ambiguïté, tandis que la mesure Doppler impose sa propre limite à la vitesse sans ambiguïté, de sorte que les stratégies de balayage opérationnelles équilibrent portée, vitesse et temps de mise à jour. À mesure que le faisceau s'éloigne, il s'élargit et s'élève au-dessus du sol en raison de l'angle d'élévation et de la courbure de la Terre, ce qui signifie que les échos lointains échantillonnent des altitudes plus élevées et des volumes plus grands, lissant les petites cellules intenses et survolant parfois complètement la pluie peu profonde.\n\nL'estimation des précipitations convertit la réflectivité en intensité de pluie par des relations empiriques qui dépendent de la distribution de taille des gouttes, laquelle varie entre la pluie stratiforme, la convection et les averses tropicales. Les variables de double polarisation, comme la réflectivité différentielle et la phase différentielle spécifique, améliorent cette conversion et identifient la grêle, la neige fondante et les échos non météorologiques. Les réseaux composent les données de nombreux radars, corrigent les masques et l'atténuation, et fusionnent les estimations avec les pluviomètres pour produire des champs quantitatifs de précipitations destinés à l'hydrologie et à l'assimilation dans les modèles.",
+    "quiz": [
+      {
+        "a_en": "From the round-trip travel time of the pulse, using the speed of light.",
+        "a_fr": "À partir du temps de trajet aller-retour de l'impulsion, en utilisant la vitesse de la lumière.",
+        "q_en": "How does a radar determine the distance to precipitation?",
+        "q_fr": "Comment un radar détermine-t-il la distance des précipitations ?"
+      },
+      {
+        "a_en": "Only the component of motion toward or away from the radar, derived from the Doppler shift.",
+        "a_fr": "Uniquement la composante du mouvement vers le radar ou en s'en éloignant, déduite du décalage Doppler.",
+        "q_en": "What does radial velocity measure?",
+        "q_fr": "Que mesure la vitesse radiale ?"
+      },
+      {
+        "a_en": "Enhanced reflectivity from melting snow just below the freezing level, which can cause rainfall overestimation.",
+        "a_fr": "Une réflectivité renforcée due à la neige fondante juste sous le niveau de congélation, qui peut provoquer une surestimation des précipitations.",
+        "q_en": "What is the bright band?",
+        "q_fr": "Qu'est-ce que la bande brillante ?"
+      },
+      {
+        "a_en": "The beam widens and rises with distance because of its elevation angle and the curvature of the Earth, overshooting low precipitation.",
+        "a_fr": "Le faisceau s'élargit et s'élève avec la distance en raison de son angle d'élévation et de la courbure de la Terre, survolant les précipitations basses.",
+        "q_en": "Why can distant radar echoes miss shallow rain?",
+        "q_fr": "Pourquoi les échos radar lointains peuvent-ils manquer la pluie peu profonde ?"
+      },
+      {
+        "a_en": "Horizontal and vertical returns that help classify rain, hail, snow and clutter and improve rainfall estimates.",
+        "a_fr": "Des retours horizontaux et verticaux qui aident à classer la pluie, la grêle, la neige et les échos parasites et à améliorer les estimations de précipitations.",
+        "q_en": "What does dual polarisation add?",
+        "q_fr": "Qu'apporte la double polarisation ?"
+      }
+    ],
+    "slug": "weather-radar-technology",
+    "subtitle_en": "Measuring rain, hail and wind with radio waves",
+    "subtitle_fr": "Mesurer la pluie, la grêle et le vent avec des ondes radio",
+    "tier": 2,
+    "title_en": "Weather Radar Technology",
+    "title_fr": "Technologie radar météorologique"
+  },
+  {
+    "applications_en": "Numerical models drive public forecasts, severe-weather warnings, aviation and marine routing, renewable-energy prediction, flood forecasting and climate services. Their output must still be post-processed, verified and interpreted: a model field is a physically consistent scenario, not a guarantee, and ensemble probabilities are usually the honest basis for decisions under uncertainty.",
+    "applications_fr": "Les modèles numériques alimentent les prévisions publiques, les alertes de temps violent, le routage aérien et maritime, la prévision des énergies renouvelables, la prévision des crues et les services climatiques. Leurs sorties doivent encore être post-traitées, vérifiées et interprétées : un champ de modèle est un scénario physiquement cohérent, et non une garantie, et les probabilités d'ensemble constituent généralement la base honnête des décisions en situation d'incertitude.",
+    "category_en": "Modelling",
+    "category_fr": "Modélisation",
+    "chapters_en": [
+      "Equations of Atmospheric Motion",
+      "Grids, Time Steps and Numerical Stability",
+      "Parameterising Clouds, Convection and Turbulence",
+      "Data Assimilation and Initial Conditions",
+      "Global and Regional Model Design",
+      "Ensembles, Probabilities and Predictability",
+      "Coupled Ocean, Land and Ice Models",
+      "Artificial Intelligence and the Future of Prediction"
+    ],
+    "chapters_fr": [
+      "Équations du mouvement atmosphérique",
+      "Grilles, pas de temps et stabilité numérique",
+      "Paramétrer les nuages, la convection et la turbulence",
+      "Assimilation de données et conditions initiales",
+      "Conception des modèles globaux et régionaux",
+      "Ensembles, probabilités et prévisibilité",
+      "Modèles couplés océan, terres et glace",
+      "Intelligence artificielle et avenir de la prévision"
+    ],
+    "concepts": [
+      {
+        "def_en": "The horizontal distance between neighbouring model grid points or cells. Smaller spacing resolves finer features but demands much more computing power.",
+        "def_fr": "Distance horizontale entre les points ou mailles voisins de la grille du modèle. Un espacement plus petit résout des structures plus fines mais exige beaucoup plus de puissance de calcul.",
+        "term_en": "Grid spacing",
+        "term_fr": "Espacement de grille"
+      },
+      {
+        "def_en": "A simplified scheme representing processes too small for the grid, such as convection, turbulence or cloud microphysics. Its assumptions are a major source of model error.",
+        "def_fr": "Schéma simplifié représentant les processus trop petits pour la grille, comme la convection, la turbulence ou la microphysique des nuages. Ses hypothèses sont une source majeure d'erreur du modèle.",
+        "term_en": "Parameterisation",
+        "term_fr": "Paramétrisation"
+      },
+      {
+        "def_en": "The analysed state of the atmosphere from which a forecast starts. Small errors in this state grow over time because the atmosphere is chaotic.",
+        "def_fr": "État analysé de l'atmosphère à partir duquel une prévision démarre. De petites erreurs dans cet état grandissent avec le temps parce que l'atmosphère est chaotique.",
+        "term_en": "Initial conditions",
+        "term_fr": "Conditions initiales"
+      },
+      {
+        "def_en": "A single model run producing one forecast outcome. It gives detailed fields but no direct measure of uncertainty.",
+        "def_fr": "Simulation unique du modèle produisant un seul résultat de prévision. Elle donne des champs détaillés mais aucune mesure directe de l'incertitude.",
+        "term_en": "Deterministic forecast",
+        "term_fr": "Prévision déterministe"
+      },
+      {
+        "def_en": "A set of forecasts with perturbed initial conditions and sometimes perturbed physics. It estimates probability distributions and forecast confidence.",
+        "def_fr": "Ensemble de prévisions avec des conditions initiales perturbées et parfois une physique perturbée. Il estime les distributions de probabilité et la confiance dans la prévision.",
+        "term_en": "Ensemble prediction system",
+        "term_fr": "Système de prévision d'ensemble"
+      },
+      {
+        "def_en": "A retrospective reconstruction of past weather made by assimilating historical observations into a fixed modern model. It provides consistent datasets for climate study and machine-learning training.",
+        "def_fr": "Reconstruction rétrospective du temps passé réalisée en assimilant des observations historiques dans un modèle moderne fixe. Elle fournit des jeux de données cohérents pour l'étude du climat et l'entraînement de l'apprentissage automatique.",
+        "term_en": "Reanalysis",
+        "term_fr": "Réanalyse"
+      }
+    ],
+    "description_en": "Understand how global and regional models discretise the atmosphere, represent unresolved physics and assimilate observations. Compare deterministic forecasts, ensembles and artificial-intelligence approaches.",
+    "description_fr": "Comprenez comment les modèles globaux et régionaux discrétisent l'atmosphère, représentent la physique non résolue et assimilent les observations. Comparez les prévisions déterministes, les ensembles et les approches d'intelligence artificielle.",
+    "examples_en": "The European Centre for Medium-Range Weather Forecasts runs a global model and ensemble whose skill has steadily extended the range of useful prediction, so that a five-day forecast today can rival much shorter forecasts of earlier decades. In France, the high-resolution AROME model simulates convective storms, coastal effects and mountain weather at kilometre scale, feeding warnings for heavy rain and damaging gusts.\n\nArtificial-intelligence systems such as graph-based and transformer weather models, trained on reanalysis, can produce global forecasts in minutes on modest hardware and sometimes match physical models on standard scores. Their weaknesses appear in rare extremes, physical consistency and variables outside their training, which is why operational centres evaluate them alongside, rather than instead of, equation-based ensembles.",
+    "examples_fr": "Le Centre européen pour les prévisions météorologiques à moyen terme exécute un modèle global et un ensemble dont la performance a régulièrement étendu la portée des prévisions utiles, de sorte qu'une prévision à cinq jours aujourd'hui peut rivaliser avec des prévisions bien plus courtes des décennies précédentes. En France, le modèle à haute résolution AROME simule les orages convectifs, les effets côtiers et le temps de montagne à l'échelle du kilomètre, alimentant les alertes de fortes pluies et de rafales dommageables.\n\nLes systèmes d'intelligence artificielle, comme les modèles météorologiques fondés sur les graphes et les transformateurs, entraînés sur la réanalyse, peuvent produire des prévisions globales en quelques minutes sur du matériel modeste et parfois égaler les modèles physiques sur les scores standard. Leurs faiblesses apparaissent dans les extrêmes rares, la cohérence physique et les variables hors de leur entraînement, ce qui explique pourquoi les centres opérationnels les évaluent aux côtés des ensembles fondés sur les équations, plutôt qu'à leur place.",
+    "hue": 320,
+    "icon": "💻",
+    "intro_en": "Numerical weather prediction, often shortened to NWP, forecasts the atmosphere by solving mathematical equations that express conservation of momentum, mass, energy and water. The continuous atmosphere is divided into a three-dimensional grid, with values of wind, temperature, pressure and humidity stored at each grid point or cell. Given an initial state obtained from observations, the model steps these values forward in small time increments, calculating how air moves, heats, cools, condenses and precipitates.\n\nNo model can resolve every eddy and cloud, so processes smaller than the grid spacing must be approximated by parameterisations. These schemes represent convection, cloud microphysics, turbulence in the boundary layer, radiation, land-surface exchanges and ocean interaction in statistical or simplified physical terms. Resolution therefore matters: a global model with grid spacing near ten kilometres captures large weather systems well, while a regional model at one or two kilometres can explicitly simulate many convective cells, at far greater computational cost.\n\nModern prediction also depends on data assimilation, ensembles and verification. Satellite radiances, radar, aircraft and surface reports continually correct the model state, while ensemble systems sample uncertainty to produce probabilities rather than a single answer. Artificial-intelligence models trained on decades of reanalysis now complement equation-based systems, but physical models remain essential for extremes, consistency and understanding cause and effect.",
+    "intro_fr": "La prévision numérique du temps prévoit l'atmosphère en résolvant des équations exprimant la conservation de la quantité de mouvement, de la masse, de l'énergie et de l'eau. L'atmosphère est divisée en une grille tridimensionnelle où vent, température, pression et humidité sont stockés en chaque maille. À partir d'un état initial issu des observations, le modèle fait évoluer ces valeurs par petits pas de temps, en calculant déplacements, réchauffements, refroidissements, condensations et précipitations.\n\nAucun modèle ne résout chaque tourbillon ni chaque nuage : les processus plus petits que la grille sont approchés par des paramétrisations représentant convection, microphysique des nuages, turbulence, rayonnement et échanges avec le sol et l'océan. La résolution compte donc : un modèle global vers dix kilomètres capte bien les grands systèmes, tandis qu'un modèle régional à un ou deux kilomètres simule explicitement de nombreuses cellules convectives, à un coût de calcul bien supérieur.\n\nLa prévision moderne dépend aussi de l'assimilation de données, des ensembles et de la vérification. Luminances satellitaires, radar, avions et stations corrigent continuellement l'état du modèle, tandis que les ensembles échantillonnent l'incertitude pour produire des probabilités. Les modèles d'intelligence artificielle entraînés sur la réanalyse complètent les systèmes fondés sur les équations, essentiels pour les extrêmes et la cohérence physique.",
+    "level_en": "Advanced",
+    "level_fr": "Avancé",
+    "mechanisms_en": "The dynamical core of a model advances wind, temperature and pressure using discretised equations on a rotating sphere, with numerical methods designed to conserve mass and energy and to remain stable at practical time steps. Vertical coordinates often follow the terrain near the surface and become pressure-like higher up, allowing mountains and the boundary layer to be represented. Around this core, physics schemes calculate radiation from the Sun and Earth, turbulent mixing, cloud formation, precipitation fallout and exchanges of heat and moisture with soil, vegetation, snow and ocean.\n\nData assimilation closes the loop between observations and model. Variational and ensemble Kalman methods weigh each observation by its expected error against the background forecast, producing an analysis that is physically balanced enough to start the next run without spurious oscillations. Coupled models extend the system to ocean, sea ice, land and sometimes atmospheric composition, which improves forecasts from days to seasons because the ocean stores heat and influences storms and circulation patterns.",
+    "mechanisms_fr": "Le cœur dynamique d'un modèle fait évoluer le vent, la température et la pression à l'aide d'équations discrétisées sur une sphère en rotation, avec des méthodes numériques conçues pour conserver la masse et l'énergie et rester stables avec des pas de temps pratiques. Les coordonnées verticales suivent souvent le terrain près de la surface et deviennent semblables à la pression plus haut, ce qui permet de représenter les montagnes et la couche limite. Autour de ce cœur, les schémas physiques calculent le rayonnement du Soleil et de la Terre, le mélange turbulent, la formation des nuages, la chute des précipitations et les échanges de chaleur et d'humidité avec le sol, la végétation, la neige et l'océan.\n\nL'assimilation de données boucle la relation entre les observations et le modèle. Les méthodes variationnelles et de Kalman d'ensemble pondèrent chaque observation selon son erreur attendue par rapport à la prévision de fond, produisant une analyse suffisamment équilibrée physiquement pour démarrer la simulation suivante sans oscillations parasites. Les modèles couplés étendent le système à l'océan, à la glace de mer, aux terres et parfois à la composition atmosphérique, ce qui améliore les prévisions de quelques jours à quelques saisons parce que l'océan stocke la chaleur et influence les tempêtes et les régimes de circulation.",
+    "quiz": [
+      {
+        "a_en": "Discretised equations expressing conservation of momentum, mass, energy and water on a three-dimensional grid.",
+        "a_fr": "Des équations discrétisées exprimant la conservation de la quantité de mouvement, de la masse, de l'énergie et de l'eau sur une grille tridimensionnelle.",
+        "q_en": "What does a numerical weather prediction model solve?",
+        "q_fr": "Que résout un modèle numérique de prévision du temps ?"
+      },
+      {
+        "a_en": "Because processes such as individual clouds and turbulence are smaller than the grid spacing and must be approximated.",
+        "a_fr": "Parce que des processus comme les nuages individuels et la turbulence sont plus petits que l'espacement de la grille et doivent être approchés.",
+        "q_en": "Why are parameterisations necessary?",
+        "q_fr": "Pourquoi les paramétrisations sont-elles nécessaires ?"
+      },
+      {
+        "a_en": "It samples uncertainty and provides probabilities and confidence, rather than a single outcome.",
+        "a_fr": "Il échantillonne l'incertitude et fournit des probabilités et un niveau de confiance, plutôt qu'un résultat unique.",
+        "q_en": "What is the benefit of an ensemble prediction system?",
+        "q_fr": "Quel est l'avantage d'un système de prévision d'ensemble ?"
+      },
+      {
+        "a_en": "A retrospective reconstruction of past weather by assimilating historical observations into a fixed modern model.",
+        "a_fr": "Une reconstruction rétrospective du temps passé en assimilant des observations historiques dans un modèle moderne fixe.",
+        "q_en": "What is a reanalysis?",
+        "q_fr": "Qu'est-ce qu'une réanalyse ?"
+      },
+      {
+        "a_en": "Their fine grid can explicitly simulate many convective cells and local terrain or coastal effects that a coarser global model must parameterise.",
+        "a_fr": "Leur grille fine peut simuler explicitement de nombreuses cellules convectives et les effets locaux du terrain ou des côtes qu'un modèle global plus grossier doit paramétrer.",
+        "q_en": "Why do kilometre-scale regional models help with thunderstorms?",
+        "q_fr": "Pourquoi les modèles régionaux à l'échelle du kilomètre aident-ils pour les orages ?"
+      }
+    ],
+    "slug": "numerical-weather-prediction-models",
+    "subtitle_en": "Simulating the atmosphere with equations and supercomputers",
+    "subtitle_fr": "Simuler l'atmosphère avec des équations et des supercalculateurs",
+    "tier": 3,
+    "title_en": "Numerical Weather Prediction Models",
+    "title_fr": "Modèles numériques de prévision"
+  }
+]

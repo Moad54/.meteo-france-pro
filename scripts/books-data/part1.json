@@ -1,0 +1,572 @@
+[
+  {
+    "applications_en": "Meteorology protects daily life and long-term planning. Aviation, shipping, farming, construction, energy production, and emergency services all depend on forecasts of wind, rain, frost, heat, and storms. Warnings for floods, heatwaves, and severe weather save lives when they are accurate, timely, and understood by the public.\n\nThe same observations also support climate monitoring. Long, carefully calibrated records of temperature, rainfall, and sea level reveal trends and extremes, helping societies adapt infrastructure, water management, and agriculture to a changing climate.",
+    "applications_fr": "La météorologie protège la vie quotidienne et la planification à long terme. L'aviation, la navigation, l'agriculture, la construction, la production d'énergie et les services d'urgence dépendent tous des prévisions de vent, de pluie, de gel, de chaleur et de tempêtes. Les alertes aux inondations, aux canicules et aux phénomènes violents sauvent des vies lorsqu'elles sont précises, opportunes et comprises du public.\n\nCes mêmes observations soutiennent aussi la surveillance du climat. Des séries longues et soigneusement étalonnées de température, de pluie et de niveau de la mer révèlent les tendances et les extrêmes, aidant les sociétés à adapter les infrastructures, la gestion de l'eau et l'agriculture à un climat qui change.",
+    "category_en": "Fundamentals",
+    "category_fr": "Fondamentaux",
+    "chapters_en": [
+      "Weather, Climate, and the Atmosphere",
+      "The Layers of the Atmosphere",
+      "Temperature, Pressure, Humidity, and Wind",
+      "Observing the Atmosphere: Stations, Balloons, Radar, and Satellites",
+      "Scales of Weather: From Thermals to Cyclones",
+      "Numerical Weather Prediction and Ensembles",
+      "Reading a Weather Map and a Forecast",
+      "Meteorology, Society, and a Changing Climate"
+    ],
+    "chapters_fr": [
+      "Temps, climat et atmosphère",
+      "Les couches de l'atmosphère",
+      "Température, pression, humidité et vent",
+      "Observer l'atmosphère : stations, ballons, radars et satellites",
+      "Les échelles du temps : des thermiques aux cyclones",
+      "Prévision numérique du temps et ensembles",
+      "Lire une carte météorologique et une prévision",
+      "Météorologie, société et climat qui change"
+    ],
+    "concepts": [
+      {
+        "def_en": "The lowest atmospheric layer, where temperature usually decreases with height and almost all weather occurs.",
+        "def_fr": "La couche atmosphérique la plus basse, où la température diminue habituellement avec l'altitude et où se produit presque tout le temps.",
+        "term_en": "Troposphere",
+        "term_fr": "Troposphère"
+      },
+      {
+        "def_en": "The force exerted by the weight of air above a surface, commonly measured in hectopascals.",
+        "def_fr": "La force exercée par le poids de l'air au-dessus d'une surface, couramment mesurée en hectopascals.",
+        "term_en": "Air pressure",
+        "term_fr": "Pression atmosphérique"
+      },
+      {
+        "def_en": "The amount of water vapour in air; relative humidity compares it with the maximum possible at that temperature.",
+        "def_fr": "La quantité de vapeur d'eau dans l'air ; l'humidité relative la compare au maximum possible à cette température.",
+        "term_en": "Humidity",
+        "term_fr": "Humidité"
+      },
+      {
+        "def_en": "An instrument package carried by a weather balloon that measures temperature, humidity, pressure, and wind with height.",
+        "def_fr": "Un ensemble d'instruments emporté par un ballon météorologique qui mesure la température, l'humidité, la pression et le vent en altitude.",
+        "term_en": "Radiosonde",
+        "term_fr": "Radiosonde"
+      },
+      {
+        "def_en": "Forecasting by solving physical equations for the atmosphere on a computer grid, starting from observed conditions.",
+        "def_fr": "Prévision obtenue en résolvant sur une grille informatique les équations physiques de l'atmosphère, à partir des conditions observées.",
+        "term_en": "Numerical weather prediction",
+        "term_fr": "Prévision numérique du temps"
+      },
+      {
+        "def_en": "A set of many model runs with slightly different starting conditions or physics, used to estimate forecast uncertainty.",
+        "def_fr": "Un ensemble de nombreuses simulations du modèle avec des conditions initiales ou une physique légèrement différentes, utilisé pour estimer l'incertitude.",
+        "term_en": "Ensemble forecast",
+        "term_fr": "Prévision d'ensemble"
+      }
+    ],
+    "description_en": "Meteorology studies the atmosphere and the physical processes that produce weather. This book explains observations, instruments, scales of motion, and how forecasts are made.",
+    "description_fr": "La météorologie étudie l'atmosphère et les processus physiques qui produisent le temps. Ce livre explique les observations, les instruments, les échelles de mouvement et la fabrication des prévisions.",
+    "examples_en": "A summer afternoon illustrates the chain. Morning sunshine warms fields and towns, thermals rise, and puffy cumulus clouds form where the air reaches saturation. If moisture and instability are sufficient, one cloud grows into a thunderstorm with heavy rain, lightning, and gusty winds, while a few kilometres away the sky remains almost clear. This sharp local contrast explains why a regional forecast may correctly predict storms even though not every town receives one.\n\nAt larger scale, winter storms crossing the North Atlantic show the same physics organised over thousands of kilometres. Warm, moist air from the subtropics meets cold polar air, fronts form, and a deep low-pressure system develops. Satellites reveal the spiral cloud pattern, radar tracks rain bands, and ensemble forecasts show where the storm centre is most likely to pass. Comparing these scales helps forecasters distinguish a passing shower from a system that can flood rivers and disrupt an entire country.",
+    "examples_fr": "Un après-midi d'été illustre cette chaîne. Le soleil du matin réchauffe les champs et les villes, des thermiques s'élèvent, et des cumulus bourgeonnants se forment là où l'air atteint la saturation. Si l'humidité et l'instabilité sont suffisantes, un nuage devient un orage avec de fortes pluies, des éclairs et des rafales, tandis qu'à quelques kilomètres le ciel reste presque dégagé. Ce contraste local marqué explique pourquoi une prévision régionale peut annoncer correctement des orages sans que chaque ville en reçoive un.\n\nÀ plus grande échelle, les tempêtes hivernales qui traversent l'Atlantique Nord montrent la même physique organisée sur des milliers de kilomètres. L'air chaud et humide des régions subtropicales rencontre l'air polaire froid, des fronts se forment et une profonde dépression se développe. Les satellites révèlent la structure nuageuse en spirale, le radar suit les bandes de pluie, et les prévisions d'ensemble indiquent où le centre de la tempête passera le plus probablement. Comparer ces échelles aide les prévisionnistes à distinguer une averse passagère d'un système capable d'inonder des rivières et de perturber tout un pays.",
+    "hue": 210,
+    "icon": "🌍",
+    "intro_en": "Meteorology is the science of the atmosphere, the thin envelope of gases that surrounds Earth and makes life possible. Although air seems invisible and weightless, it has mass, exerts pressure, stores heat and water vapour, and moves in response to unequal heating by the Sun. Weather is the state of this atmosphere at a particular place and time, described by temperature, pressure, humidity, wind, cloud, and precipitation. Climate, by contrast, is the statistical pattern of weather over decades.\n\nThe atmosphere is structured in layers. Almost all weather occurs in the troposphere, the lowest layer, which extends roughly 8 kilometres above the poles and 18 kilometres above the equator. Temperature generally falls with height there, so rising air cools and its water vapour can condense into cloud. Above lies the stratosphere, where ozone absorbs ultraviolet radiation and temperature rises with height. Meteorologists observe this system with surface stations, weather balloons carrying radiosondes, aircraft, radar, satellites, and ocean buoys.\n\nModern forecasting combines those observations with numerical weather prediction, in which supercomputers solve equations describing motion, heat, and moisture on a three-dimensional grid. Because the atmosphere is chaotic, small errors grow, so forecasters run ensembles of many simulations to estimate uncertainty. A good forecast is therefore a probability, communicated clearly to protect lives, crops, transport, and energy.",
+    "intro_fr": "La météorologie est la science de l'atmosphère, la fine enveloppe de gaz qui entoure la Terre et rend la vie possible. Bien que l'air semble invisible et sans poids, il possède une masse, exerce une pression, stocke de la chaleur et de la vapeur d'eau, et se déplace sous l'effet d'un chauffage inégal par le Soleil. Le temps est l'état de cette atmosphère en un lieu et à un moment donnés, décrit par la température, la pression, l'humidité, le vent, les nuages et les précipitations. Le climat, en revanche, est le comportement statistique du temps sur plusieurs décennies.\n\nL'atmosphère est structurée en couches. Presque tout le temps se produit dans la troposphère, la couche la plus basse, qui s'étend sur environ 8 kilomètres au-dessus des pôles et 18 kilomètres au-dessus de l'équateur. La température y diminue généralement avec l'altitude, si bien que l'air ascendant se refroidit et que sa vapeur d'eau peut se condenser en nuages. Au-dessus se trouve la stratosphère, où l'ozone absorbe le rayonnement ultraviolet et où la température augmente avec l'altitude. Les météorologues observent ce système grâce aux stations de surface, aux ballons-sondes, aux avions, aux radars, aux satellites et aux bouées océaniques.\n\nLa prévision moderne combine ces observations avec la prévision numérique du temps, dans laquelle des supercalculateurs résolvent des équations décrivant le mouvement, la chaleur et l'humidité sur une grille tridimensionnelle. Comme l'atmosphère est chaotique, les petites erreurs grandissent, et les prévisionnistes lancent donc des ensembles de nombreuses simulations pour estimer l'incertitude. Une bonne prévision est donc une probabilité, communiquée clairement pour protéger vies, cultures, transports et énergie.",
+    "level_en": "Beginner",
+    "level_fr": "Débutant",
+    "mechanisms_en": "Weather begins with energy. Solar radiation heats Earth's surface unevenly because latitude, cloud, land, ocean, snow, and vegetation absorb and reflect sunlight differently. Warm air expands, becomes less dense, and tends to rise, while cooler, denser air sinks. These vertical motions, combined with horizontal pressure differences, drive winds. Earth's rotation deflects moving air through the Coriolis effect, curving flows around high- and low-pressure systems instead of letting them move simply from high to low pressure.\n\nWater links energy and motion. Evaporation from oceans and land stores latent heat in water vapour; when that vapour condenses into cloud droplets, the heat is released and can strengthen rising currents. Precipitation removes water from the atmosphere and returns it to the surface, completing the hydrological cycle. Radiation, convection, condensation, and large-scale circulation therefore act together, which is why meteorology must treat the atmosphere as one coupled physical system rather than a collection of isolated phenomena.",
+    "mechanisms_fr": "Le temps commence par l'énergie. Le rayonnement solaire chauffe la surface terrestre de manière inégale, car la latitude, les nuages, les terres, les océans, la neige et la végétation absorbent et réfléchissent différemment la lumière du Soleil. L'air chaud se dilate, devient moins dense et tend à s'élever, tandis que l'air plus froid et plus dense descend. Ces mouvements verticaux, combinés aux différences horizontales de pression, engendrent les vents. La rotation de la Terre dévie l'air en mouvement par l'effet de Coriolis, courbant les flux autour des anticyclones et des dépressions au lieu de les laisser aller simplement des hautes vers les basses pressions.\n\nL'eau relie l'énergie et le mouvement. L'évaporation des océans et des terres stocke de la chaleur latente dans la vapeur d'eau ; lorsque cette vapeur se condense en gouttelettes de nuage, la chaleur est libérée et peut renforcer les courants ascendants. Les précipitations retirent l'eau de l'atmosphère et la ramènent à la surface, achevant le cycle hydrologique. Rayonnement, convection, condensation et circulation à grande échelle agissent donc ensemble, raison pour laquelle la météorologie doit traiter l'atmosphère comme un système physique couplé plutôt que comme une collection de phénomènes isolés.",
+    "quiz": [
+      {
+        "a_en": "The troposphere.",
+        "a_fr": "La troposphère.",
+        "q_en": "In which atmospheric layer does almost all weather occur?",
+        "q_fr": "Dans quelle couche atmosphérique se produit presque tout le temps ?"
+      },
+      {
+        "a_en": "Weather is the atmospheric state at a place and time; climate is its statistical pattern over decades.",
+        "a_fr": "Le temps est l'état de l'atmosphère en un lieu et à un moment donnés ; le climat est son comportement statistique sur plusieurs décennies.",
+        "q_en": "What is the difference between weather and climate?",
+        "q_fr": "Quelle est la différence entre le temps et le climat ?"
+      },
+      {
+        "a_en": "Temperature, humidity, pressure, and wind as a function of height.",
+        "a_fr": "La température, l'humidité, la pression et le vent en fonction de l'altitude.",
+        "q_en": "What does a radiosonde measure?",
+        "q_fr": "Que mesure une radiosonde ?"
+      },
+      {
+        "a_en": "To estimate uncertainty by running many simulations with slightly different starting conditions or physics.",
+        "a_fr": "Pour estimer l'incertitude en lançant de nombreuses simulations avec des conditions initiales ou une physique légèrement différentes.",
+        "q_en": "Why are ensemble forecasts used?",
+        "q_fr": "Pourquoi utilise-t-on les prévisions d'ensemble ?"
+      },
+      {
+        "a_en": "Condensation releases the latent heat that was absorbed during evaporation.",
+        "a_fr": "La condensation libère la chaleur latente absorbée lors de l'évaporation.",
+        "q_en": "Why does condensing water vapour warm the air?",
+        "q_fr": "Pourquoi la condensation de la vapeur d'eau réchauffe-t-elle l'air ?"
+      }
+    ],
+    "slug": "introduction-to-meteorology",
+    "subtitle_en": "The science of the atmosphere, weather, and forecasting",
+    "subtitle_fr": "La science de l'atmosphère, du temps et de la prévision",
+    "tier": 1,
+    "title_en": "Introduction to Meteorology",
+    "title_fr": "Introduction à la météorologie"
+  },
+  {
+    "applications_en": "Understanding how weather forms improves every forecast decision, from choosing a route around thunderstorms to timing irrigation before a front arrives. Farmers, pilots, sailors, and event organisers use air-mass and frontal analysis to anticipate not just whether it will rain, but when, how heavily, and what wind and temperature changes will accompany it.\n\nIt also underpins warnings for floods, heatwaves, and severe storms. Recognising a slow-moving front, a moisture-laden air mass, or strong instability helps forecasters issue earlier, more specific alerts and helps the public interpret them correctly.",
+    "applications_fr": "Comprendre comment se forme le temps améliore chaque décision liée aux prévisions, du choix d'une route contournant les orages au moment d'irriguer avant l'arrivée d'un front. Agriculteurs, pilotes, marins et organisateurs d'événements utilisent l'analyse des masses d'air et des fronts pour anticiper non seulement s'il pleuvra, mais quand, avec quelle intensité, et quels changements de vent et de température l'accompagneront.\n\nCette compréhension fonde aussi les alertes aux inondations, aux canicules et aux orages violents. Reconnaître un front lent, une masse d'air chargée d'humidité ou une forte instabilité aide les prévisionnistes à émettre des alertes plus précoces et plus précises, et le public à les interpréter correctement.",
+    "category_en": "Fundamentals",
+    "category_fr": "Fondamentaux",
+    "chapters_en": [
+      "The Sun as the Engine of Weather",
+      "Unequal Heating: Land, Ocean, and Latitude",
+      "Air Masses and Their Source Regions",
+      "Cold Fronts, Warm Fronts, and Occlusions",
+      "Highs, Lows, and the Coriolis Effect",
+      "Convection, Thermals, and Thunderstorms",
+      "Sea Breezes, Mountains, and Local Weather",
+      "Putting It Together: The Life of a Depression"
+    ],
+    "chapters_fr": [
+      "Le Soleil, moteur du temps",
+      "Chauffage inégal : terres, océans et latitude",
+      "Les masses d'air et leurs régions sources",
+      "Fronts froids, fronts chauds et occlusions",
+      "Anticyclones, dépressions et effet de Coriolis",
+      "Convection, thermiques et orages",
+      "Brises de mer, montagnes et temps local",
+      "Vue d'ensemble : la vie d'une dépression"
+    ],
+    "concepts": [
+      {
+        "def_en": "A large body of air with fairly uniform temperature and humidity, shaped by the region where it formed.",
+        "def_fr": "Une grande masse d'air de température et d'humidité assez uniformes, façonnée par la région où elle s'est formée.",
+        "term_en": "Air mass",
+        "term_fr": "Masse d'air"
+      },
+      {
+        "def_en": "The leading edge of advancing cold air, which lifts warmer air abruptly and often triggers showers or thunderstorms.",
+        "def_fr": "Le bord d'attaque de l'air froid qui avance, soulevant brutalement l'air plus chaud et déclenchant souvent averses ou orages.",
+        "term_en": "Cold front",
+        "term_fr": "Front froid"
+      },
+      {
+        "def_en": "The leading edge of advancing warm air, which slides gently over cooler air and often brings layered cloud and steady rain.",
+        "def_fr": "Le bord d'attaque de l'air chaud qui avance, glissant doucement sur l'air plus froid et apportant souvent des nuages stratifiés et une pluie régulière.",
+        "term_en": "Warm front",
+        "term_fr": "Front chaud"
+      },
+      {
+        "def_en": "Vertical air movement driven by buoyancy, in which warm air rises and cooler air sinks.",
+        "def_fr": "Mouvement vertical de l'air entraîné par la poussée d'Archimède, dans lequel l'air chaud s'élève et l'air plus froid descend.",
+        "term_en": "Convection",
+        "term_fr": "Convection"
+      },
+      {
+        "def_en": "A daytime onshore wind caused by land heating faster than the sea, drawing cooler marine air inland.",
+        "def_fr": "Un vent diurne venant de la mer, causé par le réchauffement plus rapide des terres, qui attire l'air marin plus frais vers l'intérieur.",
+        "term_en": "Sea breeze",
+        "term_fr": "Brise de mer"
+      },
+      {
+        "def_en": "The forced rising of air over hills or mountains, which cools it and can produce cloud and precipitation.",
+        "def_fr": "L'élévation forcée de l'air au-dessus des collines ou des montagnes, qui le refroidit et peut produire nuages et précipitations.",
+        "term_en": "Orographic lift",
+        "term_fr": "Soulèvement orographique"
+      }
+    ],
+    "description_en": "Weather forms when unequal solar heating moves air and water through the atmosphere. This book follows that energy from sunshine to clouds, fronts, rain, snow, and thunderstorms.",
+    "description_fr": "Le temps se forme lorsque le chauffage solaire inégal déplace l'air et l'eau dans l'atmosphère. Ce livre suit cette énergie du soleil aux nuages, aux fronts, à la pluie, à la neige et aux orages.",
+    "examples_en": "Consider a typical Atlantic depression approaching western Europe. Ahead of its warm front, high cirrus thickens into altostratus, then nimbostratus brings steady rain as warm air slides over cooler air. In the warm sector the rain eases, temperatures rise, and low cloud and drizzle may persist. The cold front then arrives with a band of heavy showers, a sharp wind shift, and falling temperature, followed by brighter, showery polar air. One passing system thus delivers a whole sequence of weather types in a single day.\n\nA contrasting example is a hot continental afternoon. Strong sunshine heats the ground, thermals rise through moist air, and cumulus clouds grow. If a cap of warm air breaks, a thunderstorm erupts, producing intense rain, hail, and a cold outflow that can trigger new cells nearby. By evening, surface cooling removes the fuel and the storms decay, showing how strongly local weather can follow the daily cycle of heating.",
+    "examples_fr": "Considérons une dépression atlantique typique approchant l'Europe de l'Ouest. En avant de son front chaud, des cirrus élevés s'épaississent en altostratus, puis un nimbostratus apporte une pluie régulière lorsque l'air chaud glisse sur l'air plus froid. Dans le secteur chaud, la pluie faiblit, les températures montent, et des nuages bas et de la bruine peuvent persister. Le front froid arrive ensuite avec une bande de fortes averses, un brusque changement de vent et une baisse de température, suivi d'un air polaire plus lumineux et instable. Un seul système de passage livre ainsi toute une séquence de types de temps en une journée.\n\nUn exemple contrasté est un après-midi continental chaud. Un fort ensoleillement chauffe le sol, des thermiques s'élèvent dans l'air humide, et des cumulus se développent. Si un couvercle d'air chaud se rompt, un orage éclate, produisant une pluie intense, de la grêle et un courant descendant froid capable de déclencher de nouvelles cellules à proximité. Le soir, le refroidissement de surface retire le carburant et les orages s'éteignent, montrant à quel point le temps local peut suivre le cycle quotidien du chauffage.",
+    "hue": 195,
+    "icon": "🌦️",
+    "intro_en": "All weather is powered, directly or indirectly, by the Sun. Sunlight does not heat Earth evenly: the tropics receive intense radiation throughout the year, while polar regions receive weaker, slanted sunlight and reflect much of it from snow and ice. Land also warms faster than ocean. These contrasts create differences in temperature and pressure, and the atmosphere responds by moving. Wind is simply air travelling in an attempt, never completed, to erase those differences.\n\nLarge bodies of air with fairly uniform temperature and humidity are called air masses. Tropical maritime air is warm and moist, polar continental air is cold and dry, and each carries the character of the region where it formed. When contrasting air masses meet, they do not mix easily; instead a front forms, a sloping boundary along which one air mass is lifted over the other. Rising air cools, water vapour condenses, and clouds and precipitation develop. Cold fronts often bring abrupt showers and thunderstorms, while warm fronts tend to produce broad shields of layered cloud and steady rain.\n\nSmaller-scale processes complete the picture. Daytime heating can trigger thermals and cumulus clouds, sea breezes carry cool marine air inland, and hills lift moist air into orographic cloud and rain. Weather at any moment is therefore the product of planetary circulation, travelling fronts, and local effects acting together. Seeing these causes turns a forecast map into a physical story.",
+    "intro_fr": "Tout le temps est alimenté, directement ou indirectement, par le Soleil. La lumière solaire ne chauffe pas la Terre uniformément : les tropiques reçoivent un rayonnement intense toute l'année, tandis que les régions polaires reçoivent une lumière faible et rasante, largement réfléchie par la neige et la glace. Les terres se réchauffent aussi plus vite que les océans. Ces contrastes créent des différences de température et de pression, et l'atmosphère réagit en se déplaçant. Le vent n'est que de l'air qui voyage pour tenter, sans jamais y parvenir, d'effacer ces différences.\n\nDe grandes masses d'air de température et d'humidité assez uniformes sont appelées masses d'air. L'air tropical maritime est chaud et humide, l'air polaire continental est froid et sec, et chacun porte le caractère de la région où il s'est formé. Lorsque des masses d'air contrastées se rencontrent, elles se mélangent difficilement ; un front se forme alors, une limite inclinée le long de laquelle une masse d'air est soulevée au-dessus de l'autre. L'air ascendant se refroidit, la vapeur d'eau se condense, et les nuages et les précipitations se développent. Les fronts froids apportent souvent des averses brusques et des orages, tandis que les fronts chauds produisent plutôt de vastes nappes de nuages stratifiés et une pluie régulière.\n\nDes processus à plus petite échelle complètent le tableau. Le chauffage diurne peut déclencher des thermiques et des cumulus, les brises de mer transportent l'air marin frais vers l'intérieur, et les collines soulèvent l'air humide en nuages et pluies orographiques. Le temps à un instant donné est donc le produit de la circulation planétaire, des fronts en déplacement et des effets locaux agissant ensemble. Voir ces causes transforme une carte de prévision en récit physique.",
+    "level_en": "Beginner",
+    "level_fr": "Débutant",
+    "mechanisms_en": "Unequal heating creates pressure differences, and pressure differences accelerate air. Near the surface, friction slows the wind and lets it cross isobars toward low pressure, so air converges into depressions and must rise. Aloft, the Coriolis effect turns the flow until it runs roughly parallel to the isobars, circling anticlockwise around lows and clockwise around highs in the Northern Hemisphere. Rising air expands and cools adiabatically; sinking air is compressed and warms, which is why high-pressure systems usually bring clear, settled weather.\n\nWhether rising air makes rain depends on moisture and stability. If the surrounding atmosphere cools quickly with height, a lifted parcel stays warmer and more buoyant than its environment and keeps rising, building tall convective clouds. If a warm layer aloft caps the ascent, clouds stay shallow or fail to form. Fronts, mountains, surface heating, and convergence supply the lift; humidity supplies the water; instability decides how vigorously the weather develops.",
+    "mechanisms_fr": "Le chauffage inégal crée des différences de pression, et ces différences accélèrent l'air. Près de la surface, le frottement ralentit le vent et le laisse traverser les isobares vers les basses pressions, si bien que l'air converge dans les dépressions et doit s'élever. En altitude, l'effet de Coriolis dévie le flux jusqu'à le rendre à peu près parallèle aux isobares, tournant dans le sens inverse des aiguilles d'une montre autour des dépressions et dans le sens horaire autour des anticyclones dans l'hémisphère Nord. L'air ascendant se dilate et se refroidit de façon adiabatique ; l'air descendant est comprimé et se réchauffe, raison pour laquelle les anticyclones apportent habituellement un temps clair et stable.\n\nQue l'air ascendant produise ou non de la pluie dépend de l'humidité et de la stabilité. Si l'atmosphère environnante se refroidit vite avec l'altitude, une parcelle soulevée reste plus chaude et plus flottante que son environnement et continue de monter, construisant de hauts nuages convectifs. Si une couche chaude en altitude coiffe l'ascension, les nuages restent peu développés ou ne se forment pas. Les fronts, les montagnes, le chauffage de surface et la convergence fournissent le soulèvement ; l'humidité fournit l'eau ; l'instabilité décide de la vigueur du temps.",
+    "quiz": [
+      {
+        "a_en": "Solar radiation heating Earth unevenly.",
+        "a_fr": "Le rayonnement solaire qui chauffe la Terre de manière inégale.",
+        "q_en": "What is the ultimate energy source of weather?",
+        "q_fr": "Quelle est la source d'énergie ultime du temps ?"
+      },
+      {
+        "a_en": "Thickening layered cloud and steady, prolonged rain.",
+        "a_fr": "Des nuages stratifiés qui s'épaississent et une pluie régulière et prolongée.",
+        "q_en": "What weather does a warm front typically bring?",
+        "q_fr": "Quel temps un front chaud apporte-t-il typiquement ?"
+      },
+      {
+        "a_en": "It expands as pressure falls with height, cooling adiabatically.",
+        "a_fr": "Il se dilate car la pression diminue avec l'altitude, se refroidissant de façon adiabatique.",
+        "q_en": "Why does rising air cool?",
+        "q_fr": "Pourquoi l'air ascendant se refroidit-il ?"
+      },
+      {
+        "a_en": "Air sinks within them, warming and drying, which suppresses cloud formation.",
+        "a_fr": "L'air y descend, se réchauffe et s'assèche, ce qui inhibe la formation des nuages.",
+        "q_en": "Why do high-pressure systems usually bring settled weather?",
+        "q_fr": "Pourquoi les anticyclones apportent-ils habituellement un temps stable ?"
+      },
+      {
+        "a_en": "Moisture, instability, and a lifting mechanism.",
+        "a_fr": "De l'humidité, de l'instabilité et un mécanisme de soulèvement.",
+        "q_en": "What three ingredients do thunderstorms need?",
+        "q_fr": "Quels trois ingrédients les orages nécessitent-ils ?"
+      }
+    ],
+    "slug": "how-weather-forms",
+    "subtitle_en": "Sunlight, air masses, fronts, and the birth of rain and storms",
+    "subtitle_fr": "Soleil, masses d'air, fronts et naissance de la pluie et des orages",
+    "tier": 1,
+    "title_en": "How Weather Forms",
+    "title_fr": "Comment se forme le temps"
+  },
+  {
+    "applications_en": "Atmospheric physics is the engine inside every weather and climate model. Radiation schemes, turbulence closures, and cloud microphysics parameterisations all encode these laws for processes too small for the model grid. Improving them directly improves forecasts of rain, fog, wind energy, and extremes.\n\nIt also guides practical diagnosis: reading a skew-T diagram, estimating storm potential, forecasting mountain waves for aviation, and assessing how greenhouse gas increases alter the radiation budget. Without this physical grounding, meteorology would be pattern matching; with it, forecasters can reason about situations never seen before.",
+    "applications_fr": "La physique de l'atmosphère est le moteur de chaque modèle de temps et de climat. Les schémas de rayonnement, les fermetures de turbulence et les paramétrisations de la microphysique des nuages encodent tous ces lois pour des processus trop petits pour la grille du modèle. Les améliorer améliore directement les prévisions de pluie, de brouillard, d'énergie éolienne et d'extrêmes.\n\nElle guide aussi le diagnostic pratique : lire un diagramme thermodynamique, estimer le potentiel orageux, prévoir les ondes de montagne pour l'aviation et évaluer comment l'augmentation des gaz à effet de serre modifie le bilan radiatif. Sans ce fondement physique, la météorologie ne serait que reconnaissance de motifs ; avec lui, les prévisionnistes peuvent raisonner sur des situations jamais vues.",
+    "category_en": "Atmospheric Science",
+    "category_fr": "Science de l'atmosphère",
+    "chapters_en": [
+      "Air as a Fluid: The Ideal Gas Law",
+      "Hydrostatic Balance and the Standard Atmosphere",
+      "Radiation: Shortwave, Longwave, and the Energy Budget",
+      "Adiabatic Processes and Potential Temperature",
+      "Stability, Buoyancy, and Convective Energy",
+      "Forces of Motion: Pressure Gradient, Coriolis, and Friction",
+      "Geostrophic Balance, Thermal Wind, and Jet Streams",
+      "Waves, Baroclinic Instability, and Energy Conversions"
+    ],
+    "chapters_fr": [
+      "L'air comme fluide : la loi des gaz parfaits",
+      "Équilibre hydrostatique et atmosphère standard",
+      "Rayonnement : courtes et grandes longueurs d'onde, bilan d'énergie",
+      "Processus adiabatiques et température potentielle",
+      "Stabilité, flottabilité et énergie de convection",
+      "Forces du mouvement : gradient de pression, Coriolis et frottement",
+      "Équilibre géostrophique, vent thermique et courants-jets",
+      "Ondes, instabilité barocline et conversions d'énergie"
+    ],
+    "concepts": [
+      {
+        "def_en": "The balance between the upward pressure-gradient force and gravity, giving the rate at which pressure decreases with height.",
+        "def_fr": "L'équilibre entre la force ascendante du gradient de pression et la gravité, donnant le taux de diminution de la pression avec l'altitude.",
+        "term_en": "Hydrostatic balance",
+        "term_fr": "Équilibre hydrostatique"
+      },
+      {
+        "def_en": "The temperature an air parcel would reach if moved adiabatically to a reference pressure, usually 1000 hPa.",
+        "def_fr": "La température qu'atteindrait une parcelle d'air déplacée adiabatiquement jusqu'à une pression de référence, habituellement 1000 hPa.",
+        "term_en": "Potential temperature",
+        "term_fr": "Température potentielle"
+      },
+      {
+        "def_en": "The rate at which unsaturated rising air cools by expansion, about 9.8 degrees Celsius per kilometre.",
+        "def_fr": "Le taux de refroidissement par détente de l'air ascendant non saturé, environ 9,8 degrés Celsius par kilomètre.",
+        "term_en": "Dry adiabatic lapse rate",
+        "term_fr": "Gradient adiabatique sec"
+      },
+      {
+        "def_en": "The theoretical wind resulting from balance between the pressure-gradient force and the Coriolis force, blowing parallel to isobars.",
+        "def_fr": "Le vent théorique résultant de l'équilibre entre la force du gradient de pression et la force de Coriolis, soufflant parallèlement aux isobares.",
+        "term_en": "Geostrophic wind",
+        "term_fr": "Vent géostrophique"
+      },
+      {
+        "def_en": "The change of geostrophic wind with height caused by horizontal temperature gradients.",
+        "def_fr": "La variation du vent géostrophique avec l'altitude causée par les gradients horizontaux de température.",
+        "term_en": "Thermal wind",
+        "term_fr": "Vent thermique"
+      },
+      {
+        "def_en": "A large-scale atmospheric wave whose restoring mechanism is the variation of the Coriolis effect with latitude, steering weather systems.",
+        "def_fr": "Une onde atmosphérique à grande échelle dont le mécanisme de rappel est la variation de l'effet de Coriolis avec la latitude, guidant les systèmes météorologiques.",
+        "term_en": "Rossby wave",
+        "term_fr": "Onde de Rossby"
+      }
+    ],
+    "description_en": "Atmospheric physics applies thermodynamics, radiation, and fluid dynamics to the air. This book derives the key laws governing stability, buoyancy, waves, and large-scale motion.",
+    "description_fr": "La physique de l'atmosphère applique la thermodynamique, le rayonnement et la dynamique des fluides à l'air. Ce livre établit les lois essentielles régissant la stabilité, la flottabilité, les ondes et les mouvements à grande échelle.",
+    "examples_en": "A temperature inversion over a winter valley shows stability in action. Cold, dense air pools near the ground beneath warmer air aloft, so potential temperature increases sharply with height and vertical mixing nearly stops. Smoke, fog, and pollutants accumulate, frost intensifies, and the valley can stay far colder than sunny slopes above. Forecasters who read the sounding correctly predict the fog and poor air quality, while a model that mixes the layer too readily will miss both.\n\nThe jet stream offers a large-scale example. Where tropical and polar air meet, the strong horizontal temperature gradient implies, through the thermal wind, that westerly winds strengthen greatly with height, reaching speeds above 200 kilometres per hour near the tropopause. Rossby waves in this jet steer surface depressions, and a pronounced trough can draw cold air far south while a ridge brings unusual warmth northward, producing simultaneous extremes in different regions.",
+    "examples_fr": "Une inversion de température au-dessus d'une vallée hivernale montre la stabilité en action. L'air froid et dense s'accumule près du sol sous un air plus chaud en altitude, si bien que la température potentielle augmente fortement avec l'altitude et que le mélange vertical cesse presque. Fumée, brouillard et polluants s'accumulent, le gel s'intensifie, et la vallée peut rester bien plus froide que les versants ensoleillés au-dessus. Les prévisionnistes qui lisent correctement le sondage prévoient le brouillard et la mauvaise qualité de l'air, tandis qu'un modèle qui mélange trop facilement la couche manquera les deux.\n\nLe courant-jet offre un exemple à grande échelle. Là où l'air tropical et l'air polaire se rencontrent, le fort gradient horizontal de température implique, par le vent thermique, que les vents d'ouest se renforcent beaucoup avec l'altitude, dépassant 200 kilomètres par heure près de la tropopause. Les ondes de Rossby dans ce jet guident les dépressions de surface, et un talweg prononcé peut entraîner l'air froid loin vers le sud pendant qu'une crête apporte une chaleur inhabituelle vers le nord, produisant des extrêmes simultanés dans différentes régions.",
+    "hue": 260,
+    "icon": "⚛️",
+    "intro_en": "Atmospheric physics is the quantitative foundation of meteorology. It treats air as a compressible fluid obeying conservation of mass, momentum, and energy, together with the ideal gas law linking pressure, density, and temperature. From these principles follow the hydrostatic balance, which explains why pressure falls exponentially with height, and the concept of potential temperature, the temperature a parcel would have if brought adiabatically to a reference pressure. It is conserved in dry adiabatic motion.\n\nRadiation drives the system. The Sun emits mainly shortwave radiation, part of which is reflected by clouds, aerosols, and the surface, while the rest is absorbed. Earth emits longwave infrared radiation, much of it absorbed and re-emitted by greenhouse gases such as water vapour, carbon dioxide, and methane. The balance between incoming and outgoing radiation, varying with latitude and season, sets the thermal structure of the atmosphere and powers the general circulation. Clouds complicate this budget because they both reflect sunlight and trap infrared radiation.\n\nMotion adds further physics. Pressure-gradient force accelerates air, the Coriolis force deflects it, gravity stratifies it, and friction slows it near the surface. Where these forces balance, geostrophic and hydrostatic approximations simplify the equations and reveal how temperature gradients generate vertical wind shear through the thermal wind relation. Waves, from small gravity waves to planetary Rossby waves, transport energy and momentum across the globe. These ideas let meteorologists interpret soundings and diagnose instability.",
+    "intro_fr": "La physique de l'atmosphère est le fondement quantitatif de la météorologie. Elle traite l'air comme un fluide compressible obéissant à la conservation de la masse, de la quantité de mouvement et de l'énergie, ainsi qu'à la loi des gaz parfaits reliant pression, densité et température. De ces principes découlent l'équilibre hydrostatique, qui explique pourquoi la pression diminue exponentiellement avec l'altitude, et le concept de température potentielle, la température qu'aurait une parcelle ramenée adiabatiquement à une pression de référence. Elle se conserve dans un mouvement adiabatique sec.\n\nLe rayonnement entraîne le système. Le Soleil émet surtout un rayonnement de courtes longueurs d'onde, dont une partie est réfléchie par les nuages, les aérosols et la surface, le reste étant absorbé. La Terre émet un rayonnement infrarouge de grandes longueurs d'onde, largement absorbé et réémis par les gaz à effet de serre comme la vapeur d'eau, le dioxyde de carbone et le méthane. L'équilibre entre rayonnement entrant et sortant, variable selon la latitude et la saison, fixe la structure thermique de l'atmosphère et alimente la circulation générale. Les nuages compliquent ce bilan car ils réfléchissent la lumière solaire tout en piégeant le rayonnement infrarouge.\n\nLe mouvement ajoute d'autres aspects physiques. La force du gradient de pression accélère l'air, la force de Coriolis le dévie, la gravité le stratifie et le frottement le ralentit près de la surface. Lorsque ces forces s'équilibrent, les approximations géostrophique et hydrostatique simplifient les équations et révèlent comment les gradients de température engendrent un cisaillement vertical du vent par la relation du vent thermique. Les ondes, des petites ondes de gravité aux ondes planétaires de Rossby, transportent énergie et quantité de mouvement à travers le globe. Ces idées permettent d'interpréter les sondages et de diagnostiquer l'instabilité.",
+    "level_en": "Intermediate",
+    "level_fr": "Intermédiaire",
+    "mechanisms_en": "Stability is decided by comparing a displaced parcel with its environment. A dry parcel lifted adiabatically cools at about 9.8 degrees per kilometre; once saturated, condensation releases latent heat and the cooling rate falls to roughly 4 to 7 degrees per kilometre, depending on temperature and pressure. If the environment cools faster than the parcel, the parcel remains buoyant and the atmosphere is unstable; if it cools more slowly, the parcel sinks back. Quantities such as convective available potential energy integrate this buoyancy through the depth of a sounding and indicate the possible strength of thunderstorms.\n\nAt synoptic scale, balanced flow dominates. The thermal wind relation links vertical shear to horizontal temperature contrast, so strong fronts are accompanied by jet streams aloft. Rossby waves meander along these jets, growing when baroclinic instability converts the potential energy stored in temperature gradients into the kinetic energy of depressions. Understanding this energy conversion explains why midlatitude storms deepen where warm and cold air lie side by side, and why blocking highs can persist when waves amplify and break.",
+    "mechanisms_fr": "La stabilité se décide en comparant une parcelle déplacée à son environnement. Une parcelle sèche soulevée adiabatiquement se refroidit d'environ 9,8 degrés par kilomètre ; une fois saturée, la condensation libère de la chaleur latente et le taux de refroidissement tombe à environ 4 à 7 degrés par kilomètre, selon la température et la pression. Si l'environnement se refroidit plus vite que la parcelle, celle-ci reste flottante et l'atmosphère est instable ; s'il se refroidit plus lentement, la parcelle retombe. Des quantités comme l'énergie potentielle de convection disponible intègrent cette flottabilité sur la profondeur d'un sondage et indiquent la vigueur possible des orages.\n\nÀ l'échelle synoptique, l'écoulement équilibré domine. La relation du vent thermique relie le cisaillement vertical au contraste horizontal de température, si bien que les fronts marqués s'accompagnent de courants-jets en altitude. Les ondes de Rossby serpentent le long de ces jets et croissent lorsque l'instabilité barocline convertit l'énergie potentielle stockée dans les gradients de température en énergie cinétique des dépressions. Comprendre cette conversion d'énergie explique pourquoi les tempêtes des latitudes moyennes se creusent là où l'air chaud et l'air froid se côtoient, et pourquoi les anticyclones de blocage peuvent persister lorsque les ondes s'amplifient et déferlent.",
+    "quiz": [
+      {
+        "a_en": "About 9.8 degrees Celsius per kilometre.",
+        "a_fr": "Environ 9,8 degrés Celsius par kilomètre.",
+        "q_en": "What is the dry adiabatic lapse rate, approximately?",
+        "q_fr": "Quel est approximativement le gradient adiabatique sec ?"
+      },
+      {
+        "a_en": "Condensation releases latent heat, partly offsetting cooling by expansion.",
+        "a_fr": "La condensation libère de la chaleur latente, compensant en partie le refroidissement par détente.",
+        "q_en": "Why is the saturated adiabatic lapse rate smaller than the dry rate?",
+        "q_fr": "Pourquoi le gradient adiabatique saturé est-il plus faible que le gradient sec ?"
+      },
+      {
+        "a_en": "The pressure-gradient force and the Coriolis force.",
+        "a_fr": "La force du gradient de pression et la force de Coriolis.",
+        "q_en": "Which two forces balance to give the geostrophic wind?",
+        "q_fr": "Quelles deux forces s'équilibrent pour donner le vent géostrophique ?"
+      },
+      {
+        "a_en": "Vertical shear of the geostrophic wind and the horizontal temperature gradient.",
+        "a_fr": "Le cisaillement vertical du vent géostrophique et le gradient horizontal de température.",
+        "q_en": "What does the thermal wind relation connect?",
+        "q_fr": "Que relie la relation du vent thermique ?"
+      },
+      {
+        "a_en": "Potential energy stored in horizontal temperature gradients.",
+        "a_fr": "L'énergie potentielle stockée dans les gradients horizontaux de température.",
+        "q_en": "What energy source feeds baroclinic instability?",
+        "q_fr": "Quelle source d'énergie alimente l'instabilité barocline ?"
+      }
+    ],
+    "slug": "atmospheric-physics",
+    "subtitle_en": "Radiation, thermodynamics, and the forces that move the air",
+    "subtitle_fr": "Rayonnement, thermodynamique et forces qui déplacent l'air",
+    "tier": 2,
+    "title_en": "Atmospheric Physics",
+    "title_fr": "Physique de l'atmosphère"
+  },
+  {
+    "applications_en": "Cloud identification supports aviation safety, where cumulonimbus, icing in supercooled cloud, and low stratus ceilings determine routes and landing minima. It also helps forecasters verify models: if a model produces stratocumulus where the sky shows growing cumulus, its boundary layer physics needs scrutiny.\n\nClouds are equally central to climate and energy. Their coverage and optical thickness control solar power output and the planetary radiation budget, so satellite cloud climatologies are essential for understanding both weather prediction and climate change.",
+    "applications_fr": "L'identification des nuages soutient la sécurité aérienne, où les cumulonimbus, le givrage dans les nuages en surfusion et les plafonds bas de stratus déterminent les routes et les minima d'atterrissage. Elle aide aussi les prévisionnistes à vérifier les modèles : si un modèle produit des stratocumulus là où le ciel montre des cumulus en croissance, sa physique de la couche limite mérite examen.\n\nLes nuages sont tout aussi centraux pour le climat et l'énergie. Leur couverture et leur épaisseur optique contrôlent la production d'énergie solaire et le bilan radiatif planétaire, si bien que les climatologies satellitaires des nuages sont essentielles pour comprendre à la fois la prévision du temps et le changement climatique.",
+    "category_en": "Clouds and Precipitation",
+    "category_fr": "Nuages et précipitations",
+    "chapters_en": [
+      "Saturation, Dew Point, and Condensation",
+      "Nuclei, Droplets, and Ice Crystals",
+      "How Droplets Grow: Coalescence and the Bergeron Process",
+      "The Ten Cloud Genera and Their Latin Roots",
+      "High Clouds: Cirrus, Cirrostratus, Cirrocumulus",
+      "Middle and Low Clouds: Altostratus to Stratocumulus",
+      "Vertical Clouds: Cumulus and Cumulonimbus",
+      "Reading the Sky: Clouds as Forecast Signs"
+    ],
+    "chapters_fr": [
+      "Saturation, point de rosée et condensation",
+      "Noyaux, gouttelettes et cristaux de glace",
+      "Croissance des gouttelettes : coalescence et processus de Bergeron",
+      "Les dix genres de nuages et leurs racines latines",
+      "Nuages élevés : cirrus, cirrostratus, cirrocumulus",
+      "Nuages moyens et bas : de l'altostratus au stratocumulus",
+      "Nuages verticaux : cumulus et cumulonimbus",
+      "Lire le ciel : les nuages comme signes de prévision"
+    ],
+    "concepts": [
+      {
+        "def_en": "The temperature to which air must cool, at constant pressure, to become saturated with water vapour.",
+        "def_fr": "La température jusqu'à laquelle l'air doit se refroidir, à pression constante, pour devenir saturé de vapeur d'eau.",
+        "term_en": "Dew point",
+        "term_fr": "Point de rosée"
+      },
+      {
+        "def_en": "Microscopic aerosol particles on which water vapour condenses to form cloud droplets.",
+        "def_fr": "Particules d'aérosol microscopiques sur lesquelles la vapeur d'eau se condense pour former des gouttelettes de nuage.",
+        "term_en": "Cloud condensation nuclei",
+        "term_fr": "Noyaux de condensation"
+      },
+      {
+        "def_en": "The height at which a rising parcel of air cools to saturation and cloud base forms.",
+        "def_fr": "L'altitude à laquelle une parcelle d'air ascendant se refroidit jusqu'à saturation et où se forme la base du nuage.",
+        "term_en": "Lifting condensation level",
+        "term_fr": "Niveau de condensation par soulèvement"
+      },
+      {
+        "def_en": "Liquid water droplets that remain unfrozen at temperatures below zero degrees Celsius.",
+        "def_fr": "Gouttelettes d'eau liquide qui restent non gelées à des températures inférieures à zéro degré Celsius.",
+        "term_en": "Supercooled water",
+        "term_fr": "Eau en surfusion"
+      },
+      {
+        "def_en": "A towering convective cloud with an anvil top, producing thunderstorms, heavy rain, hail, and lightning.",
+        "def_fr": "Un nuage convectif imposant au sommet en enclume, produisant orages, fortes pluies, grêle et éclairs.",
+        "term_en": "Cumulonimbus",
+        "term_fr": "Cumulonimbus"
+      },
+      {
+        "def_en": "A thick, dark, layered cloud that produces continuous rain or snow over a wide area.",
+        "def_fr": "Un nuage stratifié épais et sombre qui produit une pluie ou une neige continues sur une vaste zone.",
+        "term_en": "Nimbostratus",
+        "term_fr": "Nimbostratus"
+      }
+    ],
+    "description_en": "Clouds form when moist air cools to saturation and vapour condenses on tiny particles. This book explains nucleation, growth, and how to identify the ten main cloud genera.",
+    "description_fr": "Les nuages se forment lorsque l'air humide se refroidit jusqu'à saturation et que la vapeur se condense sur de minuscules particules. Ce livre explique la nucléation, la croissance et l'identification des dix principaux genres de nuages.",
+    "examples_en": "The approach of a warm front writes itself across the sky. First, wispy cirrus and a halo in cirrostratus signal ice cloud high ahead of the front; then altostratus dims the Sun to a pale disc, and finally nimbostratus closes in with steady rain. An observer who knows the sequence can anticipate rain hours before it begins, even without a forecast.\n\nA fair-weather cumulus field tells the opposite story. Small, flat-based clouds with crisp edges, spaced regularly and dissolving by late afternoon, reveal a moist layer capped by stable air. If instead the cumulus towers keep growing, merge, and develop dark bases and anvil tops, cumulonimbus is forming and thunderstorms are likely. Pilots, sailors, and farmers still use these visual cues alongside radar to judge local risk.",
+    "examples_fr": "L'approche d'un front chaud s'écrit dans le ciel. D'abord, des cirrus filamenteux et un halo dans les cirrostratus signalent des nuages de glace bien en avant du front ; puis l'altostratus voile le Soleil jusqu'à n'en faire qu'un disque pâle, et enfin le nimbostratus s'installe avec une pluie régulière. Un observateur qui connaît cette séquence peut anticiper la pluie des heures avant son début, même sans prévision.\n\nUn champ de cumulus de beau temps raconte l'histoire inverse. De petits nuages à bases plates et aux bords nets, régulièrement espacés et se dissipant en fin d'après-midi, révèlent une couche humide coiffée par de l'air stable. Si au contraire les tours de cumulus continuent de croître, fusionnent et développent des bases sombres et des sommets en enclume, un cumulonimbus se forme et des orages sont probables. Pilotes, marins et agriculteurs utilisent encore ces indices visuels, en plus du radar, pour évaluer le risque local.",
+    "hue": 200,
+    "icon": "☁️",
+    "intro_en": "A cloud is a visible collection of tiny water droplets, ice crystals, or both, suspended in the atmosphere. It forms when air is cooled to its dew point, the temperature at which the air becomes saturated with water vapour. Cooling usually happens because air rises and expands: convection lifts air in thermals, fronts lift it along sloping boundaries, mountains force it upward, and convergence pushes it together until it has nowhere to go but up. Contact cooling produces fog.\n\nSaturation alone is not quite enough. Water vapour condenses most readily onto cloud condensation nuclei, microscopic particles of salt, dust, sulfate, or organic material that are abundant in the lower atmosphere. On these nuclei, droplets grow first by condensation, then, in larger clouds, by colliding and merging with one another. In cold clouds, ice crystals grow at the expense of supercooled droplets because saturation vapour pressure over ice is lower than over liquid water, a process central to much midlatitude rainfall and snowfall.\n\nMeteorologists classify clouds into ten genera by height and form. High clouds, such as cirrus, cirrostratus, and cirrocumulus, are made of ice. Middle clouds include altocumulus and altostratus, while low clouds include stratus, stratocumulus, and nimbostratus. Cumulus and cumulonimbus grow vertically through several levels. These forms turn the sky into a readable instrument.",
+    "intro_fr": "Un nuage est une collection visible de minuscules gouttelettes d'eau, de cristaux de glace, ou des deux, en suspension dans l'atmosphère. Il se forme lorsque l'air est refroidi jusqu'à son point de rosée, la température à laquelle l'air devient saturé de vapeur d'eau. Le refroidissement se produit habituellement parce que l'air s'élève et se dilate : la convection le soulève en thermiques, les fronts le soulèvent le long de limites inclinées, les montagnes le forcent à monter, et la convergence le comprime jusqu'à ce qu'il ne puisse que s'élever. Le refroidissement au contact produit du brouillard.\n\nLa saturation seule ne suffit pas tout à fait. La vapeur d'eau se condense le plus facilement sur des noyaux de condensation, particules microscopiques de sel, de poussière, de sulfate ou de matière organique, abondantes dans la basse atmosphère. Sur ces noyaux, les gouttelettes croissent d'abord par condensation, puis, dans les plus grands nuages, en entrant en collision et en fusionnant. Dans les nuages froids, les cristaux de glace croissent aux dépens des gouttelettes en surfusion, car la pression de vapeur saturante au-dessus de la glace est plus faible qu'au-dessus de l'eau liquide, un processus central dans une grande partie des pluies et des neiges des latitudes moyennes.\n\nLes météorologues classent les nuages en dix genres selon l'altitude et la forme. Les nuages élevés, comme les cirrus, les cirrostratus et les cirrocumulus, sont faits de glace. Les nuages moyens comprennent les altocumulus et les altostratus, tandis que les nuages bas comprennent les stratus, les stratocumulus et les nimbostratus. Les cumulus et les cumulonimbus se développent verticalement à travers plusieurs niveaux. Ces formes transforment le ciel en instrument lisible.",
+    "level_en": "Beginner",
+    "level_fr": "Débutant",
+    "mechanisms_en": "Cloud droplets begin at sizes near a hundredth of a millimetre and must grow roughly a hundredfold in radius before they can fall as rain. Condensation alone is too slow for that growth, so collision and coalescence take over in warm clouds: larger droplets fall faster, sweep up smaller ones, and merge. In mixed-phase clouds, the Bergeron process dominates, as ice crystals grow rapidly by vapour deposition while nearby supercooled droplets evaporate; the crystals then aggregate into snowflakes or melt into rain below the freezing level.\n\nCloud shape reflects the motion that made it. Buoyant thermals produce heaped cumulus with flat bases at the lifting condensation level and rounded tops where rising air reaches equilibrium. Gentle, widespread ascent produces layered stratus forms, while wave motions over hills create lens-shaped lenticular clouds that appear stationary as air flows through them. Evaporation at cloud edges, entrainment of dry air, and wind shear continually reshape clouds, so classification describes a moment in an evolving system.",
+    "mechanisms_fr": "Les gouttelettes de nuage commencent avec des tailles proches d'un centième de millimètre et doivent croître environ cent fois en rayon avant de pouvoir tomber en pluie. La condensation seule est trop lente pour cette croissance, si bien que la collision et la coalescence prennent le relais dans les nuages chauds : les plus grosses gouttelettes tombent plus vite, balayent les plus petites et fusionnent avec elles. Dans les nuages en phase mixte, le processus de Bergeron domine : les cristaux de glace croissent rapidement par dépôt de vapeur pendant que les gouttelettes en surfusion voisines s'évaporent ; les cristaux s'agrègent ensuite en flocons de neige ou fondent en pluie sous le niveau de congélation.\n\nLa forme d'un nuage reflète le mouvement qui l'a créé. Les thermiques flottants produisent des cumulus bourgeonnants aux bases plates, au niveau de condensation par soulèvement, et aux sommets arrondis là où l'air ascendant atteint l'équilibre. Une ascension douce et étendue produit des formes stratifiées de stratus, tandis que les mouvements ondulatoires au-dessus des collines créent des nuages lenticulaires en forme de lentille, apparemment stationnaires alors que l'air les traverse. L'évaporation sur les bords, l'entraînement d'air sec et le cisaillement du vent remodèlent continuellement les nuages, si bien que la classification décrit un instant d'un système en évolution.",
+    "quiz": [
+      {
+        "a_en": "Air cooled to saturation and cloud condensation nuclei for vapour to condense on.",
+        "a_fr": "De l'air refroidi jusqu'à saturation et des noyaux de condensation sur lesquels la vapeur se condense.",
+        "q_en": "What two conditions are needed for cloud droplets to form?",
+        "q_fr": "Quelles deux conditions faut-il pour former des gouttelettes de nuage ?"
+      },
+      {
+        "a_en": "Cumulonimbus.",
+        "a_fr": "Le cumulonimbus.",
+        "q_en": "Which cloud genus produces thunderstorms?",
+        "q_fr": "Quel genre de nuage produit les orages ?"
+      },
+      {
+        "a_en": "Ice crystals.",
+        "a_fr": "De cristaux de glace.",
+        "q_en": "What are high clouds mainly made of?",
+        "q_fr": "De quoi les nuages élevés sont-ils principalement constitués ?"
+      },
+      {
+        "a_en": "Ice crystals grow by vapour deposition while nearby supercooled droplets evaporate, because saturation vapour pressure over ice is lower than over liquid water.",
+        "a_fr": "Les cristaux de glace croissent par dépôt de vapeur pendant que les gouttelettes en surfusion voisines s'évaporent, car la pression de vapeur saturante au-dessus de la glace est plus faible qu'au-dessus de l'eau liquide.",
+        "q_en": "What is the Bergeron process?",
+        "q_fr": "Qu'est-ce que le processus de Bergeron ?"
+      },
+      {
+        "a_en": "An approaching warm front with steady rain to follow.",
+        "a_fr": "L'approche d'un front chaud, suivie d'une pluie régulière.",
+        "q_en": "What does a thickening sequence from cirrus to nimbostratus usually signal?",
+        "q_fr": "Que signale habituellement une séquence qui s'épaissit des cirrus au nimbostratus ?"
+      }
+    ],
+    "slug": "cloud-formation-and-classification",
+    "subtitle_en": "From invisible vapour to the ten cloud genera",
+    "subtitle_fr": "De la vapeur invisible aux dix genres de nuages",
+    "tier": 1,
+    "title_en": "Cloud Formation and Classification",
+    "title_fr": "Formation et classification des nuages"
+  },
+  {
+    "applications_en": "Fog forecasting is critical for aviation, where low-visibility procedures, diversions, and delays depend on accurate predictions of formation and clearance times. Road, rail, and maritime safety likewise rely on fog warnings, especially for freezing fog that coats surfaces with rime ice.\n\nForecasters combine dew-point trends, soil moisture, wind, cloud cover, satellite fog products, and high-resolution models to judge risk. Because fog is shallow and local, observations from airports, road sensors, and webcams often decide the forecast, and small errors in temperature near the dew point have outsized consequences.",
+    "applications_fr": "La prévision du brouillard est cruciale pour l'aviation, où les procédures de faible visibilité, les déroutements et les retards dépendent de prévisions précises des heures de formation et de dissipation. La sécurité routière, ferroviaire et maritime repose également sur les alertes au brouillard, en particulier pour le brouillard givrant qui recouvre les surfaces de givre.\n\nLes prévisionnistes combinent l'évolution du point de rosée, l'humidité du sol, le vent, la couverture nuageuse, les produits satellitaires de brouillard et les modèles à haute résolution pour évaluer le risque. Comme le brouillard est mince et local, les observations des aéroports, des capteurs routiers et des caméras décident souvent de la prévision, et de petites erreurs de température près du point de rosée ont des conséquences disproportionnées.",
+    "category_en": "Clouds and Precipitation",
+    "category_fr": "Nuages et précipitations",
+    "chapters_en": [
+      "Fog, Mist, and Visibility",
+      "Saturation at the Surface: Cooling, Moistening, Mixing",
+      "Radiation Fog and Valley Cold Pools",
+      "Advection Fog and Sea Fog",
+      "Upslope, Steam, and Frontal Fog",
+      "Freezing Fog, Rime, and Ice Fog",
+      "How Fog Dissipates",
+      "Forecasting Fog for Aviation and Roads"
+    ],
+    "chapters_fr": [
+      "Brouillard, brume et visibilité",
+      "Saturation à la surface : refroidissement, humidification, mélange",
+      "Brouillard de rayonnement et poches d'air froid des vallées",
+      "Brouillard d'advection et brouillard de mer",
+      "Brouillards de pente, d'évaporation et de front",
+      "Brouillard givrant, givre et brouillard de glace",
+      "Comment le brouillard se dissipe",
+      "Prévoir le brouillard pour l'aviation et les routes"
+    ],
+    "concepts": [
+      {
+        "def_en": "Fog formed by nocturnal radiative cooling of the ground and the air above it under clear skies and light winds.",
+        "def_fr": "Brouillard formé par le refroidissement radiatif nocturne du sol et de l'air au-dessus, par ciel clair et vents légers.",
+        "term_en": "Radiation fog",
+        "term_fr": "Brouillard de rayonnement"
+      },
+      {
+        "def_en": "Fog formed when warm, moist air moves over a colder surface and is cooled to saturation from below.",
+        "def_fr": "Brouillard formé lorsque de l'air chaud et humide se déplace au-dessus d'une surface plus froide et est refroidi jusqu'à saturation par le bas.",
+        "term_en": "Advection fog",
+        "term_fr": "Brouillard d'advection"
+      },
+      {
+        "def_en": "A layer in which temperature increases with height, suppressing vertical mixing and trapping fog and pollutants below.",
+        "def_fr": "Une couche dans laquelle la température augmente avec l'altitude, inhibant le mélange vertical et piégeant brouillard et polluants en dessous.",
+        "term_en": "Temperature inversion",
+        "term_fr": "Inversion de température"
+      },
+      {
+        "def_en": "The greatest distance at which an object can be seen and identified, used to define fog below one kilometre.",
+        "def_fr": "La plus grande distance à laquelle un objet peut être vu et identifié, servant à définir le brouillard en dessous d'un kilomètre.",
+        "term_en": "Visibility",
+        "term_fr": "Visibilité"
+      },
+      {
+        "def_en": "Fog composed of supercooled droplets that freeze on contact with surfaces, depositing rime ice.",
+        "def_fr": "Brouillard composé de gouttelettes en surfusion qui gèlent au contact des surfaces, déposant du givre.",
+        "term_en": "Freezing fog",
+        "term_fr": "Brouillard givrant"
+      },
+      {
+        "def_en": "Fog formed as air is forced gently up sloping terrain and cools adiabatically to saturation.",
+        "def_fr": "Brouillard formé lorsque l'air est forcé doucement le long d'un terrain en pente et se refroidit de façon adiabatique jusqu'à saturation.",
+        "term_en": "Upslope fog",
+        "term_fr": "Brouillard de pente"
+      }
+    ],
+    "description_en": "Fog is cloud at ground level that reduces visibility below one kilometre. This book explains radiation, advection, upslope, steam, and frontal fog, and how to forecast them.",
+    "description_fr": "Le brouillard est un nuage au niveau du sol qui réduit la visibilité à moins d'un kilomètre. Ce livre explique les brouillards de rayonnement, d'advection, de pente, d'évaporation et de front, et comment les prévoir.",
+    "examples_en": "Autumn radiation fog is familiar across inland Europe. After a clear evening, mist forms over fields and rivers, thickens into fog patches in valley bottoms by dawn, and reduces visibility on roads to a few tens of metres while hilltops stand in sunshine above a sea of white. Commuters descend into and out of the fog layer repeatedly, a pattern explained by cold air pooling and the inversion that caps it.\n\nCoastal advection fog behaves very differently. In summer, warm air from the land or the subtropics drifts over cold sea water, cools to saturation, and forms a bank of fog that can roll ashore in the afternoon with a sea breeze, chilling beaches that were sunny an hour earlier. Famous examples occur where cold currents meet warm air, and such fog can persist for days, disrupting ports and airports far longer than a single night of radiation fog.",
+    "examples_fr": "Le brouillard de rayonnement automnal est familier dans l'Europe continentale. Après une soirée claire, la brume se forme sur les champs et les rivières, s'épaissit en bancs de brouillard au fond des vallées à l'aube, et réduit la visibilité sur les routes à quelques dizaines de mètres pendant que les sommets des collines sont au soleil au-dessus d'une mer blanche. Les automobilistes descendent dans la couche de brouillard et en ressortent à plusieurs reprises, un schéma expliqué par l'accumulation d'air froid et l'inversion qui la coiffe.\n\nLe brouillard d'advection côtier se comporte très différemment. En été, l'air chaud venu des terres ou des régions subtropicales dérive au-dessus d'une mer froide, se refroidit jusqu'à saturation et forme un banc de brouillard qui peut rouler vers la côte l'après-midi avec une brise de mer, refroidissant des plages ensoleillées une heure plus tôt. Des exemples célèbres se produisent là où des courants froids rencontrent de l'air chaud, et un tel brouillard peut persister des jours, perturbant ports et aéroports bien plus longtemps qu'une seule nuit de brouillard de rayonnement.",
+    "hue": 220,
+    "icon": "🌫️",
+    "intro_en": "Fog is a cloud whose base touches the ground, reducing visibility to less than one kilometre; when visibility lies between one and five kilometres, the phenomenon is called mist. Like any cloud, fog forms when air reaches saturation and water vapour condenses onto microscopic nuclei. It forms in the shallow air layer next to the surface. Small changes near the dew point decide visibility.\n\nThe classic mechanism is radiation fog. On a clear, calm night the ground loses heat by infrared radiation, cooling the air in contact with it until dew and then fog form. A temperature inversion caps the fog layer, and light winds help spread the cooling through a deeper layer without mixing in dry air from above. Fog often forms first in hollows and along rivers.\n\nOther types arise differently. Advection fog forms when warm, moist air travels over a cold surface, as in summer sea fog over cold ocean currents. Upslope fog appears when air is pushed gently up a hillside and cools adiabatically. Steam fog rises where cold air crosses warmer water, and frontal fog accompanies rain falling into cool air near a front. Each type has its own conditions, persistence, and clearing behaviour.",
+    "intro_fr": "Le brouillard est un nuage dont la base touche le sol, réduisant la visibilité à moins d'un kilomètre ; lorsque la visibilité se situe entre un et cinq kilomètres, le phénomène s'appelle la brume. Comme tout nuage, le brouillard se forme lorsque l'air atteint la saturation et que la vapeur d'eau se condense sur des noyaux microscopiques. Il se forme dans la mince couche d'air proche de la surface. De petits changements près du point de rosée décident de la visibilité.\n\nLe mécanisme classique est le brouillard de rayonnement. Par une nuit claire et calme, le sol perd de la chaleur par rayonnement infrarouge, refroidissant l'air à son contact jusqu'à former de la rosée puis du brouillard. Une inversion de température coiffe la couche de brouillard, et des vents légers aident à répartir le refroidissement sur une couche plus épaisse sans mélanger l'air sec d'en haut. Le brouillard se forme souvent d'abord dans les creux et le long des rivières.\n\nD'autres types naissent différemment. Le brouillard d'advection se forme lorsque de l'air chaud et humide voyage au-dessus d'une surface froide, comme le brouillard de mer estival au-dessus des courants océaniques froids. Le brouillard de pente apparaît lorsque l'air est poussé doucement le long d'une colline et se refroidit de façon adiabatique. Le brouillard d'évaporation s'élève là où l'air froid traverse une eau plus chaude, et le brouillard de front accompagne la pluie tombant dans l'air frais près d'un front. Chaque type a ses conditions, sa persistance et sa dissipation propres.",
+    "level_en": "Intermediate",
+    "level_fr": "Intermédiaire",
+    "mechanisms_en": "Fog requires the near-surface air to reach saturation, either by cooling to the dew point, by adding moisture, or by mixing. Radiation fog needs clear skies for strong infrared loss, moist soil or recent rain to supply vapour, and winds light enough to avoid turbulent mixing yet strong enough to cool a layer tens of metres deep. If the wind rises too much, the fog lifts into low stratus; if skies cloud over, radiative cooling stops and fog thins. Droplet size and number, set by aerosol pollution, control how opaque the fog becomes for a given liquid water content.\n\nDissipation reverses the formation process. Solar heating warms the ground, convection mixes drier air downward, and droplets evaporate, often from the edges and from below, so fog can clear suddenly in one place while lingering in a shaded valley. Advection fog, by contrast, persists as long as moist air keeps flowing over the cold surface and may survive all day in summer, clearing only when the wind shifts or the air mass changes. Frontal and steam fog follow the weather system or the water temperature contrast that created them.",
+    "mechanisms_fr": "Le brouillard exige que l'air proche de la surface atteigne la saturation, soit par refroidissement jusqu'au point de rosée, soit par ajout d'humidité, soit par mélange. Le brouillard de rayonnement demande un ciel clair pour une forte perte infrarouge, un sol humide ou une pluie récente pour fournir la vapeur, et des vents assez faibles pour éviter le mélange turbulent mais assez forts pour refroidir une couche de plusieurs dizaines de mètres. Si le vent se renforce trop, le brouillard se soulève en stratus bas ; si le ciel se couvre, le refroidissement radiatif cesse et le brouillard s'amincit. La taille et le nombre des gouttelettes, déterminés par la pollution en aérosols, contrôlent l'opacité du brouillard pour une teneur en eau liquide donnée.\n\nLa dissipation inverse le processus de formation. Le chauffage solaire réchauffe le sol, la convection mélange l'air plus sec vers le bas, et les gouttelettes s'évaporent, souvent par les bords et par le bas, si bien que le brouillard peut se dissiper soudainement à un endroit tout en persistant dans une vallée ombragée. Le brouillard d'advection, en revanche, persiste tant que l'air humide continue de couler sur la surface froide et peut survivre toute la journée en été, ne se dissipant que lorsque le vent tourne ou que la masse d'air change. Les brouillards de front et d'évaporation suivent le système météorologique ou le contraste de température de l'eau qui les a créés.",
+    "quiz": [
+      {
+        "a_en": "Less than one kilometre.",
+        "a_fr": "Moins d'un kilomètre.",
+        "q_en": "Below what visibility is the phenomenon called fog rather than mist?",
+        "q_fr": "En dessous de quelle visibilité le phénomène s'appelle-t-il brouillard plutôt que brume ?"
+      },
+      {
+        "a_en": "Clear skies, light winds, moist air or soil, and strong nocturnal cooling.",
+        "a_fr": "Un ciel clair, des vents légers, de l'air ou un sol humides et un fort refroidissement nocturne.",
+        "q_en": "What conditions favour radiation fog?",
+        "q_fr": "Quelles conditions favorisent le brouillard de rayonnement ?"
+      },
+      {
+        "a_en": "Warm, moist air moves over a colder surface and cools to saturation from below.",
+        "a_fr": "De l'air chaud et humide se déplace au-dessus d'une surface plus froide et se refroidit jusqu'à saturation par le bas.",
+        "q_en": "How does advection fog form?",
+        "q_fr": "Comment se forme le brouillard d'advection ?"
+      },
+      {
+        "a_en": "Cold dense air drains downhill and pools there beneath an inversion.",
+        "a_fr": "L'air froid et dense descend les pentes et s'y accumule sous une inversion.",
+        "q_en": "Why does fog often form first in valley bottoms?",
+        "q_fr": "Pourquoi le brouillard se forme-t-il souvent d'abord au fond des vallées ?"
+      },
+      {
+        "a_en": "Turbulent mixing lifts the fog into low stratus or disperses it.",
+        "a_fr": "Le mélange turbulent soulève le brouillard en stratus bas ou le disperse.",
+        "q_en": "What happens if the wind strengthens too much during radiation fog?",
+        "q_fr": "Que se passe-t-il si le vent se renforce trop pendant un brouillard de rayonnement ?"
+      }
+    ],
+    "slug": "fog-formation-and-types",
+    "subtitle_en": "When the cloud comes down to the ground",
+    "subtitle_fr": "Quand le nuage descend jusqu'au sol",
+    "tier": 2,
+    "title_en": "Fog Formation and Types",
+    "title_fr": "Formation et types de brouillard"
+  }
+]

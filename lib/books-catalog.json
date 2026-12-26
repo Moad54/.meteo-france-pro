@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "introduction-to-meteorology",
+  "icon": "🌍",
+  "hue": 210,
+  "tier": 1,
+  "category_en": "Fundamentals",
+  "category_fr": "Fondamentaux",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Introduction to Meteorology",
+  "title_fr": "Introduction à la météorologie",
+  "subtitle_en": "The science of the atmosphere, weather, and forecasting",
+  "subtitle_fr": "La science de l'atmosphère, du temps et de la prévision",
+  "description_en": "Meteorology studies the atmosphere and the physical processes that produce weather. This book explains observations, instruments, scales of motion, and how forecasts are made.",
+  "description_fr": "La météorologie étudie l'atmosphère et les processus physiques qui produisent le temps. Ce livre explique les observations, les instruments, les échelles de mouvement et la fabrication des prévisions.",
+  "pages": {
+   "en": 20,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "how-weather-forms",
+  "icon": "🌦️",
+  "hue": 195,
+  "tier": 1,
+  "category_en": "Fundamentals",
+  "category_fr": "Fondamentaux",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "How Weather Forms",
+  "title_fr": "Comment se forme le temps",
+  "subtitle_en": "Sunlight, air masses, fronts, and the birth of rain and storms",
+  "subtitle_fr": "Soleil, masses d'air, fronts et naissance de la pluie et des orages",
+  "description_en": "Weather forms when unequal solar heating moves air and water through the atmosphere. This book follows that energy from sunshine to clouds, fronts, rain, snow, and thunderstorms.",
+  "description_fr": "Le temps se forme lorsque le chauffage solaire inégal déplace l'air et l'eau dans l'atmosphère. Ce livre suit cette énergie du soleil aux nuages, aux fronts, à la pluie, à la neige et aux orages.",
+  "pages": {
+   "en": 20,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "atmospheric-physics",
+  "icon": "⚛️",
+  "hue": 260,
+  "tier": 2,
+  "category_en": "Atmospheric Science",
+  "category_fr": "Science de l'atmosphère",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Atmospheric Physics",
+  "title_fr": "Physique de l'atmosphère",
+  "subtitle_en": "Radiation, thermodynamics, and the forces that move the air",
+  "subtitle_fr": "Rayonnement, thermodynamique et forces qui déplacent l'air",
+  "description_en": "Atmospheric physics applies thermodynamics, radiation, and fluid dynamics to the air. This book derives the key laws governing stability, buoyancy, waves, and large-scale motion.",
+  "description_fr": "La physique de l'atmosphère applique la thermodynamique, le rayonnement et la dynamique des fluides à l'air. Ce livre établit les lois essentielles régissant la stabilité, la flottabilité, les ondes et les mouvements à grande échelle.",
+  "pages": {
+   "en": 20,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "cloud-formation-and-classification",
+  "icon": "☁️",
+  "hue": 200,
+  "tier": 1,
+  "category_en": "Clouds and Precipitation",
+  "category_fr": "Nuages et précipitations",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Cloud Formation and Classification",
+  "title_fr": "Formation et classification des nuages",
+  "subtitle_en": "From invisible vapour to the ten cloud genera",
+  "subtitle_fr": "De la vapeur invisible aux dix genres de nuages",
+  "description_en": "Clouds form when moist air cools to saturation and vapour condenses on tiny particles. This book explains nucleation, growth, and how to identify the ten main cloud genera.",
+  "description_fr": "Les nuages se forment lorsque l'air humide se refroidit jusqu'à saturation et que la vapeur se condense sur de minuscules particules. Ce livre explique la nucléation, la croissance et l'identification des dix principaux genres de nuages.",
+  "pages": {
+   "en": 20,
+   "fr": 21
+  }
+ },
+ {
+  "slug": "fog-formation-and-types",
+  "icon": "🌫️",
+  "hue": 220,
+  "tier": 2,
+  "category_en": "Clouds and Precipitation",
+  "category_fr": "Nuages et précipitations",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Fog Formation and Types",
+  "title_fr": "Formation et types de brouillard",
+  "subtitle_en": "When the cloud comes down to the ground",
+  "subtitle_fr": "Quand le nuage descend jusqu'au sol",
+  "description_en": "Fog is cloud at ground level that reduces visibility below one kilometre. This book explains radiation, advection, upslope, steam, and frontal fog, and how to forecast them.",
+  "description_fr": "Le brouillard est un nuage au niveau du sol qui réduit la visibilité à moins d'un kilomètre. Ce livre explique les brouillards de rayonnement, d'advection, de pente, d'évaporation et de front, et comment les prévoir.",
+  "pages": {
+   "en": 20,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "rain-formation-and-precipitation",
+  "icon": "🌧️",
+  "hue": 210,
+  "tier": 1,
+  "category_en": "Precipitation",
+  "category_fr": "Précipitations",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Rain Formation and Precipitation",
+  "title_fr": "Formation de la pluie et des précipitations",
+  "subtitle_en": "From invisible vapour to falling drops: how clouds grow rain",
+  "subtitle_fr": "De la vapeur invisible aux gouttes qui tombent : comment les nuages fabriquent la pluie",
+  "description_en": "This book explains how water vapour condenses into cloud droplets and how those droplets grow large enough to fall as rain. It covers warm-rain coalescence, the ice-crystal process, rainfall types and how precipitation is measured and forecast.",
+  "description_fr": "Ce livre explique comment la vapeur d'eau se condense en gouttelettes nuageuses et comment celles-ci grossissent jusqu'à tomber en pluie. Il traite de la coalescence en nuage chaud, du processus des cristaux de glace, des types de pluie et de la mesure et de la prévision des précipitations.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "snow-and-hail-formation",
+  "icon": "❄️",
+  "hue": 195,
+  "tier": 2,
+  "category_en": "Precipitation",
+  "category_fr": "Précipitations",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Snow and Hail Formation",
+  "title_fr": "Formation de la neige et de la grêle",
+  "subtitle_en": "Ice crystals, snowflakes and hailstones: the frozen side of the water cycle",
+  "subtitle_fr": "Cristaux de glace, flocons de neige et grêlons : la face gelée du cycle de l'eau",
+  "description_en": "This book explores how ice crystals nucleate, grow into snowflakes of many shapes and accumulate into snowpack. It also explains how violent thunderstorm updraughts build hailstones layer by layer and why hail is among the most destructive forms of precipitation.",
+  "description_fr": "Ce livre explore comment les cristaux de glace naissent, deviennent des flocons aux formes variées et s'accumulent en manteau neigeux. Il explique aussi comment les violents courants ascendants des orages construisent les grêlons couche après couche et pourquoi la grêle est l'une des précipitations les plus destructrices.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "atmospheric-pressure-and-wind",
+  "icon": "🌬️",
+  "hue": 160,
+  "tier": 1,
+  "category_en": "Atmospheric dynamics",
+  "category_fr": "Dynamique atmosphérique",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Atmospheric Pressure and Wind",
+  "title_fr": "Pression atmosphérique et vent",
+  "subtitle_en": "Why air moves: pressure gradients, the Coriolis effect and the winds of the world",
+  "subtitle_fr": "Pourquoi l'air bouge : gradients de pression, effet de Coriolis et vents du monde",
+  "description_en": "This book explains atmospheric pressure, how it is measured and mapped with isobars, and how pressure differences set air in motion. It introduces the Coriolis effect, geostrophic balance, friction and the local winds that shape regional climates.",
+  "description_fr": "Ce livre explique la pression atmosphérique, sa mesure et sa cartographie par les isobares, et comment les différences de pression mettent l'air en mouvement. Il présente l'effet de Coriolis, l'équilibre géostrophique, le frottement et les vents locaux qui façonnent les climats régionaux.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "air-masses-and-fronts",
+  "icon": "🌡️",
+  "hue": 25,
+  "tier": 2,
+  "category_en": "Synoptic meteorology",
+  "category_fr": "Météorologie synoptique",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Air Masses and Fronts",
+  "title_fr": "Masses d'air et fronts",
+  "subtitle_en": "Where weather comes from: source regions, frontal boundaries and mid-latitude cyclones",
+  "subtitle_fr": "D'où vient le temps : régions sources, limites frontales et cyclones des latitudes moyennes",
+  "description_en": "This book introduces the great air masses that govern regional weather and the fronts where they collide. It explains cold, warm, occluded and stationary fronts, the life cycle of mid-latitude cyclones and how fronts produce characteristic bands of cloud and rain.",
+  "description_fr": "Ce livre présente les grandes masses d'air qui gouvernent le temps régional et les fronts où elles se rencontrent. Il explique les fronts froids, chauds, occlus et stationnaires, le cycle de vie des cyclones des latitudes moyennes et la façon dont les fronts produisent leurs bandes caractéristiques de nuages et de pluie.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "thunderstorms-and-lightning",
+  "icon": "⛈️",
+  "hue": 270,
+  "tier": 3,
+  "category_en": "Severe weather",
+  "category_fr": "Phénomènes violents",
+  "level_en": "Advanced",
+  "level_fr": "Avancé",
+  "title_en": "Thunderstorms and Lightning",
+  "title_fr": "Orages et foudre",
+  "subtitle_en": "Inside the cumulonimbus: instability, charge separation and nature's electric discharge",
+  "subtitle_fr": "Au cœur du cumulonimbus : instabilité, séparation des charges et décharge électrique naturelle",
+  "description_en": "This advanced book dissects how thunderstorms form, organise into multicells and supercells and generate lightning. It covers instability indices, storm hazards including downbursts, hail and tornadoes, and modern detection and safety practice.",
+  "description_fr": "Ce livre avancé dissèque la formation des orages, leur organisation en multicellules et supercellules et la génération de la foudre. Il couvre les indices d'instabilité, les dangers associés dont rafales descendantes, grêle et tornades, ainsi que la détection moderne et les règles de sécurité.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "cyclones-and-anticyclones",
+  "icon": "🌀",
+  "hue": 210,
+  "tier": 1,
+  "category_en": "Atmospheric Dynamics",
+  "category_fr": "Dynamique atmosphérique",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Cyclones and Anticyclones",
+  "title_fr": "Cyclones et anticyclones",
+  "subtitle_en": "Low and high pressure systems that organise the weather",
+  "subtitle_fr": "Les systèmes de basse et de haute pression qui organisent le temps",
+  "description_en": "Explore how rotating pressure systems form, move and decay in the mid-latitudes and tropics. Learn to read isobars, fronts and upper-air charts to anticipate wind, cloud and rainfall.",
+  "description_fr": "Découvrez comment les systèmes de pression rotatifs se forment, se déplacent et s'affaiblissent aux latitudes moyennes et sous les tropiques. Apprenez à lire les isobares, les fronts et les cartes d'altitude pour anticiper le vent, les nuages et les précipitations.",
+  "pages": {
+   "en": 20,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "weather-forecasting",
+  "icon": "🔮",
+  "hue": 150,
+  "tier": 1,
+  "category_en": "Forecasting Practice",
+  "category_fr": "Pratique de la prévision",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Weather Forecasting",
+  "title_fr": "Prévision météorologique",
+  "subtitle_en": "From observations and models to a reliable public forecast",
+  "subtitle_fr": "Des observations et des modèles à une prévision publique fiable",
+  "description_en": "Follow the complete forecasting chain, from surface stations, balloons and satellites to numerical models and human expertise. Learn how uncertainty is measured and communicated honestly to the public.",
+  "description_fr": "Suivez la chaîne complète de la prévision, des stations de surface, des ballons et des satellites jusqu'aux modèles numériques et à l'expertise humaine. Apprenez comment l'incertitude est mesurée et communiquée honnêtement au public.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "satellite-meteorology",
+  "icon": "🛰️",
+  "hue": 260,
+  "tier": 2,
+  "category_en": "Remote Sensing",
+  "category_fr": "Télédétection",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Satellite Meteorology",
+  "title_fr": "Météorologie satellitaire",
+  "subtitle_en": "Watching the atmosphere from geostationary and polar orbits",
+  "subtitle_fr": "Observer l'atmosphère depuis les orbites géostationnaire et polaire",
+  "description_en": "Discover how visible, infrared and microwave instruments measure clouds, temperature, humidity and winds from space. Understand the strengths and limits of geostationary and polar-orbiting satellites.",
+  "description_fr": "Découvrez comment les instruments visibles, infrarouges et micro-ondes mesurent les nuages, la température, l'humidité et les vents depuis l'espace. Comprenez les forces et les limites des satellites géostationnaires et à orbite polaire.",
+  "pages": {
+   "en": 20,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "weather-radar-technology",
+  "icon": "📡",
+  "hue": 30,
+  "tier": 2,
+  "category_en": "Remote Sensing",
+  "category_fr": "Télédétection",
+  "level_en": "Advanced",
+  "level_fr": "Avancé",
+  "title_en": "Weather Radar Technology",
+  "title_fr": "Technologie radar météorologique",
+  "subtitle_en": "Measuring rain, hail and wind with radio waves",
+  "subtitle_fr": "Mesurer la pluie, la grêle et le vent avec des ondes radio",
+  "description_en": "Learn how pulsed Doppler and dual-polarisation radars detect precipitation, estimate rainfall rates and reveal rotation inside storms. Study beam geometry, attenuation, clutter and quality control.",
+  "description_fr": "Apprenez comment les radars Doppler pulsés et à double polarisation détectent les précipitations, estiment les intensités de pluie et révèlent la rotation à l'intérieur des orages. Étudiez la géométrie du faisceau, l'atténuation, les échos parasites et le contrôle qualité.",
+  "pages": {
+   "en": 21,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "numerical-weather-prediction-models",
+  "icon": "💻",
+  "hue": 320,
+  "tier": 3,
+  "category_en": "Modelling",
+  "category_fr": "Modélisation",
+  "level_en": "Advanced",
+  "level_fr": "Avancé",
+  "title_en": "Numerical Weather Prediction Models",
+  "title_fr": "Modèles numériques de prévision",
+  "subtitle_en": "Simulating the atmosphere with equations and supercomputers",
+  "subtitle_fr": "Simuler l'atmosphère avec des équations et des supercalculateurs",
+  "description_en": "Understand how global and regional models discretise the atmosphere, represent unresolved physics and assimilate observations. Compare deterministic forecasts, ensembles and artificial-intelligence approaches.",
+  "description_fr": "Comprenez comment les modèles globaux et régionaux discrétisent l'atmosphère, représentent la physique non résolue et assimilent les observations. Comparez les prévisions déterministes, les ensembles et les approches d'intelligence artificielle.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "climate-and-climate-change",
+  "icon": "🌍",
+  "hue": 145,
+  "tier": 1,
+  "category_en": "Climate Science",
+  "category_fr": "Sciences du climat",
+  "level_en": "Beginner",
+  "level_fr": "Débutant",
+  "title_en": "Climate and Climate Change",
+  "title_fr": "Climat et changement climatique",
+  "subtitle_en": "How the Earth system stores energy and why it is warming",
+  "subtitle_fr": "Comment le système Terre stocke l'énergie et pourquoi il se réchauffe",
+  "description_en": "This book explains the difference between weather and climate and the physics of the greenhouse effect. It then examines observed warming, its causes, and the feedbacks that will shape future decades.",
+  "description_fr": "Ce livre explique la différence entre la météo et le climat ainsi que la physique de l'effet de serre. Il examine ensuite le réchauffement observé, ses causes et les rétroactions qui façonneront les prochaines décennies.",
+  "pages": {
+   "en": 22,
+   "fr": 23
+  }
+ },
+ {
+  "slug": "synoptic-meteorology",
+  "icon": "🌀",
+  "hue": 220,
+  "tier": 2,
+  "category_en": "Weather Analysis and Forecasting",
+  "category_fr": "Analyse et prévision du temps",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Synoptic Meteorology",
+  "title_fr": "Météorologie synoptique",
+  "subtitle_en": "Reading pressure systems, fronts and the large-scale flow",
+  "subtitle_fr": "Lire les systèmes de pression, les fronts et la circulation à grande échelle",
+  "description_en": "Synoptic meteorology studies weather systems spanning hundreds to thousands of kilometres, from cyclones and anticyclones to fronts and jet streams. This book teaches how to analyse surface and upper-air charts and to build a physically consistent forecast.",
+  "description_fr": "La météorologie synoptique étudie les systèmes météorologiques de centaines à des milliers de kilomètres, des cyclones et anticyclones aux fronts et aux courants-jets. Ce livre enseigne l'analyse des cartes de surface et d'altitude et la construction d'une prévision physiquement cohérente.",
+  "pages": {
+   "en": 21,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "mountain-meteorology",
+  "icon": "🏔️",
+  "hue": 265,
+  "tier": 2,
+  "category_en": "Mesoscale and Local Weather",
+  "category_fr": "Météo à méso-échelle et locale",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Mountain Meteorology",
+  "title_fr": "Météorologie de montagne",
+  "subtitle_en": "Orographic lift, foehn winds, valley climates and alpine hazards",
+  "subtitle_fr": "Soulèvement orographique, foehn, climats de vallée et dangers alpins",
+  "description_en": "Mountains reshape the atmosphere, forcing air to rise, generating waves, and creating sharp contrasts between windward and leeward slopes. This book explains foehn winds, valley breezes, temperature inversions, and the hazards forecasters must anticipate in high terrain.",
+  "description_fr": "Les montagnes remodèlent l'atmosphère, forçant l'air à monter, générant des ondes et créant des contrastes marqués entre versants au vent et sous le vent. Ce livre explique le foehn, les brises de vallée, les inversions de température et les dangers à anticiper en haute montagne.",
+  "pages": {
+   "en": 21,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "desert-meteorology",
+  "icon": "🏜️",
+  "hue": 35,
+  "tier": 2,
+  "category_en": "Regional and Extreme Weather",
+  "category_fr": "Météo régionale et extrême",
+  "level_en": "Intermediate",
+  "level_fr": "Intermédiaire",
+  "title_en": "Desert Meteorology",
+  "title_fr": "Météorologie désertique",
+  "subtitle_en": "Heat, dust storms, rare rain and life under subtropical highs",
+  "subtitle_fr": "Chaleur, tempêtes de poussière, pluies rares et vie sous les anticyclones subtropicaux",
+  "description_en": "Deserts are shaped by descending air, intense solar heating, and scarce moisture, producing extreme temperature swings and powerful dust storms. This book explains how deserts form, how their weather behaves, and why their rare rainfall can be so destructive.",
+  "description_fr": "Les déserts sont façonnés par l'air descendant, un chauffage solaire intense et une humidité rare, produisant des écarts de température extrêmes et de puissantes tempêtes de poussière. Ce livre explique comment les déserts se forment, comment leur temps se comporte et pourquoi leurs pluies rares peuvent être si destructrices.",
+  "pages": {
+   "en": 21,
+   "fr": 22
+  }
+ },
+ {
+  "slug": "oceanic-meteorology",
+  "icon": "🌊",
+  "hue": 195,
+  "tier": 3,
+  "category_en": "Marine and Ocean-Atmosphere Science",
+  "category_fr": "Sciences marines et océan-atmosphère",
+  "level_en": "Advanced",
+  "level_fr": "Avancé",
+  "title_en": "Oceanic Meteorology",
+  "title_fr": "Météorologie océanique",
+  "subtitle_en": "Air-sea exchange, marine storms and the ocean as climate engine",
+  "subtitle_fr": "Échanges air-mer, tempêtes marines et l'océan comme moteur du climat",
+  "description_en": "The oceans cover seventy percent of the planet and exchange heat, moisture, and momentum with the atmosphere every minute. This advanced book examines marine boundary layers, tropical cyclones, ocean currents, and coupled phenomena such as El Niño.",
+  "description_fr": "Les océans couvrent soixante-dix pour cent de la planète et échangent chaleur, humidité et quantité de mouvement avec l'atmosphère à chaque minute. Ce livre avancé examine les couches limites marines, les cyclones tropicaux, les courants océaniques et les phénomènes couplés comme El Niño.",
+  "pages": {
+   "en": 20,
+   "fr": 23
+  }
+ }
+]

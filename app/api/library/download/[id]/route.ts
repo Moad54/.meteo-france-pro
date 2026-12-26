@@ -4,8 +4,25 @@ import path from "path";
 import { ACCESS_COOKIE, verifyAccessToken } from "../../../../../lib/access";
 import { libraryItems } from "../../../../../lib/library";
 import { textPdf } from "../../../../../lib/pdfgen";
+import { bookBySlug } from "../../../../../lib/books-server";
+// @ts-ignore - générateur JS partagé
+import { bookPdf } from "../../../../../lib/bookpdf.js";
 export const runtime = "nodejs";
 export async function GET(req: NextRequest, { params }: { params: { id: string } }) {
+  if (params.id.startsWith("book-")) {
+    const topic = bookBySlug(params.id.slice(5));
+    if (!topic) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });
+    const access = verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);
+    if (!access || access.tier < topic.tier)
+      return NextResponse.json({ error: "Accès réservé aux abonnés. Connectez-vous avec votre code d'accès ou choisissez une formule." }, { status: 403 });
+    const lang = req.nextUrl.searchParams.get("lang") === "en" ? "en" : "fr";
+    const { pdf } = bookPdf(topic, lang);
+    return new NextResponse(new Uint8Array(pdf), {
+      headers: { "Content-Type": "application/pdf",
+        "Content-Disposition": `attachment; filename="${topic.slug}-${lang}.pdf"`,
+        "Cache-Control": "private, no-store" },
+    });
+  }
   const item = libraryItems.find((i) => i.id === params.id);
   if (!item) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });
   const access = verifyAccessToken(req.cookies.get(ACCESS_COOKIE)?.value);

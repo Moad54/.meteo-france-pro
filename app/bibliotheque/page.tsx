@@ -2,6 +2,7 @@ import Link from "next/link";
 import { libraryItems, libraryCategories } from "../../lib/library";
 import { tierName } from "../../lib/access";
 import OwnerAccess from "../../components/OwnerAccess";
+import BookLibrary from "../../components/BookLibrary";
 export const metadata = { title: "Bibliothèque des abonnés — Météo France Pro" };
 export default function Bibliotheque() {
   return (
@@ -13,7 +14,8 @@ export default function Bibliotheque() {
         <Link className="btn ghostLight" href="/espace-client">Espace client</Link></div>
       </section>
       <section className="section">
-        <div className="lockedGrid"><OwnerAccess /></div>
+        <BookLibrary accessTier={0} />
+        <div className="lockedGrid" style={{marginTop:40}}><OwnerAccess /></div>
         {libraryCategories.map((cat) => (
           <div key={cat} className="libCategory"><h2>{cat}</h2>
             <div className="pdfGrid">
