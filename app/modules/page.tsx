@@ -6,8 +6,8 @@ export const dynamic = "force-dynamic";
 export default function Modules() {
   const access = currentAccess();
   const tier = access?.tier ?? 0;
-  // Le contenu complet n'est envoyé qu'aux abonnés du niveau requis.
-  const safeModules = modules.map((m) => tier >= m.tier ? m : { ...m, sections: [] });
+  // Titres de sections publics (sommaire avant achat) ; corps réservé aux abonnés.
+  const safeModules = modules.map((m) => tier >= m.tier ? m : { ...m, sections: m.sections.map((s) => ({ ...s, body_fr: "", body_en: "" })) });
   return (
     <main>
       <section className="pageHero"><label>MODULES · FRANCE &amp; EUROPE</label>
