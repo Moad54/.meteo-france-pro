@@ -1,10 +1,106 @@
+import Link from "next/link";
 import PayPalCheckout from "../components/PayPalCheckout";
-const plans=[{id:"normal",name:"NORMAL",price:"19",desc:"Pour découvrir les bases.",items:["Fondamentaux de la météorologie","Température et précipitations","Nuages et vents","Vocabulaire météo français","Quiz de validation"]},{id:"pro",name:"PRO",price:"39",desc:"Pour approfondir l'analyse météo.",items:["Tout NORMAL","Orages et perturbations","Dépressions et anticyclones","Cartes météo et satellites","Modèles GFS et ECMWF","Exercices avancés"]},{id:"pro-max",name:"PRO MAX",price:"69",desc:"Le parcours avancé complet.",items:["Tout PRO","Météorologie synoptique","Phénomènes extrêmes","Analyse avancée des modèles","Études de cas pratiques","Créer un bulletin météo","Évaluation finale"]}];
-const courses=[["01","Fondamentaux de la météorologie","NORMAL"],["02","Nuages et précipitations","NORMAL"],["03","Vents, masses d'air et fronts","PRO"],["04","Orages et phénomènes extrêmes","PRO"],["05","Cartes météo et modèles numériques","PRO MAX"],["06","Présenter un bulletin météo","PRO MAX"]];
-export default function Home(){return <main><header><a className="logo" href="#">◈ MÉTÉO <b>ACADEMY</b></a><nav><a href="#cours">Formations</a><a href="#methode">Notre méthode</a><a href="#offres">Abonnements</a></nav><a className="navbtn" href="#offres">Commencer ↗</a></header>
-<section className="hero"><div><label>L'ACADÉMIE DE LA MÉTÉOROLOGIE</label><h1>Comprendre le temps.<br/><em>Anticiper l'avenir.</em></h1><p>Apprenez à décrypter l'atmosphère, lire les cartes météorologiques et comprendre les phénomènes qui façonnent notre météo — entièrement en français.</p><a className="btn" href="#offres">Découvrir les formations　→</a><div className="stats"><span><b>3</b> parcours</span><span><b>6+</b> modules</span><span><b>100%</b> en français</span></div></div><div className="art"><div>⛈</div><strong>LABORATOIRE MÉTÉO<br/>L'atmosphère en mouvement</strong><small>◉ Analyse synoptique</small></div></section>
-<div className="strip">APPRENDRE À SON RYTHME　 ✳ COURS STRUCTURÉS　 ⌁ EXERCICES PRATIQUES　 ◈ PROGRESSION GUIDÉE</div>
-<section className="section" id="cours"><label>LE PROGRAMME</label><h2>La météo, étape par étape.</h2><p className="intro">Des bases scientifiques aux analyses avancées, progressez avec un parcours clair et structuré.</p><div className="courses">{courses.map(c=><article key={c[0]}><small>{c[0]} <i>{c[2]}</i></small><div className="icon">☁</div><h3>{c[1]}</h3><a href="#offres">Voir le parcours →</a></article>)}</div></section>
-<section className="method" id="methode"><div className="radar">◉<small>OBSERVER · ANALYSER · PRÉVOIR</small></div><div><label>NOTRE MÉTHODE</label><h2>La science devient<br/><em>accessible.</em></h2><p>Des leçons progressives, des schémas, des exemples et des exercices pour transformer votre curiosité en compétence.</p></div></section>
-<section className="section" id="offres"><label>CHOISISSEZ VOTRE PARCOURS</label><h2>Trois niveaux. Une passion.</h2><p className="intro">Sélectionnez la formule adaptée à vos objectifs.</p><div className="plans">{plans.map(p=><article className={p.id==="pro"?"featured":""} key={p.id}>{p.id==="pro"&&<b className="badge">LE PLUS CHOISI</b>}<h3>{p.name}</h3><p>{p.desc}</p><div className="price">{p.price} € <small>/ mois</small></div><hr/><ul>{p.items.map(x=><li key={x}>✓　{x}</li>)}</ul><PayPalCheckout planId={p.id} planName={p.name}/><small className="secure">Paiement sécurisé via PayPal</small></article>)}</div><p className="note">Tarifs de démonstration en euros. L'activation automatique des accès premium nécessite encore une base de données et un système de comptes utilisateurs.</p></section>
-<footer><b>◈ MÉTÉO ACADEMY</b><span>© 2026 — Comprendre le temps, anticiper l'avenir.</span></footer></main>}
+import { lessons } from "../lib/content";
+import { pdfDocuments } from "../lib/pdfs";
+
+const plans = [
+  { id: "normal", name: "NORMAL", price: "19", desc: "Pour découvrir les bases.", items: ["Fondamentaux de la météorologie", "Température et précipitations", "Nuages et vents", "Vocabulaire météo français", "Quiz de validation"] },
+  { id: "pro", name: "PRO", price: "39", desc: "Pour approfondir l'analyse météo.", items: ["Tout NORMAL", "Orages et perturbations", "Dépressions et anticyclones", "Cartes météo et satellites", "Modèles GFS et ECMWF", "Exercices avancés"] },
+  { id: "pro-max", name: "PRO MAX", price: "69", desc: "Le parcours avancé complet.", items: ["Tout PRO", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
+];
+
+export default function Home() {
+  return (
+    <main>
+      <section className="hero">
+        <div>
+          <label>FORMATION EN MÉTÉOROLOGIE</label>
+          <h1>Comprendre le temps.<br /><em>Anticiper l'avenir.</em></h1>
+          <p>Apprenez à décrypter l'atmosphère, lire les cartes météorologiques et comprendre les modèles GFS, ECMWF et ICON — entièrement en français.</p>
+          <div className="heroCtas">
+            <Link className="btn" href="/formation">Découvrir les formations →</Link>
+            <Link className="btn ghostLight" href="/bibliotheque">Bibliothèque PDF</Link>
+          </div>
+          <div className="stats">
+            <span><b>{lessons.length}</b> leçons</span>
+            <span><b>3</b> niveaux</span>
+            <span><b>100%</b> en français</span>
+          </div>
+        </div>
+        <div className="art" aria-hidden="true">
+          <div>⛈️</div>
+          <strong>LABORATOIRE MÉTÉO<br />L'atmosphère en mouvement</strong>
+          <small>◉ Analyse synoptique</small>
+          <span className="orbit o1">🛰️</span>
+          <span className="orbit o2">☁️</span>
+          <span className="orbit o3">🌡️</span>
+        </div>
+      </section>
+
+      <div className="strip">APPRENDRE À SON RYTHME ✳ COURS STRUCTURÉS ⌁ EXERCICES PRATIQUES ◈ PROGRESSION GUIDÉE</div>
+
+      <section className="section" id="cours">
+        <label>LE PROGRAMME</label>
+        <h2>La météo, étape par étape.</h2>
+        <p className="intro">Des bases scientifiques aux analyses avancées, progressez avec un parcours clair et structuré.</p>
+        <div className="lessonGrid">
+          {lessons.map((l) => (
+            <article className="lessonCard" key={l.slug}>
+              <small>{l.number} <i>{l.level}</i></small>
+              <div className="icon" aria-hidden="true">{l.icon}</div>
+              <h3>{l.title}</h3>
+              <p>{l.summary}</p>
+              <div className="lessonFoot">
+                <span>⏱ {l.duration}</span>
+                <Link href={`/formation/${l.slug}`}>Commencer →</Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="method" id="methode">
+        <div className="radar">◉<small>OBSERVER · ANALYSER · PRÉVOIR</small></div>
+        <div>
+          <label>NOTRE MÉTHODE</label>
+          <h2>La science devient<br /><em>accessible.</em></h2>
+          <p>Des leçons progressives, des objectifs clairs, des points clés et un exercice par module pour transformer votre curiosité en compétence.</p>
+          <p>
+            <Link className="btn" href="/carte">Explorer la carte météo →</Link>{" "}
+            <Link className="btn ghost" href="/bibliotheque">
+              Bibliothèque PDF{pdfDocuments.length ? ` (${pdfDocuments.length})` : ""}
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="section supportTeaser">
+        <label>SOUTENIR MÉTÉO FRANCE PRO</label>
+        <h2>Un coup de pouce pour la plateforme ?</h2>
+        <p className="intro">Soutenez la création de nouvelles leçons et supports PDF avec un paiement unique PayPal de 5 USD, 15 USD ou 25 EUR.</p>
+        <Link className="btn" href="/soutenir">Soutenir via PayPal ♥</Link>
+      </section>
+
+      <section className="section" id="offres">
+        <label>CHOISISSEZ VOTRE PARCOURS</label>
+        <h2>Trois niveaux. Une passion.</h2>
+        <p className="intro">Sélectionnez la formule adaptée à vos objectifs.</p>
+        <div className="plans">
+          {plans.map((p) => (
+            <article className={p.id === "pro" ? "featured" : ""} key={p.id}>
+              {p.id === "pro" && <b className="badge">LE PLUS CHOISI</b>}
+              <h3>{p.name}</h3>
+              <p>{p.desc}</p>
+              <div className="price">{p.price} € <small>/ mois</small></div>
+              <hr />
+              <ul>{p.items.map((x) => <li key={x}>✓ {x}</li>)}</ul>
+              <PayPalCheckout planId={p.id} planName={p.name} />
+              <small className="secure">Paiement sécurisé via PayPal</small>
+            </article>
+          ))}
+        </div>
+        <p className="note">Tarifs de démonstration en euros. L'activation automatique des accès premium nécessite encore une base de données et un système de comptes utilisateurs.</p>
+      </section>
+    </main>
+  );
+}
