@@ -23,6 +23,10 @@ export async function POST(req: NextRequest) {
         purchase_units: [{
           description: item.kind === "support" ? item.name : "MÉTÉO FRANCE PRO " + item.name,
           custom_id: item.id,
+          reference_id: item.id,
+          ...(process.env.PAYPAL_MERCHANT_EMAIL
+            ? { payee: { email_address: process.env.PAYPAL_MERCHANT_EMAIL } }
+            : {}),
           amount: { currency_code: item.currency, value: item.amount },
         }],
       }),

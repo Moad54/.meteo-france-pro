@@ -9,9 +9,9 @@ export type PayPalItem = {
 
 /** Catalogue unique des montants PayPal (formules existantes + soutien). */
 export const paypalItems: Record<string, PayPalItem> = {
-  normal: { id: "normal", name: "NORMAL", amount: "19.00", currency: "EUR", kind: "plan", tier: 1 },
-  pro: { id: "pro", name: "PRO", amount: "39.00", currency: "EUR", kind: "plan", tier: 2 },
-  "pro-max": { id: "pro-max", name: "PRO MAX", amount: "69.00", currency: "EUR", kind: "plan", tier: 3 },
+  normal: { id: "normal", name: "NORMAL", amount: "5.00", currency: "EUR", kind: "plan", tier: 1 },
+  pro: { id: "pro", name: "PRO", amount: "15.00", currency: "EUR", kind: "plan", tier: 2 },
+  "pro-max": { id: "pro-max", name: "PRO MAX", amount: "25.00", currency: "EUR", kind: "plan", tier: 3 },
   "support-5-usd": { id: "support-5-usd", name: "Soutien Météo France Pro — 5 USD", amount: "5.00", currency: "USD", kind: "support" },
   "support-15-usd": { id: "support-15-usd", name: "Soutien Météo France Pro — 15 USD", amount: "15.00", currency: "USD", kind: "support" },
   "support-25-eur": { id: "support-25-eur", name: "Soutien Météo France Pro — 25 EUR", amount: "25.00", currency: "EUR", kind: "support" },
@@ -22,3 +22,12 @@ export const supportOptions = [
   { id: "support-15-usd", label: "15 USD", amount: "15.00", currency: "USD" as const, text: "Aide à financer de nouveaux cours 📚" },
   { id: "support-25-eur", label: "25 EUR", amount: "25.00", currency: "EUR" as const, text: "Soutien majeur à la plateforme 🛰️" },
 ];
+
+/** Formules d'abonnement affichées (source unique prix + contenu). */
+export const subscriptionPlans = [
+  { id: "normal", name: "NORMAL", price: "5", desc: "Pour découvrir les bases.", items: ["Fondamentaux de la météorologie", "Température et précipitations", "Nuages et vents", "Vocabulaire météo français", "Quiz de validation"] },
+  { id: "pro", name: "PRO", price: "15", desc: "Pour approfondir l'analyse météo.", items: ["Tout NORMAL", "Orages et perturbations", "Dépressions et anticyclones", "Cartes météo et satellites", "Modèles GFS et ECMWF", "Exercices avancés"] },
+  { id: "pro-max", name: "PRO MAX", price: "25", desc: "Le parcours avancé complet.", items: ["Tout PRO", "Bibliothèque complète + Maroc + quiz", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
+] as const;
+export type SubscriptionPlanId = (typeof subscriptionPlans)[number]["id"];
+export const getSubscriptionPlan = (id: string) => subscriptionPlans.find((p) => p.id === id);

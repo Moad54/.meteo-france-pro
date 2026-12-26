@@ -1,13 +1,8 @@
 import Link from "next/link";
-import PayPalCheckout from "../components/PayPalCheckout";
 import { lessons } from "../lib/content";
 import { pdfDocuments } from "../lib/pdfs";
 
-const plans = [
-  { id: "normal", name: "NORMAL", price: "19", desc: "Pour découvrir les bases.", items: ["Fondamentaux de la météorologie", "Température et précipitations", "Nuages et vents", "Vocabulaire météo français", "Quiz de validation"] },
-  { id: "pro", name: "PRO", price: "39", desc: "Pour approfondir l'analyse météo.", items: ["Tout NORMAL", "Orages et perturbations", "Dépressions et anticyclones", "Cartes météo et satellites", "Modèles GFS et ECMWF", "Exercices avancés"] },
-  { id: "pro-max", name: "PRO MAX", price: "69", desc: "Le parcours avancé complet.", items: ["Tout PRO","Bibliothèque complète + Maroc + quiz", "Météorologie synoptique", "Phénomènes extrêmes", "Analyse avancée des modèles", "Études de cas pratiques", "Créer un bulletin météo", "Évaluation finale"] },
-];
+import { subscriptionPlans as plans } from "../lib/paypal-catalog";
 
 export default function Home() {
   return (
@@ -87,14 +82,14 @@ export default function Home() {
         <p className="intro">Sélectionnez la formule adaptée à vos objectifs.</p>
         <div className="plans">
           {plans.map((p) => (
-            <article className={p.id === "pro" ? "featured" : ""} key={p.id}>
+            <article className={"planCard" + (p.id === "pro" ? " featured" : "")} key={p.id}>
               {p.id === "pro" && <b className="badge">LE PLUS CHOISI</b>}
               <h3>{p.name}</h3>
               <p>{p.desc}</p>
               <div className="price">{p.price} € <small>/ mois</small></div>
               <hr />
               <ul>{p.items.map((x) => <li key={x}>✓ {x}</li>)}</ul>
-              <PayPalCheckout planId={p.id} planName={p.name} />
+              <Link className="btn planCta" href={`/paiement/${p.id}`} aria-label={`Choisir la formule ${p.name} à ${p.price} euros`}>Choisir {p.name} — {p.price} €</Link>
               <small className="secure">Paiement sécurisé via PayPal</small>
             </article>
           ))}

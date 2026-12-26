@@ -30,7 +30,7 @@ Importer le dépôt GitHub dans Vercel, ajouter les mêmes variables dans Settin
 Pour passer en Live, utiliser les identifiants Live et PAYPAL_ENV=live uniquement après avoir vérifié l'éligibilité de votre compte PayPal à recevoir des paiements au Maroc.
 
 ## À compléter avant la vente
-Prix de démonstration : 19 €, 39 € et 69 € par mois. Ils sont définis dans app/page.tsx et dans les deux routes API.
+Formules : NORMAL 5 €, PRO 15 € et PRO MAX 25 € par mois. Source unique : lib/paypal-catalog.ts (affichage + montants PayPal serveur). Cartes cliquables vers /paiement/[plan].
 Le paiement est créé et capturé côté serveur, puis le montant, la devise et la formule sont vérifiés. Cette version ne comprend pas encore les comptes apprenants, la base de données, l'activation automatique des accès premium, les abonnements récurrents, les remboursements ou les webhooks PayPal. Ces fonctions sont nécessaires avant la commercialisation réelle.
 ## Plateforme de formation (mise à jour)
 
@@ -38,7 +38,7 @@ Le site est devenu **Météo France Pro**, plateforme de formation en météorol
 
 - `/formation` et `/formation/[slug]` : 11 leçons en français (contenu dans `lib/content.ts`).
 - `/bibliotheque` : Bibliothèque PDF pilotée par `lib/pdfs.ts` ; déposer les fichiers dans `public/pdfs/`, aperçu intégré + téléchargement. Aucun PDF n'était présent dans le dépôt au départ.
-- `/soutenir` : soutien PayPal unique 5 USD / 15 USD / 25 EUR (catalogue `lib/paypal-catalog.ts`), en plus des formules 19/39/69 € existantes.
+- `/soutenir` : soutien PayPal unique 5 USD / 15 USD / 25 EUR (catalogue `lib/paypal-catalog.ts`), en plus des formules 5/15/25 €.
 - `/carte` : carte météo interactive (Leaflet + Open-Meteo), dépendances corrigées.
 - `/abonnement` : formules existantes conservées.
 - `/admin` : préparation de contenu (brouillons navigateur, export/import JSON). Sans base de données ni authentification, la publication passe par le dépôt : leçons dans `lib/content.ts`, PDF dans `public/pdfs/` + `lib/pdfs.ts`, puis redéploiement Vercel.
@@ -54,8 +54,8 @@ Ne jamais mettre le secret dans le code ou dans GitHub.
 - Aperçu public (métadonnées uniquement) : `/bibliotheque`
 - Espace client protégé : `/espace-client` ; lecture : `/espace-client/[id]` ;
   téléchargement PDF protégé : `/api/library/download/[id]`
-- Accès : après capture PayPal vérifiée d'une formule (NORMAL 19 € = niveau 1,
-  PRO 39 € = niveau 2, PRO MAX 69 € = niveau 3), le serveur émet un code
+- Accès : après capture PayPal vérifiée d'une formule (NORMAL 5 € = niveau 1,
+  PRO 15 € = niveau 2, PRO MAX 25 € = niveau 3), le serveur émet un code
   d'accès signé HMAC valable 31 jours, posé en cookie httpOnly et affiché au
   client pour l'activer sur d'autres appareils (`/api/access/restore`).
 - Variables d'environnement requises : `ACCESS_TOKEN_SECRET` (32+ caractères

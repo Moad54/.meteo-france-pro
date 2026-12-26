@@ -23,11 +23,15 @@ export async function POST(req: NextRequest) {
     if (!r.ok) return NextResponse.json({ error: d.message || "Capture impossible" }, { status: 502 });
     const unit = d.purchase_units?.[0];
     const capture = unit?.payments?.captures?.[0];
+    const expectedMerchant = (process.env.PAYPAL_MERCHANT_EMAIL || "").trim().toLowerCase();
+    const payeeEmail = String(unit?.payee?.email_address || "").toLowerCase();
     if (
       d.status !== "COMPLETED" ||
+      capture?.status !== "COMPLETED" ||
       unit?.custom_id !== item.id ||
       capture?.amount?.currency_code !== item.currency ||
-      capture?.amount?.value !== item.amount
+      capture?.amount?.value !== item.amount ||
+      (expectedMerchant && payeeEmail && payeeEmail !== expectedMerchant)
     )
       return NextResponse.json({ error: "Paiement non vérifié." }, { status: 400 });
     // Paiement vérifié : émission du jeton d'accès bibliothèque (plans uniquement).

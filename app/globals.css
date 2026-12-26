@@ -135,3 +135,11 @@
 .libTitle{font:800 clamp(26px,3.4vw,40px) Manrope;letter-spacing:-.03em;margin:0 0 10px}
 .bookCover{min-height:170px;padding:16px}
 .bookCover em{font:700 13px Manrope;font-style:normal;color:#eaf6fd;line-height:1.45}
+
+/* Cartes formules cliquables (accueil + /abonnement) */
+.plans .planCard{position:relative;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s}
+.plans .planCard:hover{border-color:var(--b);box-shadow:0 15px 45px #174a6b18;transform:translateY(-2px)}
+.plans .planCard:focus-within{outline:3px solid #91d4f0;outline-offset:3px}
+.plans .planCta{display:block;text-align:center;position:relative;z-index:1}
+.plans .planCta::after{content:"";position:absolute;inset:-24px;z-index:1}
+@media(max-width:760px){.plans{grid-template-columns:1fr}.plans .planCta{padding:17px 19px;font-size:13px}}
