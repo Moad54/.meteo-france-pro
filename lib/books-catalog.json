@@ -17,7 +17,43 @@
   "pages": {
    "en": 20,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Temps, climat et atmosphère",
+   "Les couches de l'atmosphère",
+   "Température, pression, humidité et vent",
+   "Observer l'atmosphère : stations, ballons, radars et satellites",
+   "Les échelles du temps : des thermiques aux cyclones",
+   "Prévision numérique du temps et ensembles",
+   "Lire une carte météorologique et une prévision",
+   "Météorologie, société et climat qui change"
+  ],
+  "chapters_en": [
+   "Weather, Climate, and the Atmosphere",
+   "The Layers of the Atmosphere",
+   "Temperature, Pressure, Humidity, and Wind",
+   "Observing the Atmosphere: Stations, Balloons, Radar, and Satellites",
+   "Scales of Weather: From Thermals to Cyclones",
+   "Numerical Weather Prediction and Ensembles",
+   "Reading a Weather Map and a Forecast",
+   "Meteorology, Society, and a Changing Climate"
+  ],
+  "concepts_fr": [
+   "Troposphère",
+   "Pression atmosphérique",
+   "Humidité",
+   "Radiosonde",
+   "Prévision numérique du temps",
+   "Prévision d'ensemble"
+  ],
+  "concepts_en": [
+   "Troposphere",
+   "Air pressure",
+   "Humidity",
+   "Radiosonde",
+   "Numerical weather prediction",
+   "Ensemble forecast"
+  ]
  },
  {
   "slug": "how-weather-forms",
@@ -37,7 +73,43 @@
   "pages": {
    "en": 20,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Le Soleil, moteur du temps",
+   "Chauffage inégal : terres, océans et latitude",
+   "Les masses d'air et leurs régions sources",
+   "Fronts froids, fronts chauds et occlusions",
+   "Anticyclones, dépressions et effet de Coriolis",
+   "Convection, thermiques et orages",
+   "Brises de mer, montagnes et temps local",
+   "Vue d'ensemble : la vie d'une dépression"
+  ],
+  "chapters_en": [
+   "The Sun as the Engine of Weather",
+   "Unequal Heating: Land, Ocean, and Latitude",
+   "Air Masses and Their Source Regions",
+   "Cold Fronts, Warm Fronts, and Occlusions",
+   "Highs, Lows, and the Coriolis Effect",
+   "Convection, Thermals, and Thunderstorms",
+   "Sea Breezes, Mountains, and Local Weather",
+   "Putting It Together: The Life of a Depression"
+  ],
+  "concepts_fr": [
+   "Masse d'air",
+   "Front froid",
+   "Front chaud",
+   "Convection",
+   "Brise de mer",
+   "Soulèvement orographique"
+  ],
+  "concepts_en": [
+   "Air mass",
+   "Cold front",
+   "Warm front",
+   "Convection",
+   "Sea breeze",
+   "Orographic lift"
+  ]
  },
  {
   "slug": "atmospheric-physics",
@@ -57,7 +129,43 @@
   "pages": {
    "en": 20,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "L'air comme fluide : la loi des gaz parfaits",
+   "Équilibre hydrostatique et atmosphère standard",
+   "Rayonnement : courtes et grandes longueurs d'onde, bilan d'énergie",
+   "Processus adiabatiques et température potentielle",
+   "Stabilité, flottabilité et énergie de convection",
+   "Forces du mouvement : gradient de pression, Coriolis et frottement",
+   "Équilibre géostrophique, vent thermique et courants-jets",
+   "Ondes, instabilité barocline et conversions d'énergie"
+  ],
+  "chapters_en": [
+   "Air as a Fluid: The Ideal Gas Law",
+   "Hydrostatic Balance and the Standard Atmosphere",
+   "Radiation: Shortwave, Longwave, and the Energy Budget",
+   "Adiabatic Processes and Potential Temperature",
+   "Stability, Buoyancy, and Convective Energy",
+   "Forces of Motion: Pressure Gradient, Coriolis, and Friction",
+   "Geostrophic Balance, Thermal Wind, and Jet Streams",
+   "Waves, Baroclinic Instability, and Energy Conversions"
+  ],
+  "concepts_fr": [
+   "Équilibre hydrostatique",
+   "Température potentielle",
+   "Gradient adiabatique sec",
+   "Vent géostrophique",
+   "Vent thermique",
+   "Onde de Rossby"
+  ],
+  "concepts_en": [
+   "Hydrostatic balance",
+   "Potential temperature",
+   "Dry adiabatic lapse rate",
+   "Geostrophic wind",
+   "Thermal wind",
+   "Rossby wave"
+  ]
  },
  {
   "slug": "cloud-formation-and-classification",
@@ -77,7 +185,43 @@
   "pages": {
    "en": 20,
    "fr": 21
-  }
+  },
+  "chapters_fr": [
+   "Saturation, point de rosée et condensation",
+   "Noyaux, gouttelettes et cristaux de glace",
+   "Croissance des gouttelettes : coalescence et processus de Bergeron",
+   "Les dix genres de nuages et leurs racines latines",
+   "Nuages élevés : cirrus, cirrostratus, cirrocumulus",
+   "Nuages moyens et bas : de l'altostratus au stratocumulus",
+   "Nuages verticaux : cumulus et cumulonimbus",
+   "Lire le ciel : les nuages comme signes de prévision"
+  ],
+  "chapters_en": [
+   "Saturation, Dew Point, and Condensation",
+   "Nuclei, Droplets, and Ice Crystals",
+   "How Droplets Grow: Coalescence and the Bergeron Process",
+   "The Ten Cloud Genera and Their Latin Roots",
+   "High Clouds: Cirrus, Cirrostratus, Cirrocumulus",
+   "Middle and Low Clouds: Altostratus to Stratocumulus",
+   "Vertical Clouds: Cumulus and Cumulonimbus",
+   "Reading the Sky: Clouds as Forecast Signs"
+  ],
+  "concepts_fr": [
+   "Point de rosée",
+   "Noyaux de condensation",
+   "Niveau de condensation par soulèvement",
+   "Eau en surfusion",
+   "Cumulonimbus",
+   "Nimbostratus"
+  ],
+  "concepts_en": [
+   "Dew point",
+   "Cloud condensation nuclei",
+   "Lifting condensation level",
+   "Supercooled water",
+   "Cumulonimbus",
+   "Nimbostratus"
+  ]
  },
  {
   "slug": "fog-formation-and-types",
@@ -97,7 +241,43 @@
   "pages": {
    "en": 20,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Brouillard, brume et visibilité",
+   "Saturation à la surface : refroidissement, humidification, mélange",
+   "Brouillard de rayonnement et poches d'air froid des vallées",
+   "Brouillard d'advection et brouillard de mer",
+   "Brouillards de pente, d'évaporation et de front",
+   "Brouillard givrant, givre et brouillard de glace",
+   "Comment le brouillard se dissipe",
+   "Prévoir le brouillard pour l'aviation et les routes"
+  ],
+  "chapters_en": [
+   "Fog, Mist, and Visibility",
+   "Saturation at the Surface: Cooling, Moistening, Mixing",
+   "Radiation Fog and Valley Cold Pools",
+   "Advection Fog and Sea Fog",
+   "Upslope, Steam, and Frontal Fog",
+   "Freezing Fog, Rime, and Ice Fog",
+   "How Fog Dissipates",
+   "Forecasting Fog for Aviation and Roads"
+  ],
+  "concepts_fr": [
+   "Brouillard de rayonnement",
+   "Brouillard d'advection",
+   "Inversion de température",
+   "Visibilité",
+   "Brouillard givrant",
+   "Brouillard de pente"
+  ],
+  "concepts_en": [
+   "Radiation fog",
+   "Advection fog",
+   "Temperature inversion",
+   "Visibility",
+   "Freezing fog",
+   "Upslope fog"
+  ]
  },
  {
   "slug": "rain-formation-and-precipitation",
@@ -117,7 +297,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Vapeur d'eau, saturation et point de rosée",
+   "Noyaux de condensation et naissance des gouttelettes",
+   "Pluie chaude : collision et coalescence",
+   "Pluie froide : le processus de Bergeron",
+   "Taille des gouttes, vitesses de chute et éclatement",
+   "Pluies stratiformes, convectives et orographiques",
+   "Évaporation, virga et ombre pluviométrique",
+   "Mesurer et prévoir les précipitations"
+  ],
+  "chapters_en": [
+   "Water vapour, saturation and the dew point",
+   "Condensation nuclei and the birth of cloud droplets",
+   "Warm rain: collision and coalescence",
+   "Cold rain: the Bergeron ice-crystal process",
+   "Raindrop sizes, fall speeds and breakup",
+   "Stratiform, convective and orographic rainfall",
+   "Evaporation, virga and the rain shadow",
+   "Measuring and forecasting precipitation"
+  ],
+  "concepts_fr": [
+   "Noyau de condensation",
+   "Point de rosée",
+   "Collision et coalescence",
+   "Processus de Bergeron",
+   "Vitesse limite de chute",
+   "Virga"
+  ],
+  "concepts_en": [
+   "Condensation nucleus",
+   "Dew point",
+   "Collision and coalescence",
+   "Bergeron process",
+   "Terminal velocity",
+   "Virga"
+  ]
  },
  {
   "slug": "snow-and-hail-formation",
@@ -137,7 +353,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Nucléation de la glace et eau en surfusion",
+   "Formes cristallines : le diagramme de Nakaya",
+   "Agrégation, givrage et grésil",
+   "Couche de fusion et limite pluie-neige",
+   "Manteau neigeux, densité et avalanches",
+   "Embryons de grêle et régimes de croissance",
+   "Supercellules et grêle géante",
+   "Détecter et prévoir neige et grêle"
+  ],
+  "chapters_en": [
+   "Ice nucleation and supercooled water",
+   "Crystal habits: the Nakaya diagram",
+   "Aggregation, riming and graupel",
+   "The melting layer and the snow line",
+   "Snowpack, density and avalanches",
+   "Hail embryos and growth regimes",
+   "Supercells and giant hail",
+   "Detecting and forecasting snow and hail"
+  ],
+  "concepts_fr": [
+   "Particule glaçogène",
+   "Eau en surfusion",
+   "Givrage et grésil",
+   "Agrégation",
+   "Limite pluie-neige",
+   "Couches de croissance du grêlon"
+  ],
+  "concepts_en": [
+   "Ice-nucleating particle",
+   "Supercooled water",
+   "Riming and graupel",
+   "Aggregation",
+   "Snow line",
+   "Hailstone growth layers"
+  ]
  },
  {
   "slug": "atmospheric-pressure-and-wind",
@@ -157,7 +409,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Le poids de l'air : pression et altitude",
+   "Baromètres et réduction au niveau de la mer",
+   "Isobares, anticyclones, dépressions et thalwegs",
+   "La force du gradient de pression",
+   "Rotation terrestre et effet de Coriolis",
+   "Vents géostrophique et du gradient en altitude",
+   "Frottement, convergence et couche limite",
+   "Brises de mer, mistral, foehn et vents locaux"
+  ],
+  "chapters_en": [
+   "The weight of air: pressure and altitude",
+   "Barometers and reducing pressure to sea level",
+   "Isobars, highs, lows and troughs",
+   "The pressure gradient force",
+   "Earth's rotation and the Coriolis effect",
+   "Geostrophic and gradient winds aloft",
+   "Friction, convergence and the boundary layer",
+   "Sea breezes, mistral, foehn and local winds"
+  ],
+  "concepts_fr": [
+   "Pression atmosphérique",
+   "Isobare",
+   "Force du gradient de pression",
+   "Effet de Coriolis",
+   "Vent géostrophique",
+   "Convergence et divergence"
+  ],
+  "concepts_en": [
+   "Atmospheric pressure",
+   "Isobar",
+   "Pressure gradient force",
+   "Coriolis effect",
+   "Geostrophic wind",
+   "Convergence and divergence"
+  ]
  },
  {
   "slug": "air-masses-and-fronts",
@@ -177,7 +465,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Qu'est-ce qu'une masse d'air ? Les régions sources",
+   "Classer les masses d'air : polaire, tropicale, continentale, maritime",
+   "Modification des masses d'air en déplacement",
+   "Fronts froids et lignes de grains",
+   "Fronts chauds et succession nuageuse",
+   "Fronts occlus et stationnaires",
+   "Modèle norvégien du cyclone et tapis roulants",
+   "Frontogenèse, courants-jets et cyclones explosifs"
+  ],
+  "chapters_en": [
+   "What is an air mass? Source regions",
+   "Classifying air masses: polar, tropical, continental, maritime",
+   "Air-mass modification on the move",
+   "Cold fronts and squall lines",
+   "Warm fronts and the cloud sequence",
+   "Occluded and stationary fronts",
+   "The Norwegian cyclone model and conveyor belts",
+   "Frontogenesis, jet streams and explosive cyclones"
+  ],
+  "concepts_fr": [
+   "Masse d'air",
+   "Région source",
+   "Front froid",
+   "Front chaud",
+   "Front occlus",
+   "Frontogenèse"
+  ],
+  "concepts_en": [
+   "Air mass",
+   "Source region",
+   "Cold front",
+   "Warm front",
+   "Occluded front",
+   "Frontogenesis"
+  ]
  },
  {
   "slug": "thunderstorms-and-lightning",
@@ -197,7 +521,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Ingrédients : humidité, instabilité et soulèvement",
+   "Sondages, énergie convective et inhibition",
+   "Cycle de vie d'une cellule unique",
+   "Multicellules, lignes de grains et orages stationnaires",
+   "Supercellules et mésocyclone",
+   "Séparation des charges et physique de la foudre",
+   "Rafales descendantes, grêle et tornades",
+   "Détection, alertes et sécurité face à la foudre"
+  ],
+  "chapters_en": [
+   "Ingredients: moisture, instability and lift",
+   "Soundings, CAPE and convective inhibition",
+   "Life cycle of a single cell",
+   "Multicells, squall lines and training storms",
+   "Supercells and the mesocyclone",
+   "Charge separation and lightning physics",
+   "Downbursts, hail and tornado hazards",
+   "Detection, warnings and lightning safety"
+  ],
+  "concepts_fr": [
+   "Énergie potentielle convective disponible",
+   "Cisaillement du vent",
+   "Mésocyclone",
+   "Séparation des charges",
+   "Rafale descendante et microrafale",
+   "Front de rafales"
+  ],
+  "concepts_en": [
+   "Convective available potential energy",
+   "Wind shear",
+   "Mesocyclone",
+   "Charge separation",
+   "Downburst and microburst",
+   "Gust front"
+  ]
  },
  {
   "slug": "cyclones-and-anticyclones",
@@ -217,7 +577,43 @@
   "pages": {
    "en": 20,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Pression, isobares et équilibre du vent",
+   "Le front polaire et l'instabilité barocline",
+   "Cycle de vie d'un cyclone des latitudes moyennes",
+   "Fronts, secteurs chauds et occlusion",
+   "Anticyclones, subsidence et inversions",
+   "Situations de blocage et temps persistant",
+   "Cyclones tropicaux et chaleur océanique",
+   "Lire les cartes de surface et d'altitude"
+  ],
+  "chapters_en": [
+   "Pressure, Isobars and the Wind Balance",
+   "The Polar Front and Baroclinic Instability",
+   "Life Cycle of a Mid-Latitude Cyclone",
+   "Fronts, Warm Sectors and Occlusion",
+   "Anticyclones, Subsidence and Inversions",
+   "Blocking Patterns and Persistent Weather",
+   "Tropical Cyclones and Ocean Heat",
+   "Reading Surface and Upper-Air Charts"
+  ],
+  "concepts_fr": [
+   "Cyclone",
+   "Anticyclone",
+   "Isobare",
+   "Vent géostrophique",
+   "Front occlus",
+   "Anticyclone de blocage"
+  ],
+  "concepts_en": [
+   "Cyclone",
+   "Anticyclone",
+   "Isobar",
+   "Geostrophic wind",
+   "Occluded front",
+   "Blocking high"
+  ]
  },
  {
   "slug": "weather-forecasting",
@@ -237,7 +633,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Le réseau mondial d'observation",
+   "Analyser l'atmosphère actuelle",
+   "Des modèles aux cartes de prévision",
+   "Ensembles et mesure de l'incertitude",
+   "Prévision immédiate par radar et satellite",
+   "Effets locaux et expertise humaine",
+   "Alertes, risque et communication publique",
+   "Vérification et amélioration des prévisions"
+  ],
+  "chapters_en": [
+   "The Global Observing Network",
+   "Analysing the Current Atmosphere",
+   "From Models to Forecast Charts",
+   "Ensembles and Measuring Uncertainty",
+   "Nowcasting with Radar and Satellites",
+   "Local Effects and Human Expertise",
+   "Warnings, Risk and Public Communication",
+   "Verification and Forecast Improvement"
+  ],
+  "concepts_fr": [
+   "Assimilation de données",
+   "Prévision immédiate",
+   "Prévision d'ensemble",
+   "Probabilité de précipitations",
+   "Biais du modèle",
+   "Vérification"
+  ],
+  "concepts_en": [
+   "Data assimilation",
+   "Nowcasting",
+   "Ensemble forecast",
+   "Probability of precipitation",
+   "Model bias",
+   "Verification"
+  ]
  },
  {
   "slug": "satellite-meteorology",
@@ -257,7 +689,43 @@
   "pages": {
    "en": 20,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Orbites et géométrie de visée",
+   "Imagerie visible et infrarouge",
+   "Canaux vapeur d'eau et circulation d'altitude",
+   "Sondage et imagerie micro-ondes",
+   "Vents de déplacement des nuages et détection de la foudre",
+   "Les cyclones tropicaux depuis l'espace",
+   "Les données satellitaires dans les modèles numériques",
+   "Limites, artefacts et interprétation"
+  ],
+  "chapters_en": [
+   "Orbits and Viewing Geometry",
+   "Visible and Infrared Imagery",
+   "Water-Vapour Channels and Upper-Air Flow",
+   "Microwave Sounding and Imaging",
+   "Cloud-Motion Winds and Lightning Detection",
+   "Tropical Cyclones from Space",
+   "Satellite Data in Numerical Models",
+   "Limits, Artefacts and Interpretation"
+  ],
+  "concepts_fr": [
+   "Orbite géostationnaire",
+   "Orbite polaire",
+   "Canal visible",
+   "Canal infrarouge",
+   "Température de brillance",
+   "Sondeur atmosphérique"
+  ],
+  "concepts_en": [
+   "Geostationary orbit",
+   "Polar orbit",
+   "Visible channel",
+   "Infrared channel",
+   "Brightness temperature",
+   "Atmospheric sounder"
+  ]
  },
  {
   "slug": "weather-radar-technology",
@@ -277,7 +745,43 @@
   "pages": {
    "en": 21,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Impulsions, portée et réflectivité",
+   "Géométrie du faisceau et courbure de la Terre",
+   "Vitesse Doppler et cisaillement du vent",
+   "Double polarisation et classification des hydrométéores",
+   "Estimation des précipitations et ajustement par pluviomètres",
+   "Échos parasites, atténuation et contrôle qualité",
+   "Orages violents, grêle et signatures de tornade",
+   "Réseaux radar et assimilation de données"
+  ],
+  "chapters_en": [
+   "Pulses, Range and Reflectivity",
+   "Beam Geometry and Earth Curvature",
+   "Doppler Velocity and Wind Shear",
+   "Dual Polarisation and Hydrometeor Classification",
+   "Rainfall Estimation and Gauge Adjustment",
+   "Clutter, Attenuation and Quality Control",
+   "Severe Storms, Hail and Tornado Signatures",
+   "Radar Networks and Data Assimilation"
+  ],
+  "concepts_fr": [
+   "Réflectivité",
+   "Vitesse radiale",
+   "Double polarisation",
+   "Bande brillante",
+   "Atténuation",
+   "Échos de sol"
+  ],
+  "concepts_en": [
+   "Reflectivity",
+   "Radial velocity",
+   "Dual polarisation",
+   "Bright band",
+   "Attenuation",
+   "Ground clutter"
+  ]
  },
  {
   "slug": "numerical-weather-prediction-models",
@@ -297,7 +801,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Équations du mouvement atmosphérique",
+   "Grilles, pas de temps et stabilité numérique",
+   "Paramétrer les nuages, la convection et la turbulence",
+   "Assimilation de données et conditions initiales",
+   "Conception des modèles globaux et régionaux",
+   "Ensembles, probabilités et prévisibilité",
+   "Modèles couplés océan, terres et glace",
+   "Intelligence artificielle et avenir de la prévision"
+  ],
+  "chapters_en": [
+   "Equations of Atmospheric Motion",
+   "Grids, Time Steps and Numerical Stability",
+   "Parameterising Clouds, Convection and Turbulence",
+   "Data Assimilation and Initial Conditions",
+   "Global and Regional Model Design",
+   "Ensembles, Probabilities and Predictability",
+   "Coupled Ocean, Land and Ice Models",
+   "Artificial Intelligence and the Future of Prediction"
+  ],
+  "concepts_fr": [
+   "Espacement de grille",
+   "Paramétrisation",
+   "Conditions initiales",
+   "Prévision déterministe",
+   "Système de prévision d'ensemble",
+   "Réanalyse"
+  ],
+  "concepts_en": [
+   "Grid spacing",
+   "Parameterisation",
+   "Initial conditions",
+   "Deterministic forecast",
+   "Ensemble prediction system",
+   "Reanalysis"
+  ]
  },
  {
   "slug": "climate-and-climate-change",
@@ -317,7 +857,43 @@
   "pages": {
    "en": 22,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "Météo et climat, les normales climatiques",
+   "Le bilan énergétique de la planète",
+   "Gaz à effet de serre et cycle du carbone",
+   "Observer une planète qui se réchauffe",
+   "Rétroactions : vapeur d'eau, glace et nuages",
+   "Chaleur océanique et élévation du niveau de la mer",
+   "Attribution des extrêmes et modèles climatiques",
+   "Scénarios, atténuation et adaptation"
+  ],
+  "chapters_en": [
+   "Weather Versus Climate and Climate Normals",
+   "The Planetary Energy Budget",
+   "Greenhouse Gases and the Carbon Cycle",
+   "Observing a Warming Planet",
+   "Feedbacks: Water Vapour, Ice and Clouds",
+   "Ocean Heat Uptake and Sea-Level Rise",
+   "Attribution of Extremes and Climate Models",
+   "Scenarios, Mitigation and Adaptation"
+  ],
+  "concepts_fr": [
+   "Forçage radiatif",
+   "Rétroaction climatique",
+   "Sensibilité climatique",
+   "Albédo",
+   "Cycle du carbone",
+   "Attribution"
+  ],
+  "concepts_en": [
+   "Radiative forcing",
+   "Climate feedback",
+   "Climate sensitivity",
+   "Albedo",
+   "Carbon cycle",
+   "Attribution"
+  ]
  },
  {
   "slug": "synoptic-meteorology",
@@ -337,7 +913,43 @@
   "pages": {
    "en": 21,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Observations et carte synoptique",
+   "Pression, isobares et équilibre géostrophique",
+   "Masses d'air et fronts",
+   "Le modèle norvégien du cyclone",
+   "Analyse en altitude et courant-jet",
+   "Tourbillon, divergence et cyclogenèse",
+   "Anticyclones et blocage atmosphérique",
+   "Des cartes à la prévision : apport des modèles"
+  ],
+  "chapters_en": [
+   "Observations and the Synoptic Chart",
+   "Pressure, Isobars and Geostrophic Balance",
+   "Air Masses and Fronts",
+   "The Norwegian Cyclone Model",
+   "Upper-Air Analysis and the Jet Stream",
+   "Vorticity, Divergence and Cyclogenesis",
+   "Anticyclones and Atmospheric Blocking",
+   "From Charts to Forecast: Model Guidance"
+  ],
+  "concepts_fr": [
+   "Vent géostrophique",
+   "Front froid",
+   "Front chaud",
+   "Courant-jet",
+   "Tourbillon",
+   "Front occlus"
+  ],
+  "concepts_en": [
+   "Geostrophic wind",
+   "Cold front",
+   "Warm front",
+   "Jet stream",
+   "Vorticity",
+   "Occluded front"
+  ]
  },
  {
   "slug": "mountain-meteorology",
@@ -357,7 +969,43 @@
   "pages": {
    "en": 21,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Forçage par le relief et précipitations orographiques",
+   "Gradients verticaux, stabilité et limite de la neige",
+   "Foehn et autres vents descendants",
+   "Ondes de montagne et turbulence de rotor",
+   "Brises de vallée et accumulation d'air froid",
+   "Inversions, brouillard et qualité de l'air en vallée",
+   "Avalanches, glaciers et hydrologie de montagne",
+   "Prévoir en terrain complexe"
+  ],
+  "chapters_en": [
+   "Terrain Forcing and Orographic Precipitation",
+   "Lapse Rates, Stability and the Snowline",
+   "Foehn and Other Descending Winds",
+   "Mountain Waves and Rotor Turbulence",
+   "Valley Breezes and Cold Air Pooling",
+   "Inversions, Fog and Air Quality in Valleys",
+   "Avalanches, Glaciers and Mountain Hydrology",
+   "Forecasting in Complex Terrain"
+  ],
+  "concepts_fr": [
+   "Soulèvement orographique",
+   "Foehn",
+   "Inversion de température",
+   "Gradient thermique vertical",
+   "Onde de montagne",
+   "Vent catabatique"
+  ],
+  "concepts_en": [
+   "Orographic lift",
+   "Foehn wind",
+   "Temperature inversion",
+   "Lapse rate",
+   "Mountain wave",
+   "Katabatic wind"
+  ]
  },
  {
   "slug": "desert-meteorology",
@@ -377,7 +1025,43 @@
   "pages": {
    "en": 21,
    "fr": 22
-  }
+  },
+  "chapters_fr": [
+   "Pourquoi les déserts se forment : cellules de Hadley et ombres pluviométriques",
+   "Bilan d'énergie de surface et chaleur extrême",
+   "La couche limite désertique profonde",
+   "Tempêtes de sable et de poussière, dont les haboobs",
+   "Pluies rares, virga et crues éclair",
+   "Vents désertiques : sirocco, shamal et dépressions thermiques",
+   "Déserts froids et aridité polaire",
+   "Désertification, poussière et climat"
+  ],
+  "chapters_en": [
+   "Why Deserts Form: Hadley Cells and Rain Shadows",
+   "Surface Energy Balance and Extreme Heat",
+   "The Deep Desert Boundary Layer",
+   "Sand and Dust Storms, Including Haboobs",
+   "Rare Rain, Virga and Flash Floods",
+   "Desert Winds: Sirocco, Shamal and Thermal Lows",
+   "Cold Deserts and Polar Aridity",
+   "Desertification, Dust and Climate"
+  ],
+  "concepts_fr": [
+   "Circulation de Hadley",
+   "Haboob",
+   "Amplitude thermique diurne",
+   "Tourbillon de poussière",
+   "Virga",
+   "Crue éclair"
+  ],
+  "concepts_en": [
+   "Hadley circulation",
+   "Haboob",
+   "Diurnal temperature range",
+   "Dust devil",
+   "Virga",
+   "Flash flood"
+  ]
  },
  {
   "slug": "oceanic-meteorology",
@@ -397,6 +1081,42 @@
   "pages": {
    "en": 20,
    "fr": 23
-  }
+  },
+  "chapters_fr": [
+   "L'océan comme réservoir de chaleur",
+   "Flux air-mer de chaleur, d'humidité et de quantité de mouvement",
+   "Couche limite marine, brouillard et stratocumulus",
+   "Vents, vagues et courants océaniques de surface",
+   "Remontées d'eau froide, brises de mer et effets côtiers",
+   "Cyclones tropicaux et onde de tempête",
+   "El Niño, La Niña et variabilité couplée",
+   "Prévision marine et opérations au large"
+  ],
+  "chapters_en": [
+   "The Ocean as Heat Reservoir",
+   "Air-Sea Fluxes of Heat, Moisture and Momentum",
+   "The Marine Boundary Layer, Fog and Stratocumulus",
+   "Winds, Waves and Ocean Surface Currents",
+   "Upwelling, Sea Breezes and Coastal Effects",
+   "Tropical Cyclones and Storm Surge",
+   "El Niño, La Niña and Coupled Variability",
+   "Marine Forecasting and Offshore Operations"
+  ],
+  "concepts_fr": [
+   "Température de surface de la mer",
+   "Flux de chaleur latente",
+   "Transport d'Ekman",
+   "El Niño",
+   "Onde de tempête",
+   "Remontée d'eau froide"
+  ],
+  "concepts_en": [
+   "Sea-surface temperature",
+   "Latent heat flux",
+   "Ekman transport",
+   "El Niño",
+   "Storm surge",
+   "Upwelling"
+  ]
  }
 ]

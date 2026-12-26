@@ -6,8 +6,8 @@ import LevelOffers from "./LevelOffers";
 
 const tierName = (t: number) => (t >= 3 ? "PRO MAX" : t === 2 ? "PRO" : "NORMAL");
 const T = {
-  fr: { title: "Modules France & Europe", intro: "Synoptique, phénomènes extrêmes, modèles avancés, études de cas, atelier bulletin, quiz et évaluation finale — exclusivement la météorologie de la France et de l'Europe.", read: "Lire le module", pdf: "Télécharger le PDF", unlock: "Débloquer avec", close: "Fermer", quiz: "Quiz interactif", eval: "Évaluation finale", check: "Valider", score: "Score", restart: "Recommencer", bulletin: "Atelier : créer un bulletin", region: "Région", situation: "Situation générale", evolution: "Évolution", temps: "Températures min / max", wind: "Vent et rafales", confidence: "Confiance", generate: "Générer le bulletin", copy: "Copier", copied: "Copié ✓", levels: "Tous niveaux" },
-  en: { title: "France & Europe Modules", intro: "Synoptics, extreme phenomena, advanced models, case studies, bulletin workshop, quizzes and final evaluation — exclusively the meteorology of France and Europe.", read: "Read the module", pdf: "Download PDF", unlock: "Unlock with", close: "Close", quiz: "Interactive quiz", eval: "Final evaluation", check: "Submit", score: "Score", restart: "Restart", bulletin: "Workshop: create a bulletin", region: "Region", situation: "General situation", evolution: "Evolution", temps: "Min / max temperatures", wind: "Wind and gusts", confidence: "Confidence", generate: "Generate bulletin", copy: "Copy", copied: "Copied ✓", levels: "All levels" },
+  fr: { title: "Modules France & Europe", intro: "Synoptique, phénomènes extrêmes, modèles avancés, études de cas, atelier bulletin, quiz et évaluation finale — exclusivement la météorologie de la France et de l'Europe.", read: "Lire le module", pdf: "Lecture en ligne", unlock: "Débloquer avec", close: "Fermer", quiz: "Quiz interactif", eval: "Évaluation finale", check: "Valider", score: "Score", restart: "Recommencer", bulletin: "Atelier : créer un bulletin", region: "Région", situation: "Situation générale", evolution: "Évolution", temps: "Températures min / max", wind: "Vent et rafales", confidence: "Confiance", generate: "Générer le bulletin", copy: "Copier", copied: "Copié ✓", levels: "Tous niveaux" },
+  en: { title: "France & Europe Modules", intro: "Synoptics, extreme phenomena, advanced models, case studies, bulletin workshop, quizzes and final evaluation — exclusively the meteorology of France and Europe.", read: "Read the module", pdf: "Read online", unlock: "Unlock with", close: "Close", quiz: "Interactive quiz", eval: "Final evaluation", check: "Submit", score: "Score", restart: "Restart", bulletin: "Workshop: create a bulletin", region: "Region", situation: "General situation", evolution: "Evolution", temps: "Min / max temperatures", wind: "Wind and gusts", confidence: "Confidence", generate: "Generate bulletin", copy: "Copy", copied: "Copied ✓", levels: "All levels" },
 } as const;
 
 function Quiz({ questions, lang, t }: { questions: QuizQ[]; lang: Lang; t: (typeof T)[Lang] }) {
@@ -105,8 +105,15 @@ export default function ModulesHub({ accessTier, ownedItems = [], modules, quiz,
               <div className="pdfBody">
                 <div className="pdfMeta">{m[`level_${lang}`]} · {tierName(m.tier)}+</div>
                 <h3>{m[`title_${lang}`]}</h3><p>{m[`desc_${lang}`]}</p>
+                <details className="contentsBox"><summary>{lang==="fr"?"📋 Contenu détaillé — ce que vous allez apprendre":"📋 Detailed contents — what you will learn"}</summary>
+                  <ol>{m.sections.map((s,i)=><li key={i}>{s[`heading_${lang}`]}</li>)}</ol>
+                  <table className="contentsTable"><tbody>
+                    <tr><td>{lang==="fr"?"Niveau":"Level"}</td><td>{m[`level_${lang}`]} · {tierName(m.tier)}+</td></tr>
+                    <tr><td>{lang==="fr"?"Sections / pages":"Sections / pages"}</td><td>{m.sections.length} sections · ≈{4+m.sections.length*2} {lang==="fr"?"pages de lecture en ligne":"pages of online reading"}</td></tr>
+                    <tr><td>{lang==="fr"?"Inclus":"Included"}</td><td>{lang==="fr"?"Schémas, tableaux colorés, exemples réels France/Europe, seuils de vigilance":"Diagrams, coloured tables, real France/Europe examples, warning thresholds"}</td></tr>
+                  </tbody></table></details>
                 <LevelOffers baseId={`module:${m.slug}`} title={m[`title_${lang}`]} lang={lang} accessTier={accessTier}
-                  ownedItems={ownedItems} downloadBase={`/api/library/download/module-${m.slug}?lang=${lang}`} />
+                  ownedItems={ownedItems} readBase={`/espace-client/module-${m.slug}?lang=${lang}`} />
                 {open && <div className="pdfActions">
                     <button className="btn small" type="button" onClick={() => setOpenSlug(openSlug === m.slug ? null : m.slug)}>{openSlug === m.slug ? t.close : t.read}</button>
                 </div>}

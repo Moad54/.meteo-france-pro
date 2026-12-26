@@ -12,6 +12,10 @@ import { ADMIN_COOKIE, verifyAdminSession } from "../../../../../lib/admin-sessi
 import { bookPdf } from "../../../../../lib/bookpdf.js";
 export const runtime = "nodejs";
 export async function GET(req: NextRequest, { params }: { params: { id: string } }) {
+  // Lecture en ligne uniquement : le téléchargement PDF est supprimé pour les clients.
+  // Seule la session administrateur (propriétaire) peut encore générer le fichier.
+  if (!verifyAdminSession(req.cookies.get(ADMIN_COOKIE)?.value))
+    return NextResponse.json({ error: "Lecture en ligne uniquement — le téléchargement PDF n'est pas disponible. Lisez ce contenu dans votre espace client." }, { status: 403 });
   if (params.id.startsWith("book-")) {
     const topic = bookBySlug(params.id.slice(5));
     if (!topic) return NextResponse.json({ error: "Document introuvable." }, { status: 404 });

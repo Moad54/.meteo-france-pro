@@ -39,7 +39,7 @@ export default function Admin() {
       <section className="pageHero">
         <label>👑 TABLEAU DE BORD ADMINISTRATEUR</label>
         <h1>Tout le contenu, <em>sans paiement.</em></h1>
-        <p>Accès complet activé : les {bookTopics.length} livres en français et en anglais, les {libraryItems.length} documents PDF et les {lessons.length} leçons — lecture et téléchargement libres, comme si tout était acheté.</p>
+        <p>Accès complet activé : les {bookTopics.length} livres en français et en anglais, les {libraryItems.length} documents PDF et les {lessons.length} leçons — lecture en ligne libre, comme si tout était acheté.</p>
         <div className="heroCtas">
           <Link className="btn" href="/bibliotheque">Bibliothèque</Link>
           <Link className="btn ghostLight" href="/espace-client">Espace client</Link>
@@ -75,7 +75,7 @@ export default function Admin() {
                       <h3>{i.title}</h3><p>{i.description}</p>
                       <div className="pdfActions">
                         <Link className="btn small" href={`/espace-client/${i.id}`}>Lire</Link>
-                        <a className="btn small ghost" href={`/api/library/download/${i.id}?level=avance`}>Télécharger le PDF</a>
+                        
                       </div>
                     </div>
                   </article>

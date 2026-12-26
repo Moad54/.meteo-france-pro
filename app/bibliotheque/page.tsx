@@ -28,7 +28,14 @@ export default function Bibliotheque() {
                   <div className="pdfCover"><span>🔒</span><small>{i.kind.toUpperCase()}</small></div>
                   <div className="pdfBody"><div className="pdfMeta">{i.level} · Formule {tierName(i.minTier)}+</div>
                     <h3>{i.title}</h3><p>{i.description}</p>
-                    <LevelOffers baseId={`doc:${i.id}`} title={i.title} lang="fr" accessTier={access?.tier ?? 0} ownedItems={access?.items ?? []} downloadBase={`/api/library/download/${i.id}`} />
+                    <details className="contentsBox"><summary>📋 Contenu détaillé — ce que vous allez apprendre</summary>
+                    <ol>{i.sections.map((s,ix)=><li key={ix}>{s.heading}</li>)}</ol>
+                    <table className="contentsTable"><tbody>
+                      <tr><td>Niveau</td><td>{i.level} · Formule {tierName(i.minTier)}+</td></tr>
+                      <tr><td>Sections / pages</td><td>{i.sections.length} sections · ≈{2+i.sections.length*2} pages de lecture en ligne</td></tr>
+                      <tr><td>Inclus</td><td>Schémas, tableaux colorés, exemples réels France/Europe, exercices</td></tr>
+                    </tbody></table></details>
+                    <LevelOffers baseId={`doc:${i.id}`} title={i.title} lang="fr" accessTier={access?.tier ?? 0} ownedItems={access?.items ?? []} readBase={`/espace-client/${i.id}`} />
                   </div>
                 </article>
               ))}

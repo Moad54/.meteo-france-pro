@@ -54,10 +54,18 @@ export default function BookLibrary({ accessTier = 0, ownedItems = [] }: { acces
                   <div className="pdfMeta">{b[`category_${lang}`]} · {b[`level_${lang}`]} · {tierName(b.tier)}+ · {bookPages(b.slug, lang)} {t.pages}</div>
                   <h3>{b[`title_${lang}`]}</h3>
                   <p>{b[`description_${lang}`]}</p>
-                  <div className="pdfMeta">{t.chapters}</div>
+                  <details className="contentsBox"><summary>{lang==="fr"?"📋 Contenu détaillé — ce que vous allez apprendre":"📋 Detailed contents — what you will learn"}</summary>
+                    <p className="contentsSub">{b[`subtitle_${lang}`]}</p>
+                    <ol>{b[`chapters_${lang}`].map((c:string,i:number)=><li key={i} className={i<3?"lvlBeg":i<6?"lvlMid":"lvlAdv"}>{c} <em>({i<3?(lang==="fr"?"Débutant":"Beginner"):i<6?(lang==="fr"?"Intermédiaire":"Intermediate"):(lang==="fr"?"Avancé":"Advanced")})</em></li>)}</ol>
+                    <p className="contentsSub"><strong>{lang==="fr"?"Concepts clés : ":"Key concepts: "}</strong>{b[`concepts_${lang}`].join(" · ")}</p>
+                    <table className="contentsTable"><tbody>
+                      <tr><td>{lang==="fr"?"Niveau du livre":"Book level"}</td><td>{b[`level_${lang}`]}</td></tr>
+                      <tr><td>{lang==="fr"?"Pages (lecture en ligne)":"Pages (online reading)"}</td><td>{bookPages(b.slug, lang)} {t.pages} · 8 {lang==="fr"?"chapitres":"chapters"}</td></tr>
+                      <tr><td>{lang==="fr"?"Inclus":"Included"}</td><td>{lang==="fr"?"Objectifs, définitions, schémas, tableaux, exemples réels France/Europe, exercices corrigés":"Objectives, definitions, diagrams, tables, real France/Europe examples, exercises with answers"}</td></tr>
+                    </tbody></table></details>
                   <div className="pdfMeta">{lang==="fr"?"Achetez le niveau de votre choix, ou débloquez tout avec un abonnement.":"Buy the level you want, or unlock everything with a subscription."}</div>
                   <LevelOffers baseId={`book:${b.slug}`} title={b[`title_${lang}`]} lang={lang} accessTier={accessTier}
-                    ownedItems={ownedItems} downloadBase={`/api/library/download/book-${b.slug}?lang=${lang}`} />
+                    ownedItems={ownedItems} readBase={`/espace-client/book-${b.slug}?lang=${lang}`} />
                   {open && <div className="pdfActions"><Link className="btn small ghost" href={`/espace-client/book-${b.slug}?lang=${lang}`}>{t.read}</Link></div>}
                 </div>
               </article>
