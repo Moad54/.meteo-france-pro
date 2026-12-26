@@ -8,7 +8,7 @@ import { cookies } from "next/headers";
  * Sans ce secret, aucun jeton n'est émis ni accepté : pas de fausse sécurité.
  */
 export const ACCESS_COOKIE = "mfp_access";
-export type AccessPayload = { v: 1; plan: string; tier: number; iat: number; exp: number; cid: string };
+export type AccessPayload = { v: 1; plan: string; tier: number; iat: number; exp: number; cid: string; items?: string[] };
 
 const secret = () => process.env.ACCESS_TOKEN_SECRET || "";
 export const accessConfigured = () => secret().length >= 16;
@@ -46,3 +46,13 @@ export function currentAccess(): AccessPayload | null {
 }
 
 export const tierName = (t: number) => (t >= 3 ? "PRO MAX" : t === 2 ? "PRO" : "NORMAL");
+
+/** Jeton limité aux PDF achetés à l'unité (émis par l'admin après vérification du paiement). */
+export function issueItemToken(items: string[], txn: string, days = 365): string | null {
+  if (!accessConfigured() || !items.length) return null;
+  const now = Math.floor(Date.now() / 1000);
+  const payload: AccessPayload = { v: 1, plan: "PDF", tier: 0, iat: now, exp: now + days * 86400, cid: txn, items };
+  const body = b64u(Buffer.from(JSON.stringify(payload)));
+  return body + "." + sign(body);
+}
+export const hasItem = (a: AccessPayload | null, id: string) => !!a?.items?.includes(id);

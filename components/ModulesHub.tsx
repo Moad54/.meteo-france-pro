@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Module, QuizQ, Lang } from "../lib/modules";
+import LevelOffers from "./LevelOffers";
 
 const tierName = (t: number) => (t >= 3 ? "PRO MAX" : t === 2 ? "PRO" : "NORMAL");
 const T = {
@@ -72,8 +73,8 @@ function BulletinBuilder({ lang, t }: { lang: Lang; t: (typeof T)[Lang] }) {
   );
 }
 
-export default function ModulesHub({ accessTier, modules, quiz, evaluation }: {
-  accessTier: number; modules: Module[]; quiz: QuizQ[]; evaluation: QuizQ[];
+export default function ModulesHub({ accessTier, ownedItems = [], modules, quiz, evaluation }: {
+  accessTier: number; ownedItems?: string[]; modules: Module[]; quiz: QuizQ[]; evaluation: QuizQ[];
 }) {
   const [lang, setLang] = useState<Lang>("fr");
   const [openSlug, setOpenSlug] = useState<string | null>(null);
@@ -104,12 +105,11 @@ export default function ModulesHub({ accessTier, modules, quiz, evaluation }: {
               <div className="pdfBody">
                 <div className="pdfMeta">{m[`level_${lang}`]} · {tierName(m.tier)}+</div>
                 <h3>{m[`title_${lang}`]}</h3><p>{m[`desc_${lang}`]}</p>
-                <div className="pdfActions">
-                  {open ? <>
+                <LevelOffers baseId={`module:${m.slug}`} title={m[`title_${lang}`]} lang={lang} accessTier={accessTier}
+                  ownedItems={ownedItems} downloadBase={`/api/library/download/module-${m.slug}?lang=${lang}`} />
+                {open && <div className="pdfActions">
                     <button className="btn small" type="button" onClick={() => setOpenSlug(openSlug === m.slug ? null : m.slug)}>{openSlug === m.slug ? t.close : t.read}</button>
-                    <a className="btn small ghost" href={`/api/library/download/module-${m.slug}?lang=${lang}`}>{t.pdf}</a>
-                  </> : <Link className="btn small ghost" href="/#offres">{t.unlock} {tierName(m.tier)}</Link>}
-                </div>
+                </div>}
               </div>
             </article>
           );

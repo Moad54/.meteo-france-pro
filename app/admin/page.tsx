@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AdminPanel from "../../components/AdminPanel";
 import LibraryAdmin from "../../components/LibraryAdmin";
+import IssueAccess from "../../components/IssueAccess";
 import AdminLogin from "../../components/AdminLogin";
 import AdminLogout from "../../components/AdminLogout";
 import BookLibrary from "../../components/BookLibrary";
@@ -103,6 +104,7 @@ export default function Admin() {
         <h2 className="libTitle">Gestion du contenu</h2>
         <p className="intro">Préparez les leçons et les documents PDF, exportez-les, puis publiez-les via le dépôt GitHub et le redéploiement Vercel.</p>
         <AdminPanel />
+        <IssueAccess />
         <LibraryAdmin />
       </section>
     </main>

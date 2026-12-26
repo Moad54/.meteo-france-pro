@@ -1,6 +1,7 @@
 import "./globals.css";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { CartProvider } from "../components/Cart";
 
 export const metadata = {
   title: "Météo France Pro — Formation en météorologie",
@@ -11,9 +12,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr">
       <body>
-        <SiteHeader />
+        <CartProvider><SiteHeader />
         {children}
-        <SiteFooter />
+        <SiteFooter /></CartProvider>
       </body>
     </html>
   );

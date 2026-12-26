@@ -29,10 +29,10 @@ export default function EspaceClient() {
     <main>
       <section className="pageHero"><label>ESPACE CLIENT · {tierName(access.tier)}</label>
         <h1>Bienvenue dans votre <em>bibliothèque.</em></h1>
-        <p>Formule {tierName(access.tier)} active jusqu&apos;au {new Date(access.exp * 1000).toLocaleDateString("fr-FR")}. {unlocked.length} documents débloqués sur {libraryItems.length}.</p>
+        <p>{access.tier>0?`Formule ${tierName(access.tier)} active`:"Accès PDF à l'unité actif"} jusqu&apos;au {new Date(access.exp * 1000).toLocaleDateString("fr-FR")}. {unlocked.length} documents débloqués sur {libraryItems.length}.</p>
       </section>
       <section className="section">
-        <BookLibrary accessTier={access.tier} />
+        <BookLibrary accessTier={access.tier} ownedItems={access.items ?? []} />
         <div style={{height:56}} />
         {libraryCategories.map((cat) => {
           const items = libraryItems.filter((i) => i.category === cat);

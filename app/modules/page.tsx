@@ -15,7 +15,7 @@ export default function Modules() {
         <p>Synoptique, phénomènes extrêmes, analyse avancée des modèles ECMWF/GFS/ICON, études de cas, atelier bulletin, quiz interactifs et évaluation finale — en français et en anglais, du débutant à l&apos;avancé.</p>
       </section>
       <section className="section">
-        <ModulesHub accessTier={tier} modules={safeModules}
+        <ModulesHub accessTier={tier} ownedItems={access?.items ?? []} modules={safeModules}
           quiz={tier >= 1 ? quizQuestions : []}
           evaluation={tier >= 2 ? evalQuestions : []} />
       </section>

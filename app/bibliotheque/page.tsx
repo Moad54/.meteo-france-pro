@@ -3,8 +3,12 @@ import { libraryItems, libraryCategories } from "../../lib/library";
 import { tierName } from "../../lib/access";
 import OwnerAccess from "../../components/OwnerAccess";
 import BookLibrary from "../../components/BookLibrary";
+import LevelOffers from "../../components/LevelOffers";
+import { currentAccess } from "../../lib/access";
+export const dynamic = "force-dynamic";
 export const metadata = { title: "Bibliothèque des abonnés — Météo France Pro" };
 export default function Bibliotheque() {
+  const access = currentAccess();
   return (
     <main>
       <section className="pageHero"><label>BIBLIOTHÈQUE DES ABONNÉS</label>
@@ -14,7 +18,7 @@ export default function Bibliotheque() {
         <Link className="btn ghostLight" href="/espace-client">Espace client</Link></div>
       </section>
       <section className="section">
-        <BookLibrary accessTier={0} />
+        <BookLibrary accessTier={access?.tier ?? 0} ownedItems={access?.items ?? []} />
         <div className="lockedGrid" style={{marginTop:40}}><OwnerAccess /></div>
         {libraryCategories.map((cat) => (
           <div key={cat} className="libCategory"><h2>{cat}</h2>
@@ -24,7 +28,7 @@ export default function Bibliotheque() {
                   <div className="pdfCover"><span>🔒</span><small>{i.kind.toUpperCase()}</small></div>
                   <div className="pdfBody"><div className="pdfMeta">{i.level} · Formule {tierName(i.minTier)}+</div>
                     <h3>{i.title}</h3><p>{i.description}</p>
-                    <div className="pdfActions"><Link className="btn small ghost" href="/#offres">Débloquer avec {tierName(i.minTier)}</Link></div>
+                    <LevelOffers baseId={`doc:${i.id}`} title={i.title} lang="fr" accessTier={access?.tier ?? 0} ownedItems={access?.items ?? []} downloadBase={`/api/library/download/${i.id}`} />
                   </div>
                 </article>
               ))}

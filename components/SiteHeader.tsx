@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CartButton } from "./Cart";
 
 export function Logo() {
   return (
@@ -34,6 +35,7 @@ export default function SiteHeader() {
         <Link href="/abonnement">Abonnements</Link>
         <Link href="/espace-client">Espace client 🔒</Link>
       </nav>
+      <CartButton />
       <Link className="navbtn" href="/soutenir">Soutenir ♥</Link>
     </header>
   );

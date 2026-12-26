@@ -2,10 +2,11 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { bookTopics, bookPages, ui, type Lang } from "../lib/books";
+import LevelOffers from "./LevelOffers";
 
 const tierName = (t: number) => (t >= 3 ? "PRO MAX" : t === 2 ? "PRO" : "NORMAL");
 
-export default function BookLibrary({ accessTier = 0 }: { accessTier?: number }) {
+export default function BookLibrary({ accessTier = 0, ownedItems = [] }: { accessTier?: number; ownedItems?: string[] }) {
   const [lang, setLang] = useState<Lang>("fr");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
@@ -54,12 +55,10 @@ export default function BookLibrary({ accessTier = 0 }: { accessTier?: number })
                   <h3>{b[`title_${lang}`]}</h3>
                   <p>{b[`description_${lang}`]}</p>
                   <div className="pdfMeta">{t.chapters}</div>
-                  <div className="pdfActions">
-                    {open ? <>
-                      <Link className="btn small" href={`/espace-client/book-${b.slug}?lang=${lang}`}>{t.read}</Link>
-                      <a className="btn small ghost" href={`/api/library/download/book-${b.slug}?lang=${lang}`}>{t.download}</a>
-                    </> : <Link className="btn small ghost" href="/#offres">{t.unlock} {tierName(b.tier)}</Link>}
-                  </div>
+                  <div className="pdfMeta">{lang==="fr"?"Achetez le niveau de votre choix, ou débloquez tout avec un abonnement.":"Buy the level you want, or unlock everything with a subscription."}</div>
+                  <LevelOffers baseId={`book:${b.slug}`} title={b[`title_${lang}`]} lang={lang} accessTier={accessTier}
+                    ownedItems={ownedItems} downloadBase={`/api/library/download/book-${b.slug}?lang=${lang}`} />
+                  {open && <div className="pdfActions"><Link className="btn small ghost" href={`/espace-client/book-${b.slug}?lang=${lang}`}>{t.read}</Link></div>}
                 </div>
               </article>
             );
