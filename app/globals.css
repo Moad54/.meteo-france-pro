@@ -213,3 +213,184 @@
 .quizItem .answer{color:#166534;font-weight:600}
 @media print{.readerBody{display:none}}
 @media(max-width:640px){.chapterCard{padding:20px 18px}}
+
+/* ===== Apple Liquid Glass design layer (visual only, functionality preserved) ===== */
+:root{
+  --glass-bg:rgba(255,255,255,.55);
+  --glass-bg-strong:rgba(255,255,255,.72);
+  --glass-border:rgba(255,255,255,.65);
+  --glass-shadow:0 18px 50px rgba(6,40,63,.16),inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(255,255,255,.25);
+  --glass-blur:blur(22px) saturate(180%);
+  --radius-lg:28px;--radius-md:20px;
+}
+html{scroll-padding-top:110px}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","DM Sans",Inter,system-ui,sans-serif;
+  background:linear-gradient(180deg,#eaf6fd 0%,#f6fbff 38%,#eef7fb 100%);
+  color:#0a2a42;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+/* Ambient colour field that the glass refracts (fixed, GPU-cheap, no blur on it) */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(55vw 42vw at 12% -6%,rgba(56,189,248,.45),transparent 65%),
+    radial-gradient(48vw 40vw at 92% 4%,rgba(45,212,191,.34),transparent 65%),
+    radial-gradient(42vw 38vw at 78% 88%,rgba(251,146,60,.26),transparent 65%),
+    radial-gradient(50vw 44vw at 4% 92%,rgba(96,165,250,.36),transparent 65%),
+    linear-gradient(180deg,#dff2fc,#f4fbff 45%,#e8f5fb);
+}
+h1,h2,h3,.brand,.logo,.price,.libTitle{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Manrope,system-ui,sans-serif;letter-spacing:-.03em}
+::selection{background:rgba(14,165,233,.28)}
+:focus-visible{outline:3px solid rgba(14,165,233,.65);outline-offset:3px;border-radius:10px}
+
+/* Floating translucent navigation */
+.siteHeader,header{
+  position:sticky;top:14px;z-index:80;height:auto;min-height:64px;
+  margin:14px clamp(10px,3vw,34px) 0;padding:12px clamp(16px,3vw,28px);
+  border-radius:999px;border:1px solid var(--glass-border);
+  background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.42));
+  -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+  box-shadow:var(--glass-shadow);
+}
+.mainNav a,nav a{padding:8px 13px;border-radius:999px;transition:background .25s,color .25s}
+.mainNav a:hover,nav a:hover{background:rgba(255,255,255,.65);color:#0369a1}
+.navbtn,.cartBtn{
+  border-radius:999px;border:1px solid rgba(255,255,255,.7);
+  background:linear-gradient(135deg,rgba(14,165,233,.92),rgba(2,132,199,.88));color:#fff;
+  box-shadow:0 10px 26px rgba(2,132,199,.35),inset 0 1px 0 rgba(255,255,255,.55);
+}
+
+/* Hero / page heroes as deep glass over the ambient field */
+.hero,.pageHero{
+  margin:22px clamp(10px,3vw,34px) 0;border-radius:36px;overflow:hidden;position:relative;
+  border:1px solid rgba(255,255,255,.38);
+  background:
+    radial-gradient(60% 90% at 88% 0%,rgba(56,189,248,.55),transparent 60%),
+    radial-gradient(50% 80% at 0% 100%,rgba(45,212,191,.35),transparent 60%),
+    linear-gradient(145deg,rgba(8,47,73,.94),rgba(3,74,110,.9) 55%,rgba(6,40,63,.95));
+  box-shadow:0 34px 90px rgba(6,40,63,.34),inset 0 1px 0 rgba(255,255,255,.45);
+}
+.hero::after,.pageHero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.20) 0%,transparent 34%,transparent 70%,rgba(255,255,255,.08) 100%);
+}
+.art{
+  border-radius:var(--radius-lg);border:1px solid rgba(255,255,255,.45);
+  background:linear-gradient(150deg,rgba(255,255,255,.28),rgba(255,255,255,.08));
+  -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 60px rgba(2,32,54,.35);
+}
+.art small{border-radius:14px;background:rgba(8,47,73,.62);border:1px solid rgba(255,255,255,.4);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.stats b{text-shadow:0 2px 18px rgba(56,189,248,.45)}
+.strip{background:transparent}
+
+/* Glass surfaces: cards, panels, plans, library, modules, admin */
+.courses article,.plans article,.lessonCard,.pdfCard,.priceCard,.panel,.supportCard,
+.quizQ,.objectives,.exercise,.emptyState,.adminStats div,.draftList li,.levelRow,
+.cartList li,.contentsBox,.tocBox,.chapterCard,.accessCodeBox,.notice,.stats .stat{
+  border-radius:var(--radius-md);
+  border:1px solid var(--glass-border);
+  background:linear-gradient(150deg,var(--glass-bg-strong),var(--glass-bg));
+  -webkit-backdrop-filter:blur(18px) saturate(175%);backdrop-filter:blur(18px) saturate(175%);
+  box-shadow:var(--glass-shadow);
+  transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s;
+}
+.courses article:hover,.lessonCard:hover,.pdfCard:hover,.plans .planCard:hover,.supportCard:hover{
+  transform:translateY(-5px);
+  box-shadow:0 28px 64px rgba(6,40,63,.22),inset 0 1px 0 rgba(255,255,255,.9);
+  border-color:rgba(255,255,255,.9);
+}
+.plans .featured,.priceCard.featured{
+  border:1px solid rgba(125,211,252,.9);
+  background:linear-gradient(155deg,rgba(224,242,254,.88),rgba(255,255,255,.58));
+  box-shadow:0 30px 70px rgba(2,132,199,.28),inset 0 1px 0 #fff;
+}
+.badge{border-radius:999px;background:linear-gradient(135deg,#38bdf8,#0284c7);
+  box-shadow:0 10px 24px rgba(2,132,199,.4),inset 0 1px 0 rgba(255,255,255,.6)}
+.method,.supportTeaser{background:transparent}
+.radar{border:1px solid rgba(255,255,255,.75);
+  background:repeating-radial-gradient(circle,rgba(255,255,255,.35) 0 40px,rgba(125,211,252,.35) 41px 42px);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--glass-shadow)}
+.pdfCover{border-radius:0;background:linear-gradient(150deg,rgba(8,47,73,.96),rgba(3,105,161,.92) 58%,rgba(14,165,233,.9))}
+.lockedCard .pdfCover{background:linear-gradient(150deg,rgba(51,71,92,.95),rgba(91,122,148,.92) 60%,rgba(143,179,201,.9))}
+.readerArt{border-radius:var(--radius-lg);border:1px solid var(--glass-border)}
+.bulletinOut{border-radius:var(--radius-md);border:1px solid rgba(255,255,255,.35);
+  background:linear-gradient(150deg,rgba(8,47,73,.94),rgba(3,74,110,.9));box-shadow:var(--glass-shadow)}
+
+/* Buttons: glass pills with specular edge */
+.btn{
+  border-radius:999px;border:1px solid rgba(255,255,255,.65);
+  background:linear-gradient(135deg,#ffb37a,#ff8a3d);color:#2a1602;
+  box-shadow:0 14px 34px rgba(249,115,22,.35),inset 0 1px 0 rgba(255,255,255,.75);
+  transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,filter .25s;
+}
+.btn:hover{transform:translateY(-2px) scale(1.015);filter:brightness(1.05);
+  box-shadow:0 20px 44px rgba(249,115,22,.42),inset 0 1px 0 rgba(255,255,255,.85)}
+.btn:active{transform:scale(.98)}
+.btn.ghost,.btn.ghostLight{
+  background:linear-gradient(150deg,rgba(255,255,255,.72),rgba(255,255,255,.4));
+  -webkit-backdrop-filter:blur(16px) saturate(175%);backdrop-filter:blur(16px) saturate(175%);
+  border:1px solid rgba(255,255,255,.75);color:#075985;box-shadow:var(--glass-shadow)}
+.hero .btn.ghostLight,.pageHero .btn.ghostLight{color:#e0f2fe;background:linear-gradient(150deg,rgba(255,255,255,.26),rgba(255,255,255,.1))}
+
+/* Chips, layers, language toggle, inputs */
+.chip,.layer,.langToggle button,.draftList button,.cartHead button{
+  border-radius:999px;border:1px solid var(--glass-border);
+  background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.45));
+  -webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 8px 22px rgba(6,40,63,.1);
+  transition:transform .25s,background .25s,color .25s}
+.chip:hover,.layer:hover,.langToggle button:hover{transform:translateY(-1px)}
+.chip.active,.layer.active,.langToggle button.active{
+  background:linear-gradient(135deg,#0c4a6e,#0369a1);color:#fff;border-color:rgba(255,255,255,.5);
+  box-shadow:0 14px 32px rgba(3,105,161,.38),inset 0 1px 0 rgba(255,255,255,.5)}
+input,select,textarea,.pdfTools input[type=search],.adminForm input,.adminForm select,.adminForm textarea,.accessForm textarea{
+  border-radius:16px!important;border:1px solid rgba(255,255,255,.8)!important;
+  background:rgba(255,255,255,.68)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 22px rgba(6,40,63,.08);color:#0a2a42}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(14,165,233,.45);outline-offset:1px}
+.quizChoice{border-radius:14px;transition:background .2s}
+.quizChoice:hover{background:rgba(255,255,255,.65)}
+
+/* Cart drawer + preview modal as floating glass sheets */
+.cartOverlay{background:rgba(6,32,52,.42);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.cartDrawer{
+  margin:14px;height:calc(100% - 28px);border-radius:30px;border:1px solid var(--glass-border);
+  background:linear-gradient(160deg,rgba(255,255,255,.86),rgba(255,255,255,.66));
+  -webkit-backdrop-filter:blur(26px) saturate(185%);backdrop-filter:blur(26px) saturate(185%);
+  box-shadow:-24px 30px 80px rgba(6,40,63,.32),inset 0 1px 0 rgba(255,255,255,.9)}
+.pdfPreview{border-radius:30px;border:1px solid var(--glass-border);
+  background:rgba(255,255,255,.9);box-shadow:0 40px 110px rgba(6,40,63,.4)}
+.pdfPreviewHead{background:linear-gradient(135deg,rgba(8,47,73,.96),rgba(3,74,110,.94))}
+.mapWrap{border-radius:var(--radius-lg);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow)}
+
+/* Footer: deep glass */
+.siteFooter,footer{
+  margin:26px clamp(10px,3vw,34px) 18px;border-radius:32px;border:1px solid rgba(255,255,255,.32);
+  background:linear-gradient(150deg,rgba(8,47,73,.94),rgba(6,40,63,.92));
+  box-shadow:0 30px 80px rgba(6,40,63,.3),inset 0 1px 0 rgba(255,255,255,.35)}
+
+/* Entrance motion (subtle, respects reduced motion) */
+@keyframes glassIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero,.pageHero,.section,.method{animation:glassIn .7s cubic-bezier(.22,1,.36,1) both}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+/* Readability / performance fallbacks */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .siteHeader,header,.courses article,.plans article,.lessonCard,.pdfCard,.priceCard,.panel,
+  .supportCard,.quizQ,.cartDrawer{background:rgba(255,255,255,.94)}
+}
+@media (prefers-reduced-transparency:reduce){
+  .siteHeader,header,.courses article,.plans article,.lessonCard,.pdfCard,.priceCard,.panel,
+  .supportCard,.quizQ,.cartDrawer,.chip,.layer{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media(max-width:760px){
+  .siteHeader,header{top:10px;margin:10px 10px 0;border-radius:26px}
+  .hero,.pageHero{margin:14px 10px 0;border-radius:28px}
+  .siteFooter,footer{margin:18px 10px 12px;border-radius:26px}
+  .cartDrawer{margin:0;height:100%;border-radius:0}
+  :root{--glass-blur:blur(16px) saturate(170%)}
+}
