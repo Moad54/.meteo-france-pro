@@ -401,7 +401,10 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(14,165,233,.45);o
   padding:12px 26px;font-size:12.5px;line-height:1.2;white-space:nowrap;text-align:center;
   border-radius:999px;
 }
-.plans .planCtaCompact::after{inset:-10px -18px}
+/* Zone cliquable strictement limitée à la surface visible du bouton */
+.plans .planCard:has(.planCtaCompact){cursor:default}
+.plans .planCtaCompact{cursor:pointer;pointer-events:auto}
+.plans .planCtaCompact::after{content:none;pointer-events:none}
 @media(max-width:760px){
   .plans .planCtaCompact{max-width:min(240px,80%);padding:13px 28px;font-size:13px;margin:18px auto 10px}
 }
