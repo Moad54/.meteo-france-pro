@@ -26,7 +26,7 @@ export default function Abonnement() {
               <hr />
               <ul>{p.items.map((x) => <li key={x}>✓ {x}</li>)}</ul>
               <Link
-                className="btn planCta"
+                className={"btn planCta" + (p.id !== "normal" ? " planCtaCompact" : "")}
                 href={`/paiement/${p.id}`}
                 aria-label={`Choisir la formule ${p.name} à ${p.price} euros et payer avec PayPal`}
               >

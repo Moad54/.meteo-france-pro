@@ -89,7 +89,7 @@ export default function Home() {
               <div className="price">{p.price} € <small>/ mois</small></div>
               <hr />
               <ul>{p.items.map((x) => <li key={x}>✓ {x}</li>)}</ul>
-              <Link className="btn planCta" href={`/paiement/${p.id}`} aria-label={`Choisir la formule ${p.name} à ${p.price} euros`}>Choisir {p.name} — {p.price} €</Link>
+              <Link className={"btn planCta" + (p.id !== "normal" ? " planCtaCompact" : "")} href={`/paiement/${p.id}`} aria-label={`Choisir la formule ${p.name} à ${p.price} euros`}>Choisir {p.name} — {p.price} €</Link>
               <small className="secure">Paiement sécurisé via PayPal</small>
             </article>
           ))}
