@@ -401,10 +401,17 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(14,165,233,.45);o
   padding:12px 26px;font-size:12.5px;line-height:1.2;white-space:nowrap;text-align:center;
   border-radius:999px;
 }
-/* Zone cliquable strictement limitée à la surface visible du bouton */
+/* Zone cliquable = forme visible exacte du bouton (pill), aucun rectangle invisible */
 .plans .planCard:has(.planCtaCompact){cursor:default}
-.plans .planCtaCompact{cursor:pointer;pointer-events:auto}
-.plans .planCtaCompact::after{content:none;pointer-events:none}
+.plans .planCtaCompact{
+  border-radius:9999px;
+  clip-path:inset(0 round 9999px);
+  cursor:pointer;pointer-events:auto;
+  filter:drop-shadow(0 14px 17px rgba(249,115,22,.35));
+}
+.plans .planCtaCompact:hover{filter:brightness(1.05) drop-shadow(0 20px 22px rgba(249,115,22,.42))}
+.plans .planCtaCompact:focus-visible{outline:none;box-shadow:inset 0 0 0 3px #075985,inset 0 1px 0 rgba(255,255,255,.75)}
+.plans .planCtaCompact::before,.plans .planCtaCompact::after{content:none;pointer-events:none}
 @media(max-width:760px){
   .plans .planCtaCompact{max-width:min(240px,80%);padding:13px 28px;font-size:13px;margin:18px auto 10px}
 }
